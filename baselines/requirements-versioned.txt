@@ -162,7 +162,6 @@ google-cloud-language==2.13.3
 google-cloud-resource-manager==1.12.3
 google-cloud-storage==2.8.0
 google-cloud-translate==3.11.3
-google-colab @ file:///colabtools/dist/google-colab-1.0.0.tar.gz#sha256=936ceeb69d19b2724915651ed0ef73ba3e514d18160c86cd778945c1a2e9a7bf
 google-crc32c==1.5.0
 google-generativeai==0.5.4
 google-pasta==0.2.0
