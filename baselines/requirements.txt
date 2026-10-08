@@ -5,3 +5,4 @@ nlpretext
 transformers
 sentence-transformers
 evaluate
+pyzipper
