@@ -66,8 +66,7 @@ def retrieve_parallel_examples(
 def retrieve_rules_cached(
     sentence: str, cached_rules: dict[str, list[Rule]]
 ) -> list[Rule]:
-    assert sentence in cached_rules
-    return cached_rules[sentence]
+    return cached_rules.get(sentence, [])
 
 
 @cache
@@ -92,6 +91,7 @@ def ask_llm_rule_applies(sentence: str, rule: Rule, model_name: str) -> bool:
         "no other additional information.\n\n"
         "## Grammar Rule:\n"
         f"### Description of the Grammar Rule: {rule['description']}\n\n"
+        f"### Code for the Grammar Rule: {rule['code']}\n\n"
         "## Please check the following English phrase or sentence and determine "
         "whether the grammar rule needs to be applied in the translation:\n"
         f"### English phrase or sentence: {sentence}"
@@ -102,11 +102,14 @@ def ask_llm_rule_applies(sentence: str, rule: Rule, model_name: str) -> bool:
             [{"role": "user", "content": prompt}],
             tokenize=False,
             add_generation_prompt=True,
+            enable_thinking=False # disable thinking?
         )
+
+    print(prompt)
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
     input_length = inputs["input_ids"].shape[1]
     generated = model.generate(
-        **inputs, max_new_tokens=1, do_sample=False
+        **inputs, max_new_tokens=3, do_sample=False
     )  # switched to 1 to run locally
     answer = tokenizer.decode(generated[0][input_length:], skip_special_tokens=True)
     answer = answer.strip().rstrip(".").upper()
@@ -161,10 +164,9 @@ def main():
     args = Args().parse_args()
     wordlist, parallel_data, code_rules_by_sentence, rules = load_all_resources(args)
 
-    test = retrieve_rules("the cat is in the bag", rules, args.model_name)
+    test = [ask_llm_rule_applies("The man is dead.", rule, args.model_name) for rule in rules[:5]]
     print(len(test))
-    for r in test:
-        print(r["rule_id"])
+    print(test)
 
 
 def retrieve_data(
