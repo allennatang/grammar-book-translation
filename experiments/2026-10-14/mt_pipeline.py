@@ -32,30 +32,42 @@ class Args(ResourceArgs):
     debug: bool = False
 
 
-def generate(prompt: str, model_name: str, max_new_tokens: int, model_tokenizer=None) -> str:
+def generate(prompts: list[str], model_name: str, max_new_tokens: int, model_tokenizer=None) -> list[str]:
     if model_tokenizer:
         model, tokenizer = model_tokenizer
     else:
         from main import get_rule_classifier
         model, tokenizer = get_rule_classifier(model_name)
-    model_prompt = prompt
-    if "qwen" in model_name.lower():
-        model_prompt = tokenizer.apply_chat_template(
-            [{"role": "user", "content": prompt}],
-            tokenize=False,
-            add_generation_prompt=True,
-        )
-    inputs = tokenizer(model_prompt, return_tensors="pt").to(model.device)
+
+    # Ensure tokenizer has a padding token
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = tokenizer.eos_token
+
+    model_prompts = []
+    for prompt in prompts:
+        p = prompt
+        if "qwen" in model_name.lower():
+            p = tokenizer.apply_chat_template(
+                [{"role": "user", "content": prompt}],
+                tokenize=False,
+                add_generation_prompt=True,
+            )
+        model_prompts.append(p)
+
+    inputs = tokenizer(model_prompts, return_tensors="pt", padding=True).to(model.device)
     input_length = inputs["input_ids"].shape[1]
+
     with torch.inference_mode():
         generated = model.generate(
             **inputs,
             max_new_tokens=max_new_tokens,
             do_sample=False,
         )
-    return tokenizer.decode(
-        generated[0][input_length:], skip_special_tokens=True
-    ).strip()
+
+    outputs = tokenizer.batch_decode(
+        generated[:, input_length:], skip_special_tokens=True
+    )
+    return [out.strip() for out in outputs]
 
 
 def run_pipeline(args: Args, model_tokenizer=None) -> dict:
@@ -99,11 +111,70 @@ def run_pipeline(args: Args, model_tokenizer=None) -> dict:
         "prompt": prompt,
         "translation": "<<TESTING>>"
         if args.debug
-        else generate(prompt, args.model_name, args.max_new_tokens, model_tokenizer=model_tokenizer),
+        else generate([prompt], args.model_name, args.max_new_tokens, model_tokenizer=model_tokenizer)[0],
         "word_examples": word_examples,
         "reference_sentence_examples": reference_examples,
         "rules": rule_examples,
     }
+
+
+def run_pipeline_batch(sentences: list[str], args: Args, model_tokenizer=None) -> list[dict]:
+    wordlist, parallel_data, cached_rules, rules = load_all_resources(args)
+
+    batch_results = []
+
+    for sentence in sentences:
+        words = sentence.strip().replace(".", "").replace(",", "").split()
+        source_language = "kalamang" if args.direction == "ke" else "english"
+
+        word_examples = retrieve_words(
+            words, wordlist, args.words_per_token, source_language
+        )
+        reference_examples = (
+            retrieve_parallel_examples(
+                words,
+                parallel_data,
+                args.reference_sentences_per_token,
+                source_language,
+            )
+            if args.use_reference_sentences
+            else []
+        )
+        rule_examples = []
+        if args.use_rules:
+            if args.use_cached_rules:
+                rule_examples = retrieve_rules_cached(sentence, cached_rules)
+            else:
+                rule_examples = retrieve_rules(sentence, rules, args.model_name)
+
+        prompt = make_prompt(
+            source=sentence,
+            wordlist_examples=word_examples,
+            reference_sentence_examples=reference_examples,
+            rules=rule_examples,
+            direction=args.direction,
+            use_reference_sentences=args.use_reference_sentences,
+            use_rules=args.use_rules,
+            include_rule_code=args.include_rule_code,
+            refusal_rerun=args.refusal_rerun,
+        )
+
+        batch_results.append({
+            "source": sentence,
+            "prompt": prompt,
+            "word_examples": word_examples,
+            "reference_sentence_examples": reference_examples,
+            "rules": rule_examples,
+        })
+
+    # Perform batch generation
+    prompts = [res["prompt"] for res in batch_results]
+    translations = generate(prompts, args.model_name, args.max_new_tokens, model_tokenizer=model_tokenizer)
+
+    for i in range(len(batch_results)):
+        batch_results[i]["translation"] = translations[i]
+
+    return batch_results
 
 
 def main() -> None:
