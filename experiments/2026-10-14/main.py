@@ -69,7 +69,6 @@ def retrieve_rules_cached(
     return cached_rules.get(sentence, [])
 
 
-@cache
 def get_rule_classifier(model_name):
     tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
     model = AutoModelForCausalLM.from_pretrained(
