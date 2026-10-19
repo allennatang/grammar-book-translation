@@ -1,3 +1,5 @@
+""" This script implements the pipeline to translate one sentence.
+"""
 import json
 from typing import Literal
 
@@ -30,8 +32,12 @@ class Args(ResourceArgs):
     debug: bool = False
 
 
-def generate(prompt: str, model_name: str, max_new_tokens: int) -> str:
-    model, tokenizer = get_rule_classifier(model_name)
+def generate(prompt: str, model_name: str, max_new_tokens: int, model_tokenizer=None) -> str:
+    if model_tokenizer:
+        model, tokenizer = model_tokenizer
+    else:
+        from main import get_rule_classifier
+        model, tokenizer = get_rule_classifier(model_name)
     model_prompt = prompt
     if "qwen" in model_name.lower():
         model_prompt = tokenizer.apply_chat_template(
@@ -52,7 +58,7 @@ def generate(prompt: str, model_name: str, max_new_tokens: int) -> str:
     ).strip()
 
 
-def run_pipeline(args: Args) -> dict:
+def run_pipeline(args: Args, model_tokenizer=None) -> dict:
     wordlist, parallel_data, cached_rules, rules = load_all_resources(args)
     words = args.sentence.strip().replace(".", "").replace(",", "").split()
     source_language = "kalamang" if args.direction == "ke" else "english"
@@ -93,7 +99,7 @@ def run_pipeline(args: Args) -> dict:
         "prompt": prompt,
         "translation": "<<TESTING>>"
         if args.debug
-        else generate(prompt, args.model_name, args.max_new_tokens),
+        else generate(prompt, args.model_name, args.max_new_tokens, model_tokenizer=model_tokenizer),
         "word_examples": word_examples,
         "reference_sentence_examples": reference_examples,
         "rules": rule_examples,
