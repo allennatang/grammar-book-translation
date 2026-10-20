@@ -1,6 +1,7 @@
 import json
 import argparse
 import traceback
+import os
 from pathlib import Path
 from tqdm import tqdm
 from main import get_rule_classifier
@@ -72,6 +73,9 @@ def main():
 
     config_str = f"{args.model_name}_batch{args.batch_size}"
     filename = output_path / f"results_{config_str}.json"
+
+    # Create the directory if it doesn't exist
+    os.makedirs(os.path.dirname(filename), exist_ok=True)
 
     with open(filename, "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
