@@ -70,7 +70,7 @@ def retrieve_rules_cached(
 
 
 def get_rule_classifier(model_name):
-    tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
+    tokenizer = AutoTokenizer.from_pretrained(model_name, padding_side="left", trust_remote_code=True)
     model = AutoModelForCausalLM.from_pretrained(
         model_name,
         device_map="auto",
