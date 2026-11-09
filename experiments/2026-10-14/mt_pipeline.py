@@ -32,7 +32,7 @@ class Args(ResourceArgs):
     debug: bool = False
 
 
-def generate(prompts: list[str], model_name: str, max_new_tokens: int, model_tokenizer=None) -> list[str]:
+def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: int, model_tokenizer=None) -> list[str]:
     if model_tokenizer:
         model, tokenizer = model_tokenizer
     else:
@@ -44,11 +44,14 @@ def generate(prompts: list[str], model_name: str, max_new_tokens: int, model_tok
         tokenizer.pad_token = tokenizer.eos_token
 
     model_prompts = []
-    for prompt in prompts:
-        p = prompt
+    for system_p, user_p in prompts:
+        p = user_p
         if "qwen" in model_name.lower():
             p = tokenizer.apply_chat_template(
-                [{"role": "user", "content": prompt}],
+                [
+                    {"role": "system", "content": system_p},
+                    {"role": "user", "content": user_p},
+                ],
                 tokenize=False,
                 add_generation_prompt=True,
             )
@@ -70,8 +73,12 @@ def generate(prompts: list[str], model_name: str, max_new_tokens: int, model_tok
     return [out.strip() for out in outputs]
 
 
-def run_pipeline(args: Args, model_tokenizer=None) -> dict:
-    wordlist, parallel_data, cached_rules, rules = load_all_resources(args)
+def run_pipeline(args: Args, model_tokenizer=None, resources=None) -> dict:
+    if resources:
+        wordlist, parallel_data, cached_rules, rules = resources
+    else:
+        wordlist, parallel_data, cached_rules, rules = load_all_resources(args)
+
     words = args.sentence.strip().replace(".", "").replace(",", "").split()
     source_language = "kalamang" if args.direction == "ke" else "english"
 
@@ -95,7 +102,7 @@ def run_pipeline(args: Args, model_tokenizer=None) -> dict:
         else:
             rule_examples = retrieve_rules(args.sentence, rules, args.model_name)
 
-    prompt = make_prompt(
+    prompt_tuple = make_prompt(
         source=args.sentence,
         wordlist_examples=word_examples,
         reference_sentence_examples=reference_examples,
@@ -108,18 +115,21 @@ def run_pipeline(args: Args, model_tokenizer=None) -> dict:
     )
     return {
         "source": args.sentence,
-        "prompt": prompt,
+        "prompt": prompt_tuple,
         "translation": "<<TESTING>>"
         if args.debug
-        else generate([prompt], args.model_name, args.max_new_tokens, model_tokenizer=model_tokenizer)[0],
+        else generate([prompt_tuple], args.model_name, args.max_new_tokens, model_tokenizer=model_tokenizer)[0],
         "word_examples": word_examples,
         "reference_sentence_examples": reference_examples,
         "rules": rule_examples,
     }
 
 
-def run_pipeline_batch(sentences: list[str], args: Args, model_tokenizer=None) -> list[dict]:
-    wordlist, parallel_data, cached_rules, rules = load_all_resources(args)
+def run_pipeline_batch(sentences: list[str], args: Args, model_tokenizer=None, resources=None) -> list[dict]:
+    if resources:
+        wordlist, parallel_data, cached_rules, rules = resources
+    else:
+        wordlist, parallel_data, cached_rules, rules = load_all_resources(args)
 
     batch_results = []
 
@@ -147,7 +157,7 @@ def run_pipeline_batch(sentences: list[str], args: Args, model_tokenizer=None) -
             else:
                 rule_examples = retrieve_rules(sentence, rules, args.model_name)
 
-        prompt = make_prompt(
+        prompt_tuple = make_prompt(
             source=sentence,
             wordlist_examples=word_examples,
             reference_sentence_examples=reference_examples,
@@ -161,7 +171,7 @@ def run_pipeline_batch(sentences: list[str], args: Args, model_tokenizer=None) -
 
         batch_results.append({
             "source": sentence,
-            "prompt": prompt,
+            "prompt": prompt_tuple,
             "word_examples": word_examples,
             "reference_sentence_examples": reference_examples,
             "rules": rule_examples,

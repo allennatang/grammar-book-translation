@@ -13,7 +13,11 @@ TEMPLATES = {
           To help with the translation, here is a translated sentence with words similar to "{input_word}" in a list of translated Kalamang-English reference sentences:
           Kalamang sentence: {translation}
           English translation: {original}"""),
-        "prefix": "Kalamang is a language spoken on the Karas Islands in West Papua. Translate the following sentence from Kalamang to English: {source}",
+        "prefix": dedent("""
+          You are a professional translation engine. You translate between Kalamang and English.
+          Provide ONLY the translation. Do not provide explanations, do not analyze the clues, and do not include any text other than the translation itself.
+
+          Translate the following sentence from Kalamang to English: {source}"""),
         "suffix": dedent("""
           Now write the translation.
           Kalamang: {source}
@@ -30,7 +34,24 @@ TEMPLATES = {
           To help with the translation, here is a translated sentence with words similar to "{input_word}" in a list of translated Kalamang-English reference sentences:
           English sentence: {original}
           Kalamang translation: {translation}"""),
-        "prefix": "Kalamang is a language spoken on the Karas Islands in West Papua. Translate the following sentence from English to Kalamang: {source}",
+        "prefix": dedent("""
+          You are a professional translation engine. You translate between English and Kalamang.
+          Provide ONLY the translation. Do not provide explanations, do not analyze the clues, and do not include any text other than the translation itself.
+
+          Examples:
+          English: What are you doing?
+          Kalamang translation: Ka nebara bonasausau reba?
+
+          English: Nabil's mother is talking to me but she's turning her back to me..
+          Kalamang translation: Nabil emun anbon garung ba ma anat kosilep.
+
+          English: We break off the tips.
+          Kalamang translation: Pi timunat kowarman.
+
+          English: This ankle is swollen.
+          Kalamang translation: Korkasir yua me rua.
+
+          Translate the following sentence from English to Kalamang: {source}"""),
         "suffix": dedent("""
           Now write the translation.
           English: {source}
@@ -52,7 +73,7 @@ def make_prompt(
     use_rules: bool = True,
     include_rule_code: bool = False,
     refusal_rerun: bool = False,  # use more aggresive suffix for when LLM refuses to give answer
-) -> str:
+) -> tuple[str, str]:
     templates = TEMPLATES[direction]
     pieces = []
     if use_wordlist:
@@ -83,4 +104,15 @@ def make_prompt(
             "Now write the translation. If you are not sure what the translation should be, then give your best guess. Do not say that you do not speak Kalamang. If your translation is wrong, that is fine, but you have to provide a translation.",
         )
 
-    return "\n".join([prefix, *pieces, suffix])
+    # Split into system and user prompts
+    # The prefix now contains the persona and instructions
+    system_prompt = prefix.split("Translate the following sentence")[0].strip()
+
+    # The user prompt contains the a la carte context and the actual request
+    user_content = "\n".join([
+        prefix, # includes the "Translate the following..." line
+        *pieces,
+        suffix
+    ])
+
+    return system_prompt, user_content

@@ -4,7 +4,7 @@ import traceback
 import os
 from pathlib import Path
 from tqdm import tqdm
-from main import get_rule_classifier
+from main import get_rule_classifier, load_all_resources
 from mt_pipeline import run_pipeline_batch, Args as PipelineArgs
 
 def main():
@@ -39,9 +39,18 @@ def main():
         elif isinstance(item, str):
             test_sentences.append(item)
 
-    # LOAD MODEL ONCE HERE
+    # LOAD MODEL AND RESOURCES ONCE HERE
     print(f"Loading model {args.model_name}...")
     model_tokenizer = get_rule_classifier(args.model_name)
+
+    print("Loading resources...")
+    pipeline_args = PipelineArgs()
+    pipeline_args.model_name = args.model_name
+    pipeline_args.use_rules = args.use_rules
+    pipeline_args.use_reference_sentences = args.use_ref_sentences
+    pipeline_args.include_rule_code = args.include_rule_code
+    resources = load_all_resources(pipeline_args)
+
 
     results = []
 
@@ -51,14 +60,8 @@ def main():
     for i in tqdm(range(0, len(test_sentences), args.batch_size), desc="Translating"):
         batch = test_sentences[i : i + args.batch_size]
 
-        pipeline_args = PipelineArgs()
-        pipeline_args.model_name = args.model_name
-        pipeline_args.use_rules = args.use_rules
-        pipeline_args.use_reference_sentences = args.use_ref_sentences
-        pipeline_args.include_rule_code = args.include_rule_code
-
         try:
-            batch_res = run_pipeline_batch(batch, pipeline_args, model_tokenizer=model_tokenizer)
+            batch_res = run_pipeline_batch(batch, pipeline_args, model_tokenizer=model_tokenizer, resources=resources)
             results.extend(batch_res)
         except Exception as e:
             print(f"\nError processing batch starting at index {i}:")
