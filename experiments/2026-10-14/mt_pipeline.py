@@ -54,6 +54,7 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
                 ],
                 tokenize=False,
                 add_generation_prompt=True,
+                enable_thinking=False
             )
         model_prompts.append(p)
 
