@@ -22,6 +22,7 @@ class Args(Tap):
 
 # Parse args
 args: Args = Args().parse_args()
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 # %%
 
@@ -70,6 +71,14 @@ def load_helper(input_file: str):
     """Load input file helper"""
     with open(input_file, 'r') as f:
         info = json.load(f)
+        if info and all('source' in row and 'translation' in row and 'ground_truth' in row for row in info):
+            inputs = [row['source'] for row in info]
+            preds = [row['translation'] for row in info]
+            refs = [row['ground_truth'] for row in info]
+            print(f'Loaded {len(info)} translations from {input_file}')
+            return inputs, preds, refs
+        if info and all('source' in row and 'translation' in row for row in info):
+            raise ValueError(f"Translations in {input_file} have no ground_truth references")
         ref_key = 'answer' if 'answer' in info[0] else 'text'
         for d in info:  # check
             if not ('source' in d and ref_key in d and 'input' in d and 'translation' in d['input']):
@@ -149,12 +158,12 @@ def process(input_file: str) -> None:
 
 # Process
 if args.human:
-    test_file = f'../splits/test_examples_{args.direction}.json'
-    human_file = f'../splits/human_test_examples_{args.direction}.json'
+    test_file = str(PROJECT_ROOT / f'data/splits/test_examples_{args.direction}.json')
+    human_file = str(PROJECT_ROOT / f'data/splits/human_test_examples_{args.direction}.json')
     inputs, preds, refs = load_human(test_file, human_file)  # load
     results = evaluator(preds=preds, refs=refs)  # evaluate
     results.update({'input_file': human_file, 'inputs': inputs, 'preds': preds, 'refs': refs, 'num_examples': len(refs)})
-    output_path = Path(f'outputs/eval-{args.direction}/human--eval.json')
+    output_path = PROJECT_ROOT / f'results/baselines/eval-{args.direction}/human--eval.json'
     save(results, output_path)
 elif args.input_file is not None:
     process(args.input_file)

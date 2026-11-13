@@ -1,7 +1,7 @@
 from textwrap import dedent
 from typing import Literal
 
-from common import DictionaryMatch, ParallelDataMatch, Rule
+from .types import DictionaryMatch, ParallelDataMatch, Rule
 
 TEMPLATES = {
     "ke": {

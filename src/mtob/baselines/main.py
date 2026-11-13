@@ -33,6 +33,7 @@ from tqdm import tqdm
 # Set autograd and device
 torch.set_grad_enabled(False)
 device = 'cuda'
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 DEFAULT_MAX_TOKENS = {'text-davinci-003': 4096, 'gpt-3.5-turbo': 4096, 'gpt-4': 8192}
 
@@ -55,7 +56,7 @@ class Args(Tap):
     test_examples_file: str = None
     book_path: str = None
     book_type: Literal['txt', 'latex', 'full_long', 'full_medium'] = 'txt'  # whether to use the raw latex book
-    wordlist_path: str = "../resources/wordlist.json"
+    wordlist_path: str = str(PROJECT_ROOT / "data/resources/wordlist.json")
     # Retrieval method
     embedding_model_type: str = 'huggingface'
     embedding_model_name: str = 'all-mpnet-base-v2'  # which embedding model to use for few-shot similarity
@@ -73,21 +74,21 @@ class Args(Tap):
     refusal_rerun: bool = False
 
     def process_args(self) -> None:
-        self.train_examples_file = self.train_examples_file or f'../splits/train_examples.json'
-        self.test_examples_file = self.test_examples_file or f'../splits/test_examples_{self.direction}.json'
+        self.train_examples_file = self.train_examples_file or str(PROJECT_ROOT / 'data/splits/train_examples.json')
+        self.test_examples_file = self.test_examples_file or str(PROJECT_ROOT / f'data/splits/test_examples_{self.direction}.json')
         if self.book_path is None:
             if self.book_type == 'txt':
-                self.book_path = '../resources/grammar_book.txt'
+                self.book_path = str(PROJECT_ROOT / 'data/resources/grammar_book.txt')
             elif self.book_type == 'latex':
-                self.book_path = '../resources/main_combined.tex'
+                self.book_path = str(PROJECT_ROOT / 'data/resources/main_combined.tex')
             elif self.book_type in ['full_long', 'full_medium']:
                 assert self.model_type == 'anthropic'
                 assert self.book_retrieval_type == "lcs"
                 self.book_chunk_size = 1_000_000
                 if self.book_type == 'full_long':
-                    self.book_path = '../resources/grammar_book_for_claude_long.txt'
+                    self.book_path = str(PROJECT_ROOT / 'data/resources/grammar_book_for_claude_long.txt')
                 elif self.book_type in 'full_medium':
-                    self.book_path = '../resources/grammar_book_for_claude_medium.txt'
+                    self.book_path = str(PROJECT_ROOT / 'data/resources/grammar_book_for_claude_medium.txt')
 
 
 # Parse args
@@ -95,9 +96,9 @@ args: Args = Args().parse_args()
 
 # Output
 if args.refusal_rerun:
-    output_dir = Path('outputs-corrected') / f'{args.direction}-refusal_rerun'
+    output_dir = PROJECT_ROOT / 'results/baselines/outputs-corrected' / f'{args.direction}-refusal_rerun'
 else:
-    output_dir = Path('outputs') / args.direction
+    output_dir = PROJECT_ROOT / 'results/baselines' / args.direction
 output_file = f'results_{args.split}_{args.model_type}_{args.model_name.split("/")[-1]}'
 if args.model_peft:
     output_file += '_peft'
@@ -167,8 +168,8 @@ test_examples_for_langchain = [
 # This is a rerun of instances for which the network refused to output anything. It uses a 
 # different (more forcefull) prompt (below).
 if args.refusal_rerun:
-    prev_odir, prev_pdir, prev_pname = output_path.parts
-    prev_path = Path(prev_odir) / prev_pdir.replace("refusal_rerun", "corrected") / f'corrected_{prev_pname}'
+    prev_dir = output_path.parent.name.replace("refusal_rerun", "corrected")
+    prev_path = output_path.parent.parent / prev_dir / f'corrected_{output_path.name}'
     if not prev_path.is_file():
         print(f'Corrected results file ({prev_path}) does not exist. Exiting.')
         sys.exit()

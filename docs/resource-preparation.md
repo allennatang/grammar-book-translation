@@ -1,6 +1,4 @@
-### Download
-
-Use `bash download.sh` in the parent directory.
+# Resource preparation
 
 ### Reproducing Data Preparation
 
@@ -18,5 +16,5 @@ If you would like to reproduce the data preparation, then you can follow the fol
     Path("main_combined_clean.txt").write_text('\n'.join(z for z in df.values.squeeze() if z != ''))
     ```
 - Then skim through `main_combined_clean.txt` and manually clean any data preprocessing issues you spot. 
-- Rename `main_combined_clean.txt` to `grammar_book.txt`
+- Rename `main_combined_clean.txt` to `data/resources/grammar_book.txt`
 - Prepare other versions (e.g. `grammar_book_for_claude_long.txt`) as desired
