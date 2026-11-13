@@ -5,7 +5,7 @@ from pathlib import Path
 from typing import Literal
 
 import torch
-from .rules import get_rule_classifier, retrieve_rules
+from .rule_selection import get_rule_classifier, retrieve_rules
 from .data import load_all_resources
 from .prompting import make_prompt
 from .retrieval import retrieve_parallel_examples, retrieve_rules_cached, retrieve_words
@@ -38,7 +38,7 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
     if model_tokenizer:
         model, tokenizer = model_tokenizer
     else:
-        from .rules import get_rule_classifier
+        from .rule_selection import get_rule_classifier
         model, tokenizer = get_rule_classifier(model_name)
 
     # Ensure tokenizer has a padding token

@@ -15,7 +15,7 @@ src/mtob/             Reusable translation and baseline code
 tests/                Tests for reusable code
 ```
 
-Create the retrieval environment with `conda env create -f environment.yml`. The historical baseline has additional dependencies in `requirements-baseline.txt` (or the pinned `requirements-baseline-versioned.txt`); install them with `pip install -r requirements-baseline-versioned.txt`.
+Create the retrieval environment with `conda env create -f environment.yml`. The historical baseline has additional pinned dependencies in `requirements-baseline-versioned.txt`; install them with `pip install -r requirements-baseline-versioned.txt`.
 
 ## Data
 

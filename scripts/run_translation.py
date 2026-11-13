@@ -31,7 +31,7 @@ def read_examples(path: Path, direction: str) -> list[tuple[str, str | None]]:
 def run_retrieval(argv: list[str]) -> None:
     from mtob.data import load_all_resources
     from mtob.pipeline import run_pipeline_batch
-    from mtob.rules import get_rule_classifier
+    from mtob.rule_selection import get_rule_classifier
 
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
