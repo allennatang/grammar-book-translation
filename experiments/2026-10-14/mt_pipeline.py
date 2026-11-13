@@ -54,11 +54,9 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
                 ],
                 tokenize=False,
                 add_generation_prompt=True,
-                enable_thinking=False
             )
         model_prompts.append(p)
 
-    # print(model_prompts)
     inputs = tokenizer(model_prompts, return_tensors="pt", padding=True).to(model.device)
     input_length = inputs["input_ids"].shape[1]
 
@@ -66,12 +64,7 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
         generated = model.generate(
             **inputs,
             max_new_tokens=max_new_tokens,
-            #do_sample=False,
-            temperature=0.7,
-            top_p=0.8,
-            top_k=20,
-            min_p=0.0,
-            repetition_penalty=1.0,
+            do_sample=False,
         )
 
     outputs = tokenizer.batch_decode(
@@ -160,10 +153,7 @@ def run_pipeline_batch(sentences: list[str], args: Args, model_tokenizer=None, r
         rule_examples = []
         if args.use_rules:
             if args.use_cached_rules:
-                print('using cached rules')
                 rule_examples = retrieve_rules_cached(sentence, cached_rules)
-                print('rule examples:')
-                print(rule_examples)
             else:
                 rule_examples = retrieve_rules(sentence, rules, args.model_name)
 

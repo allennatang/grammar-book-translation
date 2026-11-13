@@ -26,13 +26,6 @@ class Args(Tap):
     )
 
     model_name: str  # e.g. Qwen/Qwen2.5-0.5B
-    seed: int = 42
-    temperature: float = 0.0
-    top_k: int = 40
-    top_p: float = 0.9
-    repetition_penalty: float = 1.05
-    num_beams: int = 5
-    max_new_tokens: int = 100
 
 
 def retrieve_words(
@@ -73,8 +66,6 @@ def retrieve_parallel_examples(
 def retrieve_rules_cached(
     sentence: str, cached_rules: dict[str, list[Rule]]
 ) -> list[Rule]:
-    print(sentence)
-
     return cached_rules.get(sentence, [])
 
 
@@ -113,12 +104,12 @@ def ask_llm_rule_applies(sentence: str, rule: Rule, model_name: str) -> bool:
             enable_thinking=False # disable thinking?
         )
 
+    print(prompt)
     inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
     input_length = inputs["input_ids"].shape[1]
     generated = model.generate(
         **inputs, max_new_tokens=3, do_sample=False
     )  # switched to 1 to run locally
-
     answer = tokenizer.decode(generated[0][input_length:], skip_special_tokens=True)
     answer = answer.strip().rstrip(".").upper()
     if answer not in {"YES", "NO"}:

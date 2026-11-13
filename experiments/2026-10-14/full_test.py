@@ -2,7 +2,6 @@ import json
 import argparse
 import traceback
 import os
-from datetime import datetime
 from pathlib import Path
 from tqdm import tqdm
 from main import get_rule_classifier, load_all_resources
@@ -50,7 +49,6 @@ def main():
     pipeline_args.use_rules = args.use_rules
     pipeline_args.use_reference_sentences = args.use_ref_sentences
     pipeline_args.include_rule_code = args.include_rule_code
-    pipeline_args.use_cached_rules = False ##### NEW EZRA
     resources = load_all_resources(pipeline_args)
 
 
@@ -59,8 +57,7 @@ def main():
     print(f"Running tests on {len(test_sentences)} sentences using {args.model_name} with batch size {args.batch_size}...")
 
     # Process in batches
-    # for i in tqdm(range(0, len(test_sentences), args.batch_size), desc="Translating"):
-    for i in tqdm(range(0, 4, args.batch_size), desc="Translating"):
+    for i in tqdm(range(0, len(test_sentences), args.batch_size), desc="Translating"):
         batch = test_sentences[i : i + args.batch_size]
 
         try:
@@ -77,9 +74,8 @@ def main():
                     "translation": None
                 })
 
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     config_str = f"{args.model_name}_batch{args.batch_size}"
-    filename = output_path / f"results_{config_str}_{timestamp}.json"
+    filename = output_path / f"results_{config_str}.json"
 
     # Create the directory if it doesn't exist
     os.makedirs(os.path.dirname(filename), exist_ok=True)
