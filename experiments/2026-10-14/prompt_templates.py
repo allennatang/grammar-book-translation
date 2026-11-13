@@ -109,10 +109,6 @@ def make_prompt(
     system_prompt = prefix.split("Translate the following sentence")[0].strip()
 
     # The user prompt contains the a la carte context and the actual request
-    user_content = "\n".join([
-        prefix, # includes the "Translate the following..." line
-        *pieces,
-        suffix
-    ])
+    user_content = "\n".join([*pieces, suffix]).strip()
 
     return system_prompt, user_content
