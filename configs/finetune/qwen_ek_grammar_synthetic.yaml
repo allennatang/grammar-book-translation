@@ -1,0 +1,22 @@
+# Same model and core settings across conditions; only synthetic data changes.
+model_name: Qwen/Qwen2.5-0.5B-Instruct
+direction: ek
+train_file: data/splits/train_examples.json
+synthetic_train_file: data/finetune/grammar_synthetic_ek.jsonl
+test_file: data/splits/test_examples_ek.json
+output_dir: results/finetune/qwen25-05b-ek-grammar_synthetic
+validation_fraction: 0.1
+max_length: 512
+num_train_epochs: 5
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 0.0002
+warmup_ratio: 0.03
+weight_decay: 0.01
+use_lora: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+logging_steps: 5
+seed: 65

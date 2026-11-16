@@ -144,3 +144,6 @@ explore/.chroma
 
 # cloned repos
 _repos
+
+# Fine-tuning checkpoints and generated outputs
+results/finetune/

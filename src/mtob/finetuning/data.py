@@ -1,0 +1,90 @@
+"""Load MTOB and synthetic parallel data for causal-LM fine-tuning."""
+
+import json
+from pathlib import Path
+from typing import Any
+
+
+def read_json_records(path: str | Path) -> list[dict[str, Any]]:
+    """Read either a JSON array or JSON Lines file."""
+    path = Path(path)
+    text = path.read_text(encoding="utf-8").strip()
+    if not text:
+        return []
+    try:
+        value = json.loads(text)
+    except json.JSONDecodeError:
+        return [json.loads(line) for line in text.splitlines() if line.strip()]
+    if not isinstance(value, list):
+        raise ValueError(f"Expected a JSON list or JSONL records in {path}")
+    return value
+
+
+def _is_canary(row: dict[str, Any]) -> bool:
+    return "big-bench-canary" in row
+
+
+def load_parallel_file(path: str | Path, direction: str) -> list[tuple[str, str]]:
+    """Load MTOB examples or generic {source,target} translation records."""
+    if direction not in {"ek", "ke"}:
+        raise ValueError("direction must be 'ek' or 'ke'")
+    pairs = []
+    for index, row in enumerate(read_json_records(path)):
+        if not isinstance(row, dict) or _is_canary(row):
+            continue
+        if "source" in row and "target" in row:
+            source, target = row["source"], row["target"]
+        elif "original" in row and "translation" in row:
+            source, target = (row["original"], row["translation"]) if direction == "ek" else (row["translation"], row["original"])
+        else:
+            raise ValueError(f"Record {index} in {path} needs source/target or original/translation")
+        if isinstance(source, str) and source.strip() and isinstance(target, str) and target.strip():
+            pairs.append((source.strip(), target.strip()))
+    if not pairs:
+        raise ValueError(f"No usable parallel examples found in {path}")
+    return pairs
+
+
+def load_training_pairs(config: dict[str, Any]) -> list[tuple[str, str]]:
+    """Load base examples and append the optional condition-specific synthetic set."""
+    direction = config["direction"]
+    pairs = load_parallel_file(config["train_file"], direction)
+    synthetic_file = config.get("synthetic_train_file")
+    if synthetic_file:
+        pairs.extend(load_parallel_file(synthetic_file, direction))
+    return pairs
+
+
+def make_prompt(tokenizer, source: str, direction: str) -> str:
+    source_language, target_language = (("English", "Kalamang") if direction == "ek" else ("Kalamang", "English"))
+    messages = [
+        {"role": "system", "content": f"Translate from {source_language} to {target_language}. Return only the translation."},
+        {"role": "user", "content": source},
+    ]
+    return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+
+
+def tokenize_pairs(tokenizer, pairs: list[tuple[str, str]], direction: str, max_length: int):
+    """Create prompt-completion examples and mask prompt tokens from the loss."""
+    examples = []
+    for source, target in pairs:
+        prompt = make_prompt(tokenizer, source, direction)
+        full = tokenizer.apply_chat_template(
+            [
+                {"role": "system", "content": f"Translate from {'English' if direction == 'ek' else 'Kalamang'} to {'Kalamang' if direction == 'ek' else 'English'}. Return only the translation."},
+                {"role": "user", "content": source},
+                {"role": "assistant", "content": target},
+            ],
+            tokenize=False,
+            add_generation_prompt=False,
+        )
+        prompt_ids = tokenizer(prompt, add_special_tokens=False, truncation=True, max_length=max_length)["input_ids"]
+        encoded = tokenizer(full, add_special_tokens=False, truncation=True, max_length=max_length)
+        labels = list(encoded["input_ids"])
+        prompt_length = min(len(prompt_ids), len(labels))
+        labels[:prompt_length] = [-100] * prompt_length
+        if any(token != -100 for token in labels):
+            examples.append({"input_ids": encoded["input_ids"], "attention_mask": encoded["attention_mask"], "labels": labels})
+    if not examples:
+        raise ValueError("All examples were truncated before the assistant response")
+    return examples

@@ -1,0 +1,104 @@
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Mon Nov 16 12:48:08 2026
+Driver Version                                         : 580.159.03
+CUDA Version                                           : 13.0
+
+Attached GPUs                                          : 2
+GPU 00000000:27:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 859224
+            GPU Utilization                            : 2 %
+            Memory Utilization                         : 0 %
+            Max memory usage                           : 914 MiB
+            Time                                       : 2873 ms
+            Is Running                                 : 0
+        Process ID                                     : 859959
+            GPU Utilization                            : 23 %
+            Memory Utilization                         : 13 %
+            Max memory usage                           : 2848 MiB
+            Time                                       : 5405 ms
+            Is Running                                 : 0
+        Process ID                                     : 860021
+            GPU Utilization                            : 29 %
+            Memory Utilization                         : 17 %
+            Max memory usage                           : 31712 MiB
+            Time                                       : 147045 ms
+            Is Running                                 : 0
+        Process ID                                     : 860359
+            GPU Utilization                            : 41 %
+            Memory Utilization                         : 24 %
+            Max memory usage                           : 27512 MiB
+            Time                                       : 102033 ms
+            Is Running                                 : 0
+        Process ID                                     : 860816
+            GPU Utilization                            : 50 %
+            Memory Utilization                         : 28 %
+            Max memory usage                           : 29028 MiB
+            Time                                       : 2352427 ms
+            Is Running                                 : 0
+
+GPU 00000000:A4:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 859224
+            GPU Utilization                            : 0 %
+            Memory Utilization                         : 0 %
+            Max memory usage                           : 366 MiB
+            Time                                       : 2835 ms
+            Is Running                                 : 0
+        Process ID                                     : 859959
+            GPU Utilization                            : 9 %
+            Memory Utilization                         : 5 %
+            Max memory usage                           : 2132 MiB
+            Time                                       : 5364 ms
+            Is Running                                 : 0
+        Process ID                                     : 860021
+            GPU Utilization                            : 14 %
+            Memory Utilization                         : 8 %
+            Max memory usage                           : 31840 MiB
+            Time                                       : 146988 ms
+            Is Running                                 : 0
+        Process ID                                     : 860359
+            GPU Utilization                            : 37 %
+            Memory Utilization                         : 21 %
+            Max memory usage                           : 27506 MiB
+            Time                                       : 101976 ms
+            Is Running                                 : 0
+        Process ID                                     : 860816
+            GPU Utilization                            : 47 %
+            Memory Utilization                         : 28 %
+            Max memory usage                           : 29026 MiB
+            Time                                       : 2352370 ms
+            Is Running                                 : 0
+
+Mon Nov 16 12:48:08 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 8000                On  |   00000000:27:00.0 Off |                    0 |
+| 37%   41C    P8             25W /  260W |       1MiB /  46080MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Quadro RTX 8000                On  |   00000000:A4:00.0 Off |                    0 |
+| 33%   27C    P8             27W /  260W |       1MiB /  46080MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

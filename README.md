@@ -71,3 +71,16 @@ The code is MIT licensed. The grammar book, dataset, and human baseline outputs 
   booktitle={Arxiv}
 }
 ```
+
+## Fine-tuning
+
+The causal-LM fine-tuning path uses the MTOB parallel training split and LoRA adapters. Install the extra dependencies into the `mtob` environment with `pip install -r requirements-finetune.txt`. The six YAML configs under `configs/finetune/` cover the original, LLM-synthetic, and grammar-synthetic conditions in both directions. Synthetic data should be normalized to JSONL records with `source` and `target` fields; the condition configs expect it under `data/finetune/`.
+
+```bash
+python scripts/prepare_finetune_data.py generated_pairs.json --direction ek --output data/finetune/llm_synthetic_ek.jsonl
+python scripts/finetune.py configs/finetune/qwen_ek_original.yaml
+python scripts/evaluate_finetuned.py configs/finetune/qwen_ek_original.yaml
+python scripts/evaluate.py --input_file results/finetune/qwen25-05b-ek-original/predictions.json --direction ek
+```
+
+For a synthetic condition, run its config after preparing the matching file. The trainer makes a deterministic validation split from the original training corpus, appends synthetic pairs to training only, skips the canary record, and never reads the test split. Checkpoints and predictions are written under `results/finetune/`.

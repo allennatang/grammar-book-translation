@@ -1,0 +1,114 @@
+"""Train a chat-tuned causal language model on MTOB parallel examples."""
+
+import json
+import random
+from pathlib import Path
+
+import torch
+import yaml
+from peft import LoraConfig, TaskType, get_peft_model
+from transformers import AutoModelForCausalLM, AutoTokenizer, Trainer, TrainingArguments
+
+from .data import load_parallel_file, tokenize_pairs
+
+
+class TranslationCollator:
+    def __init__(self, tokenizer):
+        self.tokenizer = tokenizer
+
+    def __call__(self, features):
+        labels = [feature["labels"] for feature in features]
+        batch = self.tokenizer.pad(
+            [{key: value for key, value in feature.items() if key != "labels"} for feature in features],
+            padding=True,
+            return_tensors="pt",
+        )
+        max_length = batch["input_ids"].shape[1]
+        batch["labels"] = torch.tensor([label + [-100] * (max_length - len(label)) for label in labels])
+        return batch
+
+
+def read_config(path: str | Path) -> dict:
+    with open(path, encoding="utf-8") as file:
+        config = yaml.safe_load(file)
+    required = {"model_name", "direction", "train_file", "output_dir"}
+    missing = required - config.keys()
+    if missing:
+        raise ValueError(f"Missing config keys: {', '.join(sorted(missing))}")
+    return config
+
+
+def train(config_path: str | Path) -> None:
+    config = read_config(config_path)
+    model_name = config["model_name"]
+    tokenizer = AutoTokenizer.from_pretrained(model_name)
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = tokenizer.eos_token
+    tokenizer.padding_side = "right"
+
+    model = AutoModelForCausalLM.from_pretrained(
+        model_name,
+        torch_dtype=torch.bfloat16 if torch.cuda.is_available() and torch.cuda.is_bf16_supported() else None,
+    )
+    model.config.pad_token_id = tokenizer.pad_token_id
+    if config.get("use_lora", True):
+        model = get_peft_model(model, LoraConfig(
+            task_type=TaskType.CAUSAL_LM,
+            r=config.get("lora_r", 16),
+            lora_alpha=config.get("lora_alpha", 32),
+            lora_dropout=config.get("lora_dropout", 0.05),
+            target_modules=config.get("target_modules", ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]),
+        ))
+        model.print_trainable_parameters()
+
+    max_length = config.get("max_length", 512)
+    # Reserve a stable portion of the original corpus for validation. Synthetic
+    # examples are appended only to training, and test files are never read here.
+    original_pairs = load_parallel_file(config["train_file"], config["direction"])
+    indices = list(range(len(original_pairs)))
+    random.Random(config.get("seed", 65)).shuffle(indices)
+    validation_count = max(1, round(len(indices) * config.get("validation_fraction", 0.1)))
+    validation_indices = set(indices[:validation_count])
+    validation_pairs = [pair for i, pair in enumerate(original_pairs) if i in validation_indices]
+    train_pairs = [pair for i, pair in enumerate(original_pairs) if i not in validation_indices]
+    synthetic_file = config.get("synthetic_train_file")
+    if synthetic_file:
+        train_pairs.extend(load_parallel_file(synthetic_file, config["direction"]))
+    train_data = tokenize_pairs(tokenizer, train_pairs, config["direction"], max_length)
+    validation_data = tokenize_pairs(tokenizer, validation_pairs, config["direction"], max_length)
+
+    args = TrainingArguments(
+        output_dir=config["output_dir"],
+        num_train_epochs=config.get("num_train_epochs", 3),
+        per_device_train_batch_size=config.get("per_device_train_batch_size", 4),
+        per_device_eval_batch_size=config.get("per_device_eval_batch_size", 4),
+        gradient_accumulation_steps=config.get("gradient_accumulation_steps", 4),
+        learning_rate=config.get("learning_rate", 2.0e-4),
+        weight_decay=config.get("weight_decay", 0.01),
+        warmup_ratio=config.get("warmup_ratio", 0.03),
+        logging_steps=config.get("logging_steps", 10),
+        save_strategy="epoch",
+        evaluation_strategy="epoch",
+        load_best_model_at_end=True,
+        metric_for_best_model="eval_loss",
+        greater_is_better=False,
+        save_total_limit=2,
+        bf16=torch.cuda.is_available() and torch.cuda.is_bf16_supported(),
+        fp16=torch.cuda.is_available() and not torch.cuda.is_bf16_supported(),
+        report_to="none",
+        seed=config.get("seed", 65),
+        data_seed=config.get("seed", 65),
+    )
+    trainer = Trainer(
+        model=model,
+        args=args,
+        train_dataset=train_data,
+        eval_dataset=validation_data,
+        data_collator=TranslationCollator(tokenizer),
+        tokenizer=tokenizer,
+    )
+    trainer.train()
+    trainer.save_model()
+    tokenizer.save_pretrained(config["output_dir"])
+    run_info = {**config, "train_examples": len(train_pairs), "validation_examples": len(validation_pairs)}
+    Path(config["output_dir"], "run_config.json").write_text(json.dumps(run_info, indent=2) + "\n", encoding="utf-8")
