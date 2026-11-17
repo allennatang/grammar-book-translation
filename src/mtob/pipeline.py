@@ -5,11 +5,11 @@ from pathlib import Path
 from typing import Literal
 
 import torch
-from .rule_selection import get_rule_classifier, retrieve_rules
+
 from .data import load_all_resources
 from .prompting import make_prompt
 from .retrieval import retrieve_parallel_examples, retrieve_rules_cached, retrieve_words
-
+from .rule_selection import retrieve_rules
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -17,14 +17,14 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 @dataclass
 class Args:
     sentence: str = ""
-    model_name: str = ""
+    model_name: str = "Qwen/Qwen3.8-27B"
     direction: Literal["ke", "ek"] = "ek"
     wordlist_path: str = str(PROJECT_ROOT / "data/resources/wordlist.json")
     parallel_data_path: str = str(PROJECT_ROOT / "data/splits/train_examples.json")
     rules_path: str = str(PROJECT_ROOT / "data/resources/zhuangrules/data/kalamang/code_rules_eng2kgv.json")
     cached_rule_scores_path: str = str(PROJECT_ROOT / "data/rule_caches/xlr_mtob")
-    words_per_token: int = 2
-    reference_sentences_per_token: int = 2
+    n_words: int = 2
+    n_sentences: int = 2
     use_reference_sentences: bool = True
     use_rules: bool = True
     use_cached_rules: bool = True
@@ -82,13 +82,13 @@ def prepare_sentence(sentence: str, args: Args, resources) -> dict:
     source_language = "kalamang" if args.direction == "ke" else "english"
 
     word_examples = retrieve_words(
-        words, wordlist, args.words_per_token, source_language
+        words, wordlist, args.n_words, source_language
     )
     reference_examples = (
         retrieve_parallel_examples(
             words,
             parallel_data,
-            args.reference_sentences_per_token,
+            args.n_sentences,
             source_language,
         )
         if args.use_reference_sentences
@@ -148,5 +148,3 @@ def run_pipeline_batch(sentences: list[str], args: Args, model_tokenizer=None, r
         batch_results[i]["translation"] = translations[i]
 
     return batch_results
-
-

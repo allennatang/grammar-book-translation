@@ -1,5 +1,33 @@
 #!/usr/bin/env python3
-"""Run either the current retrieval pipeline or the historical baseline."""
+"""Run translation pipeline to generate fine-tuning data
+
+python scripts/run_translation.py \
+  --input-file data/splits/xlr_mtob/train_full_parallel.json \
+  --direction ek \
+  --model-name Qwen/Qwen3.8-27B \
+  --cached-rule-scores-path data/rule_caches/xlr_mtob
+
+Translate all FLORES+ English sentences (dev and devtest) with its cache:
+
+python scripts/run_translation.py \
+  --input-file data/splits/xlr_mtob/flores_dev_examples_en-gn.json \
+  --direction ek \
+  --model-name Qwen/Qwen3.8-27B \
+  --cached-rule-scores-path data/rule_caches/flores_plus
+
+python scripts/run_translation.py \
+  --input-file data/splits/xlr_mtob/flores_devtest_examples_en-gn.json \
+  --direction ek \
+  --model-name Qwen/Qwen3.8-27B \
+  --cached-rule-scores-path data/rule_caches/flores_plus
+
+Add --no-rules or --include-rule-code for the other rule ablations. Output paths
+are generated from the model, dataset, split, direction, and retrieval settings.
+Pass --output to override the generated path.
+
+  --no-rules
+  --include-rule-code
+"""
 
 import argparse
 import json
@@ -12,6 +40,35 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 
+def generated_output_path(args) -> Path:
+    if args.input_file:
+        stem = args.input_file.stem
+        if stem.startswith("flores_devtest"):
+            dataset, split = "flores_plus", "devtest"
+        elif stem.startswith("flores_dev"):
+            dataset, split = "flores_plus", "dev"
+        elif stem == "train_full_parallel":
+            dataset, split = "xlr_mtob", "train"
+        else:
+            dataset, split = args.input_file.parent.name, stem
+    else:
+        dataset, split = "sentences", "batch" if len(args.sentence) > 1 else "single"
+
+    if args.no_rules:
+        ablation = "no_rules"
+    elif args.include_rule_code:
+        ablation = "rules_with_code"
+    else:
+        ablation = "rules"
+    if not args.no_rules:
+        ablation += "_cached" if not args.no_cached_rules else "_live"
+
+    n_sentences = 0 if args.no_reference_sentences else args.n_sentences
+    filename = f"{args.direction}_{ablation}_n_words={args.n_words}_n_sentences={n_sentences}_max={args.max_new_tokens}.json"
+    model = args.model_name.replace("/", "_")
+    return ROOT / "results" / model / dataset / split / filename
+
+
 def read_examples(path: Path, direction: str) -> list[tuple[str, str | None]]:
     data = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(data, list):
@@ -22,7 +79,7 @@ def read_examples(path: Path, direction: str) -> list[tuple[str, str | None]]:
         if isinstance(item, str):
             examples.append((item, None))
         elif isinstance(item, dict):
-            sentence = item.get(source_key)
+            sentence = item.get(source_key) or (item.get("en") if direction == "ek" else None)
             if sentence:
                 examples.append((sentence, item.get("ground_truth")))
     return examples
@@ -38,11 +95,11 @@ def run_retrieval(argv: list[str]) -> None:
     source.add_argument("--sentence", action="append", help="Sentence to translate; repeat for a batch")
     source.add_argument("--input-file", type=Path, help="JSON list of sentences or MTOB examples")
     parser.add_argument("--direction", choices=("ke", "ek"), default="ek")
-    parser.add_argument("--model-name", required=True)
-    parser.add_argument("--output", type=Path, help="Write results as JSON (default: stdout)")
+    parser.add_argument("--model-name", default="Qwen/Qwen3.8-27B")
+    parser.add_argument("--output", type=Path, help="Override the generated result path")
     parser.add_argument("--batch-size", type=int, default=4)
-    parser.add_argument("--words-per-token", type=int, default=2)
-    parser.add_argument("--reference-sentences-per-token", type=int, default=2)
+    parser.add_argument("--n-words", type=int, default=2)
+    parser.add_argument("--n-sentences", type=int, default=2)
     parser.add_argument("--no-reference-sentences", action="store_true")
     parser.add_argument("--no-rules", action="store_true")
     parser.add_argument("--no-cached-rules", action="store_true")
@@ -57,6 +114,7 @@ def run_retrieval(argv: list[str]) -> None:
     args = parser.parse_args(argv)
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
+    args.output = args.output or generated_output_path(args)
 
     examples = (
         [(sentence, None) for sentence in args.sentence]
@@ -70,8 +128,8 @@ def run_retrieval(argv: list[str]) -> None:
     pipeline_args = SimpleNamespace(
         model_name=args.model_name,
         direction=args.direction,
-        words_per_token=args.words_per_token,
-        reference_sentences_per_token=args.reference_sentences_per_token,
+        n_words=args.n_words,
+        n_sentences=args.n_sentences,
         include_rule_code=args.include_rule_code,
         refusal_rerun=args.refusal_rerun,
         max_new_tokens=args.max_new_tokens,
@@ -97,11 +155,9 @@ def run_retrieval(argv: list[str]) -> None:
         if ground_truth:
             result["ground_truth"] = ground_truth
     payload = json.dumps(results, indent=2, ensure_ascii=False)
-    if args.output:
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        args.output.write_text(payload + "\n", encoding="utf-8")
-    else:
-        print(payload)
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(payload + "\n", encoding="utf-8")
+    print(f"Saved {args.output}")
 
 
 def main() -> None:
