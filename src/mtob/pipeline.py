@@ -56,7 +56,7 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
                 ],
                 tokenize=False,
                 add_generation_prompt=True,
-                enable_thinking=False
+                enable_thinking=False # instruct mode: disable thinking
             )
         model_prompts.append(p)
 
@@ -67,7 +67,12 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
         generated = model.generate(
             **inputs,
             max_new_tokens=max_new_tokens,
-            do_sample=False,
+            # instruct mode parameters
+            do_sample=True,
+            temperature=0.7,
+            top_p=0.80,
+            top_k=20,
+            repetition_penalty=1.0,
         )
 
     outputs = tokenizer.batch_decode(
