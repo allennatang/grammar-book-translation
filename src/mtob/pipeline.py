@@ -22,7 +22,7 @@ class Args:
     wordlist_path: str = str(PROJECT_ROOT / "data/resources/wordlist.json")
     parallel_data_path: str = str(PROJECT_ROOT / "data/splits/train_examples.json")
     rules_path: str = str(PROJECT_ROOT / "data/resources/zhuangrules/data/kalamang/code_rules_eng2kgv.json")
-    cached_rule_scores_path: str = str(PROJECT_ROOT / "data/resources/zhuangrules/data/kalamang/kalamang_rules_all.json")
+    cached_rule_scores_path: str = str(PROJECT_ROOT / "data/rule_caches/xlr_mtob")
     words_per_token: int = 2
     reference_sentences_per_token: int = 2
     use_reference_sentences: bool = True

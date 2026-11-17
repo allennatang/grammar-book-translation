@@ -53,7 +53,7 @@ def run_retrieval(argv: list[str]) -> None:
     parser.add_argument("--wordlist-path", type=Path, default=ROOT / "data/resources/wordlist.json")
     parser.add_argument("--parallel-data-path", type=Path, default=ROOT / "data/splits/train_examples.json")
     parser.add_argument("--rules-path", type=Path, default=ROOT / "data/resources/zhuangrules/data/kalamang/code_rules_eng2kgv.json")
-    parser.add_argument("--cached-rule-scores-path", type=Path, default=ROOT / "data/resources/zhuangrules/data/kalamang/kalamang_rules_all.json")
+    parser.add_argument("--cached-rule-scores-path", type=Path, default=ROOT / "data/rule_caches/xlr_mtob")
     args = parser.parse_args(argv)
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
