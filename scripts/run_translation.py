@@ -36,8 +36,11 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
+from tqdm import tqdm
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+CHUNK_SIZE = 100
 
 
 def generated_output_path(args) -> Path:
@@ -142,21 +145,69 @@ def run_retrieval(argv: list[str]) -> None:
         use_rules=not args.no_rules,
         use_cached_rules=not args.no_cached_rules,
     )
-    resources = load_all_resources(pipeline_args)
-    model_tokenizer = None if args.debug else get_rule_classifier(args.model_name)
-
-    results = []
-    for start in range(0, len(sentences), args.batch_size):
-        batch = sentences[start:start + args.batch_size]
-        results.extend(run_pipeline_batch(
-            batch, pipeline_args, model_tokenizer=model_tokenizer, resources=resources
-        ))
-    for result, (_, ground_truth) in zip(results, examples):
-        if ground_truth:
-            result["ground_truth"] = ground_truth
-    payload = json.dumps(results, indent=2, ensure_ascii=False)
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(payload + "\n", encoding="utf-8")
+    chunks = [
+        examples[start:start + CHUNK_SIZE]
+        for start in range(0, len(examples), CHUNK_SIZE)
+    ]
+    checkpoints = [
+        args.output.with_name(f"{args.output.stem}_chunk_{index}{args.output.suffix}")
+        for index in range(1, len(chunks) + 1)
+    ]
+    pending = any(not checkpoint.exists() for checkpoint in checkpoints)
+    resources = load_all_resources(pipeline_args) if pending else None
+    model_tokenizer = None
+    results = []
+    for index, (chunk_examples, checkpoint) in enumerate(
+        zip(chunks, checkpoints), start=1
+    ):
+        if checkpoint.exists():
+            chunk_results = json.loads(checkpoint.read_text(encoding="utf-8"))
+            expected_sources = [sentence for sentence, _ in chunk_examples]
+            if [result.get("source") for result in chunk_results] != expected_sources:
+                raise ValueError(f"Checkpoint does not match input: {checkpoint}")
+            print(f"Reused {checkpoint}", flush=True)
+        else:
+            chunk_results = []
+            chunk_sentences = [sentence for sentence, _ in chunk_examples]
+            with tqdm(
+                total=len(chunk_sentences),
+                desc=f"Chunk {index}/{len(chunks)}",
+                unit="sentence",
+                file=sys.stdout,
+                dynamic_ncols=True,
+            ) as progress:
+                progress.refresh()
+                if not args.debug and model_tokenizer is None:
+                    progress.set_postfix_str("loading model", refresh=True)
+                    model_tokenizer = get_rule_classifier(args.model_name)
+                    progress.set_postfix_str("", refresh=True)
+                for start in range(0, len(chunk_sentences), args.batch_size):
+                    batch = chunk_sentences[start:start + args.batch_size]
+                    chunk_results.extend(run_pipeline_batch(
+                        batch,
+                        pipeline_args,
+                        model_tokenizer=model_tokenizer,
+                        resources=resources,
+                    ))
+                    progress.update(len(batch))
+                    progress.refresh()
+            for result, (_, ground_truth) in zip(chunk_results, chunk_examples):
+                if ground_truth:
+                    result["ground_truth"] = ground_truth
+            temporary = checkpoint.with_suffix(checkpoint.suffix + ".tmp")
+            temporary.write_text(
+                json.dumps(chunk_results, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
+            temporary.replace(checkpoint)
+            print(f"Saved {checkpoint}", flush=True)
+        results.extend(chunk_results)
+
+    payload = json.dumps(results, indent=2, ensure_ascii=False)
+    temporary = args.output.with_suffix(args.output.suffix + ".tmp")
+    temporary.write_text(payload + "\n", encoding="utf-8")
+    temporary.replace(args.output)
     print(f"Saved {args.output}")
 
 
