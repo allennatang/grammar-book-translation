@@ -11,7 +11,15 @@ python src/mtob/generate_rule_caches.py \
 # XLR-MTOB
 python src/mtob/generate_rule_caches.py \
   --dataset mtob \
-  --model Qwen/Qwen3.8-27B
+  --model Qwen/Qwen3.8-27B \
+  --batch-size 4
+
+# XLR-MTOB test set
+python src/mtob/generate_rule_caches.py \
+  --dataset mtob \
+  --input-file data/splits/xlr_mtob/test_examples_ek_full.json \
+  --output-dir data/rule_caches/xlr_mtob_test \
+  --model Qwen/Qwen3.8-27B \
   --batch-size 4
 
 Use batch-size 4 for 4 GPU, batch-size 2 for 2 GPU.
@@ -36,23 +44,20 @@ from tqdm import tqdm
 def read_pairs(path: Path) -> list[dict]:
     pairs = []
     for index, item in enumerate(json.loads(path.read_text(encoding="utf-8"))):
-        if not item.get("original") or not item.get("translation"):
+        translation = item.get("ground_truth") or item.get("translation")
+        if not item.get("original") or not translation:
             raise ValueError(f"No translation in {path} row {index}")
         pairs.append(
             {
                 "eng": item["original"],
-                "kgv": item["translation"],
+                "kgv": translation,
                 "id": f"{path.stem}-{item.get('id', index)}",
             }
         )
     return pairs
 
 
-def read_flores_pairs() -> list[dict]:
-    from datasets import load_dataset
-
-    dataset = load_dataset("openlanguagedata/flores_plus", "eng_Latn")
-
+def flores_pairs(dataset) -> list[dict]:
     return [
         {
             "eng": item["text"],
@@ -62,6 +67,12 @@ def read_flores_pairs() -> list[dict]:
         for item in rows
         if item["iso_639_3"] == "eng" and item["iso_15924"] == "Latn"
     ]
+
+
+def read_flores_pairs() -> list[dict]:
+    from datasets import load_dataset
+
+    return flores_pairs(load_dataset("openlanguagedata/flores_plus", "eng_Latn"))
 
 
 def deduplicate_pairs(pairs):
@@ -125,6 +136,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", "--model-name", dest="model_name", required=True)
     parser.add_argument("--dataset", choices=("mtob", "flores"), required=True)
+    parser.add_argument("--input-file", type=Path)
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument(
         "--rules-path",
@@ -139,12 +151,19 @@ def main():
     args = parser.parse_args()
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
+    if args.dataset == "flores" and args.input_file:
+        parser.error("--input-file is only supported with --dataset mtob")
 
     if args.dataset == "mtob":
-        pairs = deduplicate_pairs(
-            read_pairs(Path("data/splits/xlr_mtob/train_full_parallel.json"))
+        input_file = args.input_file or Path(
+            "data/splits/xlr_mtob/train_full_parallel.json"
         )
-        args.output_dir = args.output_dir or Path("data/rule_caches/xlr_mtob")
+        pairs = deduplicate_pairs(read_pairs(input_file))
+        args.output_dir = args.output_dir or (
+            Path("data/rule_caches/xlr_mtob")
+            if args.input_file is None
+            else Path("data/rule_caches") / input_file.stem
+        )
     else:
         pairs = read_flores_pairs()
         args.output_dir = args.output_dir or Path("data/rule_caches/flores_plus")
