@@ -9,7 +9,7 @@ from .types import CachedRulesEntry, DictionaryEntry, Example, Rule
 
 def load_rule_cache(path) -> list[CachedRulesEntry]:
     path = Path(path)
-    paths = [path] if path.is_file() else sorted(path.glob("*_data_*.json"))
+    paths = [path] if path.is_file() else sorted(path.glob("chunk_*.json"))
     if not paths:
         raise FileNotFoundError(f"No rule-cache files found at {path}")
     ret: dict[str, CachedRulesEntry] = {}

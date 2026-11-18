@@ -5,13 +5,13 @@ Example usage:
 # FLORES 200
 python src/mtob/generate_rule_caches.py \
   --dataset flores \
-  --model Qwen/Qwen2.5-0.5B \
+  --model Qwen/Qwen3.8-27B \
   --batch-size 4
 
 # XLR-MTOB
 python src/mtob/generate_rule_caches.py \
   --dataset mtob \
-  --model Qwen/Qwen2.5-0.5B
+  --model Qwen/Qwen3.8-27B
   --batch-size 4
 
 Use batch-size 4 for 4 GPU, batch-size 2 for 2 GPU.
