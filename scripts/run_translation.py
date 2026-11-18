@@ -7,6 +7,14 @@ python scripts/run_translation.py \
   --model-name Qwen/Qwen3.8-27B \
   --cached-rule-scores-path data/rule_caches/xlr_mtob
 
+Translate all 100 XLR-MTOB English-to-Kalamang test sentences with its cache:
+
+python scripts/run_translation.py \
+  --input-file data/splits/xlr_mtob/test_examples_ek_full.json \
+  --direction ek \
+  --model-name Qwen/Qwen3.8-27B \
+  --cached-rule-scores-path data/rule_caches/xlr_mtob_test
+
 Translate all FLORES+ English sentences (dev and devtest) with its cache:
 
 python scripts/run_translation.py \
