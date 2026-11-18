@@ -36,8 +36,6 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
-from tqdm import tqdm
-
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -148,13 +146,11 @@ def run_retrieval(argv: list[str]) -> None:
     model_tokenizer = None if args.debug else get_rule_classifier(args.model_name)
 
     results = []
-    with tqdm(total=len(sentences), desc="Translating", unit="sentence") as progress:
-        for start in range(0, len(sentences), args.batch_size):
-            batch = sentences[start:start + args.batch_size]
-            results.extend(run_pipeline_batch(
-                batch, pipeline_args, model_tokenizer=model_tokenizer, resources=resources
-            ))
-            progress.update(len(batch))
+    for start in range(0, len(sentences), args.batch_size):
+        batch = sentences[start:start + args.batch_size]
+        results.extend(run_pipeline_batch(
+            batch, pipeline_args, model_tokenizer=model_tokenizer, resources=resources
+        ))
     for result, (_, ground_truth) in zip(results, examples):
         if ground_truth:
             result["ground_truth"] = ground_truth
