@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from ..prompting import make_prompt as make_pipeline_prompt
+
 
 def read_json_records(path: str | Path) -> list[dict[str, Any]]:
     """Read either a JSON array or JSON Lines file."""
@@ -32,8 +34,8 @@ def load_parallel_file(path: str | Path, direction: str) -> list[tuple[str, str]
     for index, row in enumerate(read_json_records(path)):
         if not isinstance(row, dict) or _is_canary(row):
             continue
-        if "source" in row and "target" in row:
-            source, target = row["source"], row["target"]
+        if "source" in row and "translation" in row:
+            source, target = row["source"], row["translation"]
         elif "original" in row and "translation" in row:
             source, target = (row["original"], row["translation"]) if direction == "ek" else (row["translation"], row["original"])
         else:
@@ -55,12 +57,26 @@ def load_training_pairs(config: dict[str, Any]) -> list[tuple[str, str]]:
     return pairs
 
 
-def make_prompt(tokenizer, source: str, direction: str) -> str:
-    source_language, target_language = (("English", "Kalamang") if direction == "ek" else ("Kalamang", "English"))
-    messages = [
-        {"role": "system", "content": f"Translate from {source_language} to {target_language}. Return only the translation."},
-        {"role": "user", "content": source},
+def _prompt_messages(source: str, direction: str) -> list[dict[str, str]]:
+    system_prompt, user_prompt = make_pipeline_prompt(
+        source=source,
+        wordlist_examples=[],
+        reference_sentence_examples=[],
+        rules=[],
+        direction=direction,
+        use_wordlist=False,
+        use_reference_sentences=False,
+        use_rules=False,
+    )
+    return [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": user_prompt},
     ]
+
+
+def make_prompt(tokenizer, source: str, direction: str) -> str:
+    """Format a training source with the pipeline's translation instructions."""
+    messages = _prompt_messages(source, direction)
     return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
 
 
@@ -71,8 +87,7 @@ def tokenize_pairs(tokenizer, pairs: list[tuple[str, str]], direction: str, max_
         prompt = make_prompt(tokenizer, source, direction)
         full = tokenizer.apply_chat_template(
             [
-                {"role": "system", "content": f"Translate from {'English' if direction == 'ek' else 'Kalamang'} to {'Kalamang' if direction == 'ek' else 'English'}. Return only the translation."},
-                {"role": "user", "content": source},
+                *_prompt_messages(source, direction),
                 {"role": "assistant", "content": target},
             ],
             tokenize=False,
