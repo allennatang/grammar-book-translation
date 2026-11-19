@@ -12,4 +12,5 @@ dependencies:
       - typed-argument-parser
       - tqdm
       - evaluate
+      - datasets
       - pyzipper

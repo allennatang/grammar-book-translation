@@ -2,8 +2,30 @@
 
 import json
 from collections import defaultdict
+from pathlib import Path
 
 from .types import CachedRulesEntry, DictionaryEntry, Example, Rule
+
+
+def load_rule_cache(path) -> list[CachedRulesEntry]:
+    path = Path(path)
+    paths = [path] if path.is_file() else sorted(path.glob("chunk_*.json"))
+    if not paths:
+        raise FileNotFoundError(f"No rule-cache files found at {path}")
+    ret: dict[str, CachedRulesEntry] = {}
+    for p in paths:
+        with p.open(encoding="utf-8") as f:
+            entries: list[CachedRulesEntry] = json.load(f)
+            for entry in entries:
+                if entry["id"] not in ret:
+                    ret[entry["id"]] = {
+                        "id": entry["id"],
+                        "description": entry["description"],
+                        "examples": [],
+                    }
+                merged = ret[entry["id"]]
+                merged["examples"].extend(entry["examples"])
+    return list(ret.values())
 
 
 def load_all_resources(args):
@@ -21,8 +43,7 @@ def load_all_resources(args):
 
     with open(args.rules_path, encoding="utf-8") as file:
         rules: list[Rule] = json.load(file)
-    with open(args.cached_rule_scores_path, encoding="utf-8") as file:
-        rules_cache: list[CachedRulesEntry] = json.load(file)
+    rules_cache = load_rule_cache(args.cached_rule_scores_path)
 
     rules_by_id = {rule["rule_id"]: rule for rule in rules}
     cached_rules: dict[str, list[Rule]] = defaultdict(list)
