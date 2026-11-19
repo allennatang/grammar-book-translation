@@ -1,6 +1,8 @@
 """Train a chat-tuned causal language model on MTOB parallel examples."""
 
 import json
+import inspect
+import math
 import random
 from pathlib import Path
 
@@ -77,7 +79,7 @@ def train(config_path: str | Path) -> None:
     train_data = tokenize_pairs(tokenizer, train_pairs, config["direction"], max_length)
     validation_data = tokenize_pairs(tokenizer, validation_pairs, config["direction"], max_length)
 
-    args = TrainingArguments(
+    training_args = dict(
         output_dir=config["output_dir"],
         num_train_epochs=config.get("num_train_epochs", 3),
         per_device_train_batch_size=config.get("per_device_train_batch_size", 4),
@@ -85,7 +87,6 @@ def train(config_path: str | Path) -> None:
         gradient_accumulation_steps=config.get("gradient_accumulation_steps", 4),
         learning_rate=config.get("learning_rate", 2.0e-4),
         weight_decay=config.get("weight_decay", 0.01),
-        warmup_ratio=config.get("warmup_ratio", 0.03),
         logging_steps=config.get("logging_steps", 10),
         save_strategy="epoch",
         evaluation_strategy="epoch",
@@ -99,14 +100,29 @@ def train(config_path: str | Path) -> None:
         seed=config.get("seed", 65),
         data_seed=config.get("seed", 65),
     )
-    trainer = Trainer(
+    supported_args = inspect.signature(TrainingArguments.__init__).parameters
+    if "warmup_ratio" in supported_args:
+        training_args["warmup_ratio"] = config.get("warmup_ratio", 0.03)
+    else:
+        batch_size = config.get("per_device_train_batch_size", 4)
+        accumulation = config.get("gradient_accumulation_steps", 4)
+        updates_per_epoch = math.ceil(math.ceil(len(train_data) / batch_size) / accumulation)
+        total_updates = updates_per_epoch * config.get("num_train_epochs", 3)
+        training_args["warmup_steps"] = round(total_updates * config.get("warmup_ratio", 0.03))
+    if "evaluation_strategy" not in supported_args and "eval_strategy" in supported_args:
+        training_args["eval_strategy"] = "epoch"
+        training_args.pop("evaluation_strategy")
+    args = TrainingArguments(**training_args)
+    trainer_args = dict(
         model=model,
         args=args,
         train_dataset=train_data,
         eval_dataset=validation_data,
         data_collator=TranslationCollator(tokenizer),
-        tokenizer=tokenizer,
     )
+    trainer_tokenizer_arg = "processing_class" if "processing_class" in inspect.signature(Trainer.__init__).parameters else "tokenizer"
+    trainer_args[trainer_tokenizer_arg] = tokenizer
+    trainer = Trainer(**trainer_args)
     trainer.train()
     trainer.save_model()
     tokenizer.save_pretrained(config["output_dir"])
