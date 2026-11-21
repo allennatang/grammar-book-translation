@@ -44,6 +44,18 @@ def train(config_path: str | Path) -> None:
     config = read_config(config_path)
     model_name = config["model_name"]
     tokenizer = AutoTokenizer.from_pretrained(model_name)
+    if tokenizer.chat_template is None and model_name == "meta-llama/Llama-3.1-8B":
+        # The base Llama checkpoint has no chat template. Use the native Llama 3
+        # message markers so its SFT data matches the format used by Instruct.
+        tokenizer.chat_template = (
+            "{{- bos_token }}"
+            "{% for message in messages %}"
+            "{{- '<|start_header_id|>' + message['role'] + '<|end_header_id|>\\n\\n' + message['content'] + '<|eot_id|>' }}"
+            "{% endfor %}"
+            "{% if add_generation_prompt %}"
+            "{{- '<|start_header_id|>assistant<|end_header_id|>\\n\\n' }}"
+            "{% endif %}"
+        )
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = "right"
