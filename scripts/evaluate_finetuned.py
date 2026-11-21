@@ -19,6 +19,7 @@ def main():
     parser.add_argument("config", type=Path)
     parser.add_argument("--test-file", type=Path, help="Defaults to data/splits/test_examples_<direction>.json")
     parser.add_argument("--output", type=Path, help="Defaults to results/finetune/<run>/predictions.json")
+    parser.add_argument("--adapter-dir", type=Path, help="Override the adapter directory saved in the config")
     args = parser.parse_args()
     config = read_config(args.config)
     direction = config["direction"]
@@ -28,7 +29,7 @@ def main():
     from peft import AutoPeftModelForCausalLM
     from transformers import AutoTokenizer
 
-    model_dir = config["output_dir"]
+    model_dir = args.adapter_dir or Path(config["output_dir"])
     tokenizer = AutoTokenizer.from_pretrained(model_dir)
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
@@ -52,6 +53,7 @@ def main():
                 max_new_tokens=config.get("max_new_tokens", 128),
                 do_sample=False,
                 pad_token_id=tokenizer.pad_token_id,
+                enable_thinking=False
             )
         prediction = tokenizer.decode(generated[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
         record = {"source": source, "translation": prediction}

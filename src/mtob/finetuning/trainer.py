@@ -45,6 +45,8 @@ def train(config_path: str | Path) -> None:
     config = read_config(config_path)
     model_name = config["model_name"]
     tokenizer = AutoTokenizer.from_pretrained(model_name)
+
+    ### Llama chat template, ignore for now
     if tokenizer.chat_template is None and model_name == "meta-llama/Llama-3.1-8B":
         # The base Llama checkpoint has no chat template. Use the native Llama 3
         # message markers so its SFT data matches the format used by Instruct.
