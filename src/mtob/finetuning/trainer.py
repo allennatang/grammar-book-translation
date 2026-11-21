@@ -76,15 +76,20 @@ def train(config_path: str | Path) -> None:
         model.print_trainable_parameters()
 
     max_length = config.get("max_length", 512)
-    # Reserve a stable portion of the original corpus for validation. Synthetic
-    # examples are appended only to training, and test files are never read here.
+    # Use an explicit validation file when supplied; otherwise reserve a stable
+    # portion of the original corpus. Synthetic examples are training-only.
     original_pairs = load_parallel_file(config["train_file"], config["direction"])
-    indices = list(range(len(original_pairs)))
-    random.Random(config.get("seed", 65)).shuffle(indices)
-    validation_count = max(1, round(len(indices) * config.get("validation_fraction", 0.1)))
-    validation_indices = set(indices[:validation_count])
-    validation_pairs = [pair for i, pair in enumerate(original_pairs) if i in validation_indices]
-    train_pairs = [pair for i, pair in enumerate(original_pairs) if i not in validation_indices]
+    validation_file = config.get("validation_file")
+    if validation_file:
+        train_pairs = original_pairs
+        validation_pairs = load_parallel_file(validation_file, config["direction"])
+    else:
+        indices = list(range(len(original_pairs)))
+        random.Random(config.get("seed", 65)).shuffle(indices)
+        validation_count = max(1, round(len(indices) * config.get("validation_fraction", 0.1)))
+        validation_indices = set(indices[:validation_count])
+        validation_pairs = [pair for i, pair in enumerate(original_pairs) if i in validation_indices]
+        train_pairs = [pair for i, pair in enumerate(original_pairs) if i not in validation_indices]
     synthetic_file = config.get("synthetic_train_file")
     if synthetic_file:
         train_pairs.extend(load_parallel_file(synthetic_file, config["direction"]))
