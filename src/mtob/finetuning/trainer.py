@@ -10,6 +10,7 @@ import torch
 import yaml
 from peft import LoraConfig, TaskType, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer, Trainer, TrainingArguments
+from transformers.trainer_utils import get_last_checkpoint
 
 from .data import load_parallel_file, tokenize_pairs
 
@@ -140,7 +141,10 @@ def train(config_path: str | Path) -> None:
     trainer_tokenizer_arg = "processing_class" if "processing_class" in inspect.signature(Trainer.__init__).parameters else "tokenizer"
     trainer_args[trainer_tokenizer_arg] = tokenizer
     trainer = Trainer(**trainer_args)
-    trainer.train()
+    resume_from_checkpoint = config.get("resume_from_checkpoint")
+    if resume_from_checkpoint is True:
+        resume_from_checkpoint = get_last_checkpoint(config["output_dir"])
+    trainer.train(resume_from_checkpoint=resume_from_checkpoint)
     trainer.save_model()
     tokenizer.save_pretrained(config["output_dir"])
     run_info = {**config, "train_examples": len(train_pairs), "validation_examples": len(validation_pairs)}
