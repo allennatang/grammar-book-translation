@@ -74,10 +74,24 @@ def _prompt_messages(source: str, direction: str) -> list[dict[str, str]]:
     ]
 
 
-def make_prompt(tokenizer, source: str, direction: str) -> str:
-    """Format a training source with the pipeline's translation instructions."""
+def make_prompt(
+    tokenizer,
+    source: str,
+    direction: str,
+    *,
+    enable_thinking: bool | None = None,
+) -> str:
+    """Format a source with pipeline instructions and optional template controls."""
     messages = _prompt_messages(source, direction)
-    return tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+    template_kwargs = {}
+    if enable_thinking is not None:
+        template_kwargs["enable_thinking"] = enable_thinking
+    return tokenizer.apply_chat_template(
+        messages,
+        tokenize=False,
+        add_generation_prompt=True,
+        **template_kwargs,
+    )
 
 
 def tokenize_pairs(tokenizer, pairs: list[tuple[str, str]], direction: str, max_length: int):

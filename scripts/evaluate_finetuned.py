@@ -45,7 +45,8 @@ def main():
             continue
         source = row["translation"] if direction == "ke" else row["original"]
         reference = row.get("ground_truth")
-        prompt = make_prompt(tokenizer, source, direction)
+        prompt_kwargs = {"enable_thinking": False} if "qwen" in config["model_name"].lower() else {}
+        prompt = make_prompt(tokenizer, source, direction, **prompt_kwargs)
         inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
         with torch.inference_mode():
             generated = model.generate(
@@ -53,7 +54,6 @@ def main():
                 max_new_tokens=config.get("max_new_tokens", 128),
                 do_sample=False,
                 pad_token_id=tokenizer.pad_token_id,
-                enable_thinking=False
             )
         prediction = tokenizer.decode(generated[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
         record = {"source": source, "translation": prediction}
