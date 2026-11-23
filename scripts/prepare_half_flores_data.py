@@ -26,10 +26,10 @@ def main() -> None:
         type=Path,
         default=ROOT / "results/Qwen_Qwen3.8-27B/flores_plus/dev/ek_rules_cached_n_words=2_n_sentences=2_max=128.json",
     )
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "data/finetune/half_flores")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "data/finetune")
     args = parser.parse_args()
 
-    mtob_pairs = load_parallel_file(ROOT / "data/splits/train_examples.json", "ek")
+    mtob_pairs = load_parallel_file(ROOT / "/home/mila/t/tanga/CODE/grammar-book-translation/results/Qwen_Qwen3.8-27B/xlr_mtob/train/ek_rules_cached_n_words=2_n_sentences=2_max=128.json", "ek")
     indices = list(range(len(mtob_pairs)))
     random.Random(args.seed).shuffle(indices)
     validation_count = max(1, round(len(indices) * 0.1))

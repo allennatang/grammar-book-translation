@@ -1,9 +1,9 @@
 # Qwen3.8-27B on the deterministic half-MTOB/half-FLORES pseudo-data condition.
 model_name: Qwen/Qwen3.8-27B
 direction: ek
-train_file: data/finetune/half_flores/mtob_train_half_seed65.json
-synthetic_train_file: data/finetune/half_flores/flores_dev_half_seed65.json
-validation_file: data/finetune/half_flores/mtob_validation_seed65.json
+train_file: data/finetune/mtob_train_half_seed65.json
+synthetic_train_file: data/finetune/flores_dev_half_seed65.json
+validation_file: data/finetune/mtob_validation_seed65.json
 test_file: data/splits/test_examples_ek.json
 output_dir: results/finetune/qwen38-27b-ek-half-mtob-half-flores-dev-a100
 max_length: 512

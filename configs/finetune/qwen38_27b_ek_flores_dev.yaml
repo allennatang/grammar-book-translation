@@ -1,9 +1,9 @@
 # Single A100 run: original MTOB training corpus plus Qwen-generated FLORES dev pairs.
 model_name: Qwen/Qwen3.8-27B
 direction: ek
-train_file: data/splits/train_examples.json
+train_file: data/finetune/mtob_train_seed65.json
 synthetic_train_file: /home/mila/t/tanga/CODE/grammar-book-translation/results/Qwen_Qwen3.8-27B/flores_plus/dev/ek_rules_cached_n_words=2_n_sentences=2_max=128.json
-validation_fraction: 0.1
+validation_file: data/finetune/mtob_validation_seed65.json
 test_file: data/splits/test_examples_ek.json
 output_dir: results/finetune/qwen38-27b-ek-flores-dev-a100
 max_length: 512

@@ -1,8 +1,8 @@
 # Qwen3.8-27B English-to-Kalamang on the fixed MTOB training partition only.
 model_name: Qwen/Qwen3.8-27B
 direction: ek
-train_file: data/finetune/half_flores/mtob_train_seed65.json
-validation_file: data/finetune/half_flores/mtob_validation_seed65.json
+train_file: data/finetune/mtob_train_seed65.json
+validation_file: data/finetune/mtob_validation_seed65.json
 test_file: data/splits/test_examples_ek.json
 output_dir: results/finetune/qwen38-27b-ek-mtob-only-a100
 max_length: 512
