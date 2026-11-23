@@ -38,8 +38,8 @@ def load_all_resources(args):
 
     with open(args.parallel_data_path, encoding="utf-8") as file:
         parallel_data: list[Example] = json.load(file)
-    # The first row is the benchmark canary, not a translation example.
-    parallel_data = parallel_data[1:]
+    if parallel_data and "big-bench-canary" in parallel_data[0]:
+        parallel_data = parallel_data[1:]
 
     with open(args.rules_path, encoding="utf-8") as file:
         rules: list[Rule] = json.load(file)

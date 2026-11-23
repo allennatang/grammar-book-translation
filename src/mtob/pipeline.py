@@ -25,6 +25,7 @@ class Args:
     cached_rule_scores_path: str = str(PROJECT_ROOT / "data/rule_caches/xlr_mtob")
     n_words: int = 2
     n_sentences: int = 2
+    use_wordlist: bool = True
     use_reference_sentences: bool = True
     use_rules: bool = True
     use_cached_rules: bool = True
@@ -47,8 +48,7 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
 
     model_prompts = []
     for system_p, user_p in prompts:
-        p = user_p
-        if "qwen" in model_name.lower():
+        if getattr(tokenizer, "chat_template", None):
             p = tokenizer.apply_chat_template(
                 [
                     {"role": "system", "content": system_p},
@@ -56,8 +56,10 @@ def generate(prompts: list[tuple[str, str]], model_name: str, max_new_tokens: in
                 ],
                 tokenize=False,
                 add_generation_prompt=True,
-                enable_thinking=False # instruct mode: disable thinking
+                **({"enable_thinking": False} if "qwen" in model_name.lower() else {}),
             )
+        else:
+            p = f"{system_p}\n\n{user_p}"
         model_prompts.append(p)
 
     inputs = tokenizer(model_prompts, return_tensors="pt", padding=True).to(model.device)
@@ -112,6 +114,7 @@ def prepare_sentence(sentence: str, args: Args, resources) -> dict:
         reference_sentence_examples=reference_examples,
         rules=rule_examples,
         direction=args.direction,
+        use_wordlist=args.use_wordlist,
         use_reference_sentences=args.use_reference_sentences,
         use_rules=args.use_rules,
         include_rule_code=args.include_rule_code,
