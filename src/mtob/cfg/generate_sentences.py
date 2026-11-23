@@ -1,43 +1,154 @@
+"""Generate transitive English examples and their Kalamang translations."""
+
+import argparse
+import json
+import random
+import re
 from pathlib import Path
-import nltk
 
-from nltk import CFG, ChartParser
-from nltk.parse.generate import generate
-from nltk.grammar import FeatureGrammar
-from nltk.parse import (
-    FeatureChartParser,
-    FeatureEarleyChartParser,
-    RecursiveDescentParser,  # Fixed import location
-)
 
-grammar_path = Path(__file__).resolve().with_name("mygrammar.cfg")
-grammar1 = nltk.CFG.fromstring(grammar_path.read_text(encoding="utf-8"))
+HERE = Path(__file__).resolve().parent
+WORDLIST_PATH = HERE.parents[2] / "data" / "resources" / "wordlist.json"
 
-### With prepositional phrase
-# grammar1 = nltk.CFG.fromstring("""
-#   S -> NP VP
-#   VP -> V NP | V NP PP
-#   PP -> P NP
-#   V -> "saw" | "ate" | "walked"
-#   NP -> "John" | "Mary" | "Bob" | Det N | Det N PP
-#   Det -> "a" | "an" | "the" | "my"
-#   N -> "man" | "dog" | "cat" | "telescope" | "park"
-#   P -> "in" | "on" | "by" | "with"
-#   """)
+IRREGULAR_LEMMAS = {
+    "am": "be", "are": "be", "is": "be", "was": "be", "were": "be",
+    "does": "do", "goes": "go", "has": "have",
+    "ate": "eat", "bit": "bite", "bought": "buy", "brought": "bring",
+    "came": "come", "did": "do", "drank": "drink", "drove": "drive",
+    "fell": "fall", "flew": "fly", "forgot": "forget", "gave": "give",
+    "got": "get", "had": "have", "heard": "hear", "held": "hold",
+    "kept": "keep", "knew": "know", "left": "leave", "lost": "lose",
+    "made": "make", "meant": "mean", "met": "meet", "paid": "pay",
+    "put": "put", "read": "read", "rode": "ride", "ran": "run",
+    "said": "say", "saw": "see", "sent": "send", "sat": "sit",
+    "slept": "sleep", "spoke": "speak", "spent": "spend", "stood": "stand",
+    "swam": "swim", "taught": "teach", "told": "tell", "thought": "think",
+    "took": "take", "understood": "understand", "wore": "wear", "won": "win",
+    "wrote": "write",
+}
 
-sentences = list(generate(grammar1))
 
-print(f"Generated {len(sentences)} sentences")
-#print(sentences)
-parser = ChartParser(grammar1)
+def load_lexicons():
+    """Build verified English-to-Kalamang noun and verb mappings from ke entries."""
+    with WORDLIST_PATH.open(encoding="utf-8") as wordlist_file:
+        data = json.load(wordlist_file)
 
-for sentence in sentences[:5]:
-    trees = list(parser.parse(sentence))
-    print(trees[0])
+    nouns = {}
+    verbs = {}
+    for kalamang, entry in data["ke"].items():
+        if not entry or len(entry) < 2 or not isinstance(entry[1], str):
+            continue
+        part_of_speech, english = entry[0], entry[1].strip()
+        if not english:
+            continue
+        if part_of_speech == "n":
+            nouns.setdefault(english, []).append(kalamang)
+        elif part_of_speech == "v":
+            lemma = normalize_verb(english)
+            # Keep this minimal fragment to single-word verbs so inflection and
+            # lexical lookup are unambiguous.
+            if re.fullmatch(r"[A-Za-z]+", lemma):
+                verbs.setdefault(lemma.casefold(), []).append(kalamang)
+    return nouns, verbs
 
-# sent = "Mary saw Bob".split()
-# rd_parser = RecursiveDescentParser(grammar1)
-# for tree in rd_parser.parse(sent):
-#     print(tree)
+
+def normalize_verb(form, known_lemmas=None):
+    """Map regular third-person/past forms and common irregulars to a lemma."""
+    word = form.strip().casefold()
+    if word in IRREGULAR_LEMMAS:
+        return IRREGULAR_LEMMAS[word]
+    if re.fullmatch(r"[a-z]+", word):
+        if word.endswith("ies") and len(word) > 3:
+            candidates = (word[:-3] + "y", word[:-3] + "ie")
+            return next((c for c in candidates if known_lemmas and c in known_lemmas), candidates[0])
+        if word.endswith("ied") and len(word) > 3:
+            return word[:-3] + "y"
+        if word.endswith(("ches", "shes", "xes", "zes", "sses", "oes")):
+            candidates = (word[:-2], word[:-1])
+            return next((c for c in candidates if known_lemmas and c in known_lemmas), candidates[0])
+        if word.endswith("s") and len(word) > 1:
+            candidate = word[:-1]
+            return candidate if known_lemmas is None or candidate in known_lemmas else word
+        if word.endswith("ed") and len(word) > 3:
+            stem = word[:-2]
+            if stem.endswith(stem[-1:] * 2) and len(stem) > 2:
+                return stem[:-1]
+            if stem.endswith(("c", "g", "v", "z")):
+                return stem + "e"
+            return stem
+    return word
+
+
+def inflect_third_person(lemma):
+    """Return the regular third-person singular form for a generated subject."""
+    if lemma.endswith("y") and len(lemma) > 1 and lemma[-2] not in "aeiou":
+        return lemma[:-1] + "ies"
+    if lemma.endswith("s"):
+        return lemma[:-1] + "sses"
+    if lemma.endswith(("x", "z", "ch", "sh", "o")):
+        return lemma + "es"
+    return lemma + "s"
+
+
+def generate_sentences(n=10, seed=None):
+    """Return n (English, Kalamang) transitive sentence pairs."""
+    if n < 0:
+        raise ValueError("n must be non-negative")
+    nouns, verbs = load_lexicons()
+    if not nouns or not verbs:
+        raise ValueError("The wordlist has no verified noun or verb equivalents")
+
+    rng = random.Random(seed)
+    english_nouns = list(nouns)
+    english_verbs = list(verbs)
+    pairs = []
+    for _ in range(n):
+        subject = rng.choice(english_nouns)
+        obj = rng.choice(english_nouns)
+        verb_lemma = rng.choice(english_verbs)
+        subject_kalamang = rng.choice(nouns[subject])
+        object_kalamang = rng.choice(nouns[obj])
+        verb_kalamang = rng.choice(verbs[verb_lemma])
+
+        verb_form = inflect_third_person(verb_lemma)
+        # T5: normalize the inflected form before using the lexical mapping.
+        normalized_lemma = normalize_verb(verb_form, verbs)
+        verb_kalamang = rng.choice(verbs[normalized_lemma])
+
+        def article(noun):
+            if rng.random() < 0.5:
+                return "the"
+            return "an" if noun[:1].casefold() in "aeiou" else "a"
+
+        determiner_subject = article(subject)
+        determiner_object = article(obj)
+        english = (
+            f"{determiner_subject} {subject} {verb_form} "
+            f"{determiner_object} {obj}"
+        )
+
+        # T1: use dictionary-verified equivalents. T2 omits determiners.
+        # T3 marks the direct object. T4 orders subject-object-verb.
+        kalamang = f"{subject_kalamang} {object_kalamang}=at {verb_kalamang}"
+        pairs.append((english, kalamang))
+    return pairs
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("n", nargs="?", type=int, default=10,
+                        help="number of sentence pairs to generate (default: 10)")
+    parser.add_argument("--seed", type=int, help="seed for repeatable output")
+    args = parser.parse_args()
+
+    for index, (english, kalamang) in enumerate(
+        generate_sentences(args.n, seed=args.seed), start=1
+    ):
+        print(f"{index}. EN: {english}")
+        print(f"   KA: {kalamang}")
+
+
+if __name__ == "__main__":
+    main()
 
 
