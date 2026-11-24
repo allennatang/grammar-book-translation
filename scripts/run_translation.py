@@ -74,8 +74,9 @@ def generated_output_path(args) -> Path:
     if not args.no_rules:
         ablation += "_cached" if not args.no_cached_rules else "_live"
 
+    n_words = 0 if args.no_wordlist else args.n_words
     n_sentences = 0 if args.no_reference_sentences else args.n_sentences
-    filename = f"{args.direction}_{ablation}_n_words={args.n_words}_n_sentences={n_sentences}_max={args.max_new_tokens}.json"
+    filename = f"{args.direction}_{ablation}_n_words={n_words}_n_sentences={n_sentences}_max={args.max_new_tokens}.json"
     model = args.model_name.replace("/", "_")
     return ROOT / "results" / model / dataset / split / filename
 
@@ -111,6 +112,7 @@ def run_retrieval(argv: list[str]) -> None:
     parser.add_argument("--batch-size", type=int, default=4)
     parser.add_argument("--n-words", type=int, default=2)
     parser.add_argument("--n-sentences", type=int, default=2)
+    parser.add_argument("--no-wordlist", action="store_true")
     parser.add_argument("--no-reference-sentences", action="store_true")
     parser.add_argument("--no-rules", action="store_true")
     parser.add_argument("--no-cached-rules", action="store_true")
@@ -141,6 +143,7 @@ def run_retrieval(argv: list[str]) -> None:
         direction=args.direction,
         n_words=args.n_words,
         n_sentences=args.n_sentences,
+        use_wordlist=not args.no_wordlist,
         include_rule_code=args.include_rule_code,
         refusal_rerun=args.refusal_rerun,
         max_new_tokens=args.max_new_tokens,
