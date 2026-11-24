@@ -27,20 +27,9 @@ TRANSITIVE_VERBS = {
 }
 
 IRREGULAR_LEMMAS = {
-    "am": "be", "are": "be", "is": "be", "was": "be", "were": "be",
-    "does": "do", "goes": "go", "has": "have",
-    "ate": "eat", "bit": "bite", "bought": "buy", "brought": "bring",
-    "came": "come", "did": "do", "drank": "drink", "drove": "drive",
-    "fell": "fall", "flew": "fly", "forgot": "forget", "gave": "give",
-    "got": "get", "had": "have", "heard": "hear", "held": "hold",
-    "kept": "keep", "knew": "know", "left": "leave", "lost": "lose",
-    "made": "make", "meant": "mean", "met": "meet", "paid": "pay",
-    "put": "put", "read": "read", "rode": "ride", "ran": "run",
-    "said": "say", "saw": "see", "sent": "send", "sat": "sit",
-    "slept": "sleep", "spoke": "speak", "spent": "spend", "stood": "stand",
-    "swam": "swim", "taught": "teach", "told": "tell", "thought": "think",
-    "took": "take", "understood": "understand", "wore": "wear", "won": "win",
-    "wrote": "write",
+    "does": "do",
+    "goes": "go",
+    "has": "have",
 }
 
 
@@ -57,6 +46,7 @@ def load_lexicons():
         part_of_speech, english = entry[0], entry[1].strip()
         if not english:
             continue
+        # Removes leading English article before using it as a noun in a generated sentence. Generator will add its own determiner.
         if part_of_speech == "n":
             english = re.sub(r"^(?:a|an|the)\s+", "", english, flags=re.IGNORECASE)
             if is_usable_noun(english):
@@ -120,7 +110,10 @@ def normalize_verb(form, known_lemmas=None):
 
 
 def inflect_third_person(lemma):
-    """Return the regular third-person singular form for a generated subject."""
+    """Return the third-person singular form for a generated subject."""
+    irregular_forms = {"do": "does", "go": "goes", "have": "has"}
+    if lemma in irregular_forms:
+        return irregular_forms[lemma]
     if lemma.endswith("y") and len(lemma) > 1 and lemma[-2] not in "aeiou":
         return lemma[:-1] + "ies"
     if lemma.endswith("s"):
