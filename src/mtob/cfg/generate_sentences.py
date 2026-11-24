@@ -9,6 +9,22 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 WORDLIST_PATH = HERE.parents[2] / "data" / "resources" / "wordlist.json"
+TRANSITIVE_VERBS = {
+    "add", "adjust", "answer", "arrange", "ask", "bite", "block", "blow",
+    "boil", "borrow", "braid", "break", "bring", "burn", "bury", "carry",
+    "carve", "catch", "change", "chase", "check", "chop", "close", "collect",
+    "comb", "connect", "consume", "cook", "count", "cut", "destroy", "divide",
+    "drag", "drill", "drink", "drop", "dry", "eat", "expel", "face", "fan",
+    "feel", "fight", "fill", "filter", "finish", "fold", "follow", "force",
+    "forget", "grab", "grow", "hand", "hang", "heap", "hear", "help", "hide",
+    "hit", "hold", "hug", "kindle", "know", "lead", "learn", "leave", "lick",
+    "lift", "like", "load", "lock", "marry", "massage", "measure", "meet", "mix",
+    "move", "nail", "open", "order", "paddle", "paint", "peel", "pestle", "plane",
+    "plant", "play", "pluck", "pour", "prevent", "prick", "promise", "pull", "punch",
+    "push", "put", "read", "receive", "record", "remember", "report", "rinse", "rock",
+    "roll", "scratch", "see", "send", "show", "smell", "squeeze", "take", "teach",
+    "tell", "touch", "use", "wash", "wear", "win", "write",
+}
 
 IRREGULAR_LEMMAS = {
     "am": "be", "are": "be", "is": "be", "was": "be", "were": "be",
@@ -42,14 +58,38 @@ def load_lexicons():
         if not english:
             continue
         if part_of_speech == "n":
-            nouns.setdefault(english, []).append(kalamang)
+            english = re.sub(r"^(?:a|an|the)\s+", "", english, flags=re.IGNORECASE)
+            if is_usable_noun(english):
+                nouns.setdefault(english, []).append(kalamang)
         elif part_of_speech == "v":
             lemma = normalize_verb(english)
             # Keep this minimal fragment to single-word verbs so inflection and
             # lexical lookup are unambiguous.
-            if re.fullmatch(r"[A-Za-z]+", lemma):
+            if lemma in TRANSITIVE_VERBS:
                 verbs.setdefault(lemma.casefold(), []).append(kalamang)
+    known_lemmas = set(verbs)
+    verbs = {
+        lemma: equivalents
+        for lemma, equivalents in verbs.items()
+        if normalize_verb(inflect_third_person(lemma), known_lemmas) == lemma
+    }
     return nouns, verbs
+
+
+def is_usable_noun(english):
+    """Exclude gloss lists, punctuation, and obvious plural head nouns."""
+    if not re.fullmatch(r"[A-Za-z][A-Za-z -]*", english):
+        return False
+    words = english.casefold().split()
+    if words[0] in {"his", "her", "my", "your", "our", "their"}:
+        return False
+    head = words[-1]
+    singular_s_exceptions = {"bus", "fish", "news", "species"}
+    return not (
+        head.endswith("s")
+        and not head.endswith("ss")
+        and head not in singular_s_exceptions
+    )
 
 
 def normalize_verb(form, known_lemmas=None):
@@ -58,15 +98,15 @@ def normalize_verb(form, known_lemmas=None):
     if word in IRREGULAR_LEMMAS:
         return IRREGULAR_LEMMAS[word]
     if re.fullmatch(r"[a-z]+", word):
-        if word.endswith("ies") and len(word) > 3:
+        if known_lemmas is not None and word.endswith("ies") and len(word) > 3:
             candidates = (word[:-3] + "y", word[:-3] + "ie")
             return next((c for c in candidates if known_lemmas and c in known_lemmas), candidates[0])
         if word.endswith("ied") and len(word) > 3:
             return word[:-3] + "y"
-        if word.endswith(("ches", "shes", "xes", "zes", "sses", "oes")):
+        if known_lemmas is not None and word.endswith(("ches", "shes", "xes", "zes", "sses", "oes")):
             candidates = (word[:-2], word[:-1])
             return next((c for c in candidates if known_lemmas and c in known_lemmas), candidates[0])
-        if word.endswith("s") and len(word) > 1:
+        if known_lemmas is not None and word.endswith("s") and len(word) > 1:
             candidate = word[:-1]
             return candidate if known_lemmas is None or candidate in known_lemmas else word
         if word.endswith("ed") and len(word) > 3:
@@ -116,7 +156,7 @@ def generate_sentences(n=10, seed=None):
         verb_kalamang = rng.choice(verbs[normalized_lemma])
 
         def article(noun):
-            if rng.random() < 0.5:
+            if noun[:1].isupper() or rng.random() < 0.5:
                 return "the"
             return "an" if noun[:1].casefold() in "aeiou" else "a"
 
