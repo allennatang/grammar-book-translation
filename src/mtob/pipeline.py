@@ -21,8 +21,8 @@ class Args:
     direction: Literal["ke", "ek"] = "ek"
     wordlist_path: str = str(PROJECT_ROOT / "data/resources/wordlist.json")
     parallel_data_path: str = str(PROJECT_ROOT / "data/splits/train_examples.json")
-    rules_path: str = str(PROJECT_ROOT / "data/resources/zhuangrules/data/kalamang/code_rules_eng2kgv.json")
-    cached_rule_scores_path: str = str(PROJECT_ROOT / "data/rule_caches/xlr_mtob")
+    rules_path: str | None = None
+    cached_rule_scores_path: str | None = None
     n_words: int = 2
     n_sentences: int = 2
     use_wordlist: bool = True
@@ -106,7 +106,9 @@ def prepare_sentence(sentence: str, args: Args, resources) -> dict:
         if args.use_cached_rules:
             rule_examples = retrieve_rules_cached(sentence, cached_rules)
         else:
-            rule_examples = retrieve_rules(sentence, rules, args.model_name)
+            rule_examples = retrieve_rules(
+                sentence, rules, args.model_name, args.direction
+            )
 
     prompt_tuple = make_prompt(
         source=sentence,
