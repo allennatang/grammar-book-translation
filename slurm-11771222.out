@@ -1,0 +1,104 @@
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Wed Nov 18 16:40:23 2026
+Driver Version                                         : 580.159.03
+CUDA Version                                           : 13.0
+
+Attached GPUs                                          : 2
+GPU 00000000:4A:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 3071544
+            GPU Utilization                            : 43 %
+            Memory Utilization                         : 30 %
+            Max memory usage                           : 40236 MiB
+            Time                                       : 563850 ms
+            Is Running                                 : 0
+        Process ID                                     : 3072079
+            GPU Utilization                            : 41 %
+            Memory Utilization                         : 27 %
+            Max memory usage                           : 35436 MiB
+            Time                                       : 77350 ms
+            Is Running                                 : 0
+        Process ID                                     : 3072304
+            GPU Utilization                            : 48 %
+            Memory Utilization                         : 33 %
+            Max memory usage                           : 42102 MiB
+            Time                                       : 1658643 ms
+            Is Running                                 : 0
+        Process ID                                     : 3074343
+            GPU Utilization                            : 43 %
+            Memory Utilization                         : 25 %
+            Max memory usage                           : 27882 MiB
+            Time                                       : 3184689 ms
+            Is Running                                 : 0
+        Process ID                                     : 3076896
+            GPU Utilization                            : 26 %
+            Memory Utilization                         : 18 %
+            Max memory usage                           : 43996 MiB
+            Time                                       : 630399 ms
+            Is Running                                 : 0
+
+GPU 00000000:61:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 3071544
+            GPU Utilization                            : 43 %
+            Memory Utilization                         : 31 %
+            Max memory usage                           : 40192 MiB
+            Time                                       : 563814 ms
+            Is Running                                 : 0
+        Process ID                                     : 3072079
+            GPU Utilization                            : 38 %
+            Memory Utilization                         : 26 %
+            Max memory usage                           : 34096 MiB
+            Time                                       : 77315 ms
+            Is Running                                 : 0
+        Process ID                                     : 3072304
+            GPU Utilization                            : 48 %
+            Memory Utilization                         : 35 %
+            Max memory usage                           : 42060 MiB
+            Time                                       : 1658605 ms
+            Is Running                                 : 0
+        Process ID                                     : 3074343
+            GPU Utilization                            : 44 %
+            Memory Utilization                         : 26 %
+            Max memory usage                           : 27838 MiB
+            Time                                       : 3184657 ms
+            Is Running                                 : 0
+        Process ID                                     : 3076896
+            GPU Utilization                            : 25 %
+            Memory Utilization                         : 17 %
+            Max memory usage                           : 43858 MiB
+            Time                                       : 630362 ms
+            Is Running                                 : 0
+
+Wed Nov 18 16:40:23 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:4A:00.0 Off |                    0 |
+| N/A   26C    P8             35W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   27C    P8             34W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
