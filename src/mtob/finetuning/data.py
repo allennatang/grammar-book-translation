@@ -47,13 +47,32 @@ def load_parallel_file(path: str | Path, direction: str) -> list[tuple[str, str]
     return pairs
 
 
+def load_synthetic_pairs(
+    files: str | Path | list[str | Path] | None, direction: str
+) -> list[tuple[str, str]]:
+    """Load one synthetic dataset or concatenate several datasets in order."""
+    if files is None or files == "":
+        return []
+    if isinstance(files, (str, Path)):
+        paths = [files]
+    elif isinstance(files, list):
+        paths = files
+    else:
+        raise TypeError("synthetic_train_file must be a path or a list of paths")
+
+    pairs = []
+    for path in paths:
+        if not isinstance(path, (str, Path)):
+            raise TypeError("Each synthetic_train_file entry must be a path")
+        pairs.extend(load_parallel_file(path, direction))
+    return pairs
+
+
 def load_training_pairs(config: dict[str, Any]) -> list[tuple[str, str]]:
-    """Load base examples and append the optional condition-specific synthetic set."""
+    """Load base examples and append optional synthetic dataset(s)."""
     direction = config["direction"]
     pairs = load_parallel_file(config["train_file"], direction)
-    synthetic_file = config.get("synthetic_train_file")
-    if synthetic_file:
-        pairs.extend(load_parallel_file(synthetic_file, direction))
+    pairs.extend(load_synthetic_pairs(config.get("synthetic_train_file"), direction))
     return pairs
 
 

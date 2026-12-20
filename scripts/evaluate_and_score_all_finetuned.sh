@@ -11,15 +11,15 @@ export HF_HOME=/home/mila/t/tanga/.cache/huggingface
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 output_dirs=(
-  results/finetune/qwen38-27b-ek-flores-dev-a100
-  results/finetune/qwen38-27b-ek-mtob-only-a100
-  results/finetune/qwen38-27b-ek-half-mtob-half-flores-dev-a100
-  results/finetune/llama31-8b-ek-flores-dev
-  results/finetune/llama31-8b-ek-half-mtob-half-flores-dev
-  results/finetune/llama31-8b-ek-mtob-only
-  results/finetune/llama31-8b-instruct-ek-flores-dev
-  results/finetune/llama31-8b-instruct-ek-half-mtob-half-flores-dev
-  results/finetune/llama31-8b-instruct-ek-mtob-only
+  # results/finetune/qwen38-27b-ek-flores-dev-a100
+  # results/finetune/qwen38-27b-ek-mtob-only-a100
+  # results/finetune/qwen38-27b-ek-half-mtob-half-flores-dev-a100
+  # results/finetune/llama31-8b-ek-flores-dev
+  # results/finetune/llama31-8b-ek-half-mtob-half-flores-dev
+  # results/finetune/llama31-8b-ek-mtob-only
+  # results/finetune/llama31-8b-instruct-ek-flores-dev
+  # results/finetune/llama31-8b-instruct-ek-half-mtob-half-flores-dev
+  # results/finetune/llama31-8b-instruct-ek-mtob-only
 )
 
 failed=0

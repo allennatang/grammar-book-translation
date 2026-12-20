@@ -12,7 +12,7 @@ from peft import LoraConfig, TaskType, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer, Trainer, TrainingArguments
 from transformers.trainer_utils import get_last_checkpoint
 
-from .data import load_parallel_file, tokenize_pairs
+from .data import load_parallel_file, load_synthetic_pairs, tokenize_pairs
 
 
 class TranslationCollator:
@@ -93,9 +93,9 @@ def train(config_path: str | Path) -> None:
         validation_indices = set(indices[:validation_count])
         validation_pairs = [pair for i, pair in enumerate(original_pairs) if i in validation_indices]
         train_pairs = [pair for i, pair in enumerate(original_pairs) if i not in validation_indices]
-    synthetic_file = config.get("synthetic_train_file")
-    if synthetic_file:
-        train_pairs.extend(load_parallel_file(synthetic_file, config["direction"]))
+    train_pairs.extend(
+        load_synthetic_pairs(config.get("synthetic_train_file"), config["direction"])
+    )
     train_data = tokenize_pairs(tokenizer, train_pairs, config["direction"], max_length)
     validation_data = tokenize_pairs(tokenizer, validation_pairs, config["direction"], max_length)
 
