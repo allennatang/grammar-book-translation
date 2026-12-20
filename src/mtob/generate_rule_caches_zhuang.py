@@ -41,7 +41,7 @@ def read_flores_pairs(config: str) -> list[dict]:
         }
         for split, rows in dataset.items()
         for row in rows
-        if row["iso_639_3"] == "zho" and row["iso_15924"] == "Hans"
+        if row["iso_639_3"] == "cmn" and row["iso_15924"] == "Hans"
     ]
 
 
@@ -163,9 +163,15 @@ def main():
         pairs = read_zhuangrules_pairs(
             Path("data/resources/zhuangrules/data/zhuangrules_v0.json")
         )
+    if not pairs:
+        parser.error(
+            f"No input pairs found for dataset={args.dataset!r}, config={args.config!r}. "
+            "Check the FLORES language-code filter and dataset configuration."
+        )
     if args.debug:
         pairs = pairs[:4]
         args.output_dir /= "debug"
+    args.output_dir.mkdir(parents=True, exist_ok=True)
     rules = json.loads(args.rules_path.read_text(encoding="utf-8"))
     checkpoints = list(enumerate(chunks(pairs, 100), start=1))
     pending = [
@@ -181,7 +187,6 @@ def main():
     from mtob.rule_selection import get_rule_classifier
 
     model, tokenizer = get_rule_classifier(args.model_name)
-    args.output_dir.mkdir(parents=True, exist_ok=True)
     for index, checkpoint_pairs in pending:
         output = args.output_dir / f"chunk_{index}.json"
         source_key = "zh" if args.direction == "zh2za" else "za"

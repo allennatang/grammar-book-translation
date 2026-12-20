@@ -72,7 +72,7 @@ def load_flores(config: str):
         }
         for split, rows in dataset.items()
         for row in rows
-        if row["iso_639_3"] == "zho" and row["iso_15924"] == "Hans"
+        if row["iso_639_3"] == "cmn" and row["iso_15924"] == "Hans"
     ]
 
 
@@ -254,6 +254,11 @@ def run_flores(args):
         data_dir / "zhuangrules_v0.json", rules_path
     )
     flores = load_flores(args.config)
+    if not flores:
+        raise ValueError(
+            f"No FLORES Chinese rows found for config {args.config!r}; "
+            "check the dataset configuration and language-code filter."
+        )
     args.rule_cache = args.rule_cache or ROOT / "data/rule_caches/flores_zhuang" / args.config
     cached_rules = load_rule_cache(args.rule_cache, rules, "zh")
     missing = [row["zh"] for row in flores if row["zh"] not in cached_rules]
