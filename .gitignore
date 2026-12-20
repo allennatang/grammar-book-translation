@@ -1,5 +1,6 @@
 # Raw and prepared research data (see docs/data.md)
-data/
+data/*
+!data/finetune/
 
 # Custom
 .DS_Store

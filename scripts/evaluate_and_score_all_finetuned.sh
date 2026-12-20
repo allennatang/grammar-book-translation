@@ -10,7 +10,6 @@ conda activate grammar
 export HF_HOME=/home/mila/t/tanga/.cache/huggingface
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
-# Keep this list explicit and ordered: the Qwen models run first.
 output_dirs=(
   results/finetune/qwen38-27b-ek-flores-dev-a100
   results/finetune/qwen38-27b-ek-mtob-only-a100
