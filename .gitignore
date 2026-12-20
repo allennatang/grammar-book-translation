@@ -144,4 +144,12 @@ explore/.chroma
 
 # cloned repos
 _repos
-results/
+
+# Fine-tuning artifacts
+results
+/results/finetune/**
+!/results/finetune/*/
+!/results/finetune/*/chrfpp_metrics.json
+!/results/finetune/*/run_config.json
+!/results/finetune/all_adapters_evaluation.md
+!/results/finetune/*/predictions.json
