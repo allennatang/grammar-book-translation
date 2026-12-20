@@ -97,6 +97,7 @@ def prepare_sentence(sentence: str, args: Args, resources) -> dict:
             parallel_data,
             args.n_sentences,
             source_language,
+            exclude_source=sentence,
         )
         if args.use_reference_sentences
         else []

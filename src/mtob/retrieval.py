@@ -25,9 +25,17 @@ def retrieve_words(
 
 def retrieve_parallel_examples(
     words: list[str], parallel_data: list[Example], k: int = 2,
-    source_language: str = "english",
+    source_language: str = "english", exclude_source: str | None = None,
 ) -> list[ParallelDataMatch]:
     key = "original" if source_language == "english" else "translation"
+    if exclude_source is not None:
+        normalized_source = " ".join(exclude_source.casefold().split())
+        parallel_data = [
+            example for example in parallel_data
+            if " ".join(example[key].casefold().split()) != normalized_source
+        ]
+    if not parallel_data:
+        return []
     matches = []
     for word in words:
         for index in _top_matches(word, parallel_data, key, k):
