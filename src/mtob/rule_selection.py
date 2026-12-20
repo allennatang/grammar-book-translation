@@ -55,10 +55,11 @@ def ask_llm_rule_applies(
             "请判断是否需要使用该规则，回答只能是“是”或“否”。"
         ) for text, item in zip(sentences, rules)]
     else:
+        source_article = "an" if source[0].lower() in "aeiou" else "a"
         prompts = [(
             f"{language_name} is a minority language. You are a linguist, and "
             f"the following is a grammar rule for the {language_name} language. You are given "
-            f"a {source} phrase or sentence to translate into {target}; please check "
+            f"{source_article} {source} phrase or sentence to translate into {target}; please check "
             "whether this rule applies in the translation process. Your answer should "
             'only contain whether the rule needs to be applied ("yes" or "no"), and '
             "no other additional information.\n\n"

@@ -14,7 +14,7 @@ TEMPLATES = {
           Kalamang sentence: {translation}
           English translation: {original}"""),
         "prefix": dedent("""
-          You are a professional translation engine. You translate between Kalamang and English.
+          Kalamang is a minority language spoken on the Karas Islands in West Papua. You are a professional translation engine. You translate between Kalamang and English.
           Provide ONLY the translation. Do not provide explanations, do not analyze the clues, and do not include any text other than the translation itself.
 
           Translate the following sentence from Kalamang to English: {source}"""),
@@ -35,7 +35,7 @@ TEMPLATES = {
           English sentence: {original}
           Kalamang translation: {translation}"""),
         "prefix": dedent("""
-          You are a professional translation engine. You translate between English and Kalamang.
+          Kalamang is a minority language spoken on the Karas Islands in West Papua. You are a professional translation engine. You translate between English and Kalamang.
           Provide ONLY the translation. Do not provide explanations, do not analyze the clues, and do not include any text other than the translation itself.
 
           Translate the following sentence from English to Kalamang: {source}"""),
