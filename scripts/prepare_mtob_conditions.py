@@ -75,12 +75,7 @@ def main() -> None:
     outputs = {
         "human_train": (human_train_pairs, f"human_mtob_train_seed{args.seed}.json"),
         "validation": (validation_pairs, f"human_mtob_validation_seed{args.seed}.json"),
-        "human_half": (human_half_pairs, f"human_mtob_half_seed{args.seed}.json"),
         "translated_train": (translated_train_pairs, f"translated_mtob_train_seed{args.seed}.json"),
-        "translated_half": (
-            translated_half_pairs,
-            f"translated_mtob_half_seed{args.seed}.json",
-        ),
         "human_and_translated_half": (
             human_half_pairs + translated_half_pairs,
             f"human_mtob_half_translated_mtob_half_seed{args.seed}.json",
