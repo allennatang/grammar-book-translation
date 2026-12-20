@@ -4,7 +4,7 @@
 python src/mtob/generate_rule_caches_zhuang.py \
   --dataset flores \
   --model Qwen/Qwen3.8-27B \
-  --config zho_Hans \
+  --config cmn_Hans \
   --batch-size 2
 
 # ZhuangRules Zhuang--Chinese parallel sentences
@@ -133,7 +133,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", "--model-name", dest="model_name", required=True)
     parser.add_argument("--dataset", choices=("flores", "zhuangrules"), required=True)
-    parser.add_argument("--config", default="zho_Hans")
+    parser.add_argument("--config", default="cmn_Hans")
     parser.add_argument("--direction", choices=("zh2za", "za2zh"), default="zh2za")
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--rules-path", type=Path)

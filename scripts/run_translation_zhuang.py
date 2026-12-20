@@ -10,8 +10,8 @@ Chinese FLORES+ translation using a cached rule selection:
 
   python scripts/run_translation_zhuang.py \
     --dataset flores --direction zh2za --model Qwen/Qwen3.8-27B \
-    --rule-cache data/rule_caches/flores_zhuang/zho_Hans \
-    --output results/flores_zhuang/flores_zho_Hans_to_za.json
+    --rule-cache data/rule_caches/flores_zhuang/cmn_Hans \
+    --output results/flores_zhuang/flores_cmn_Hans_to_za.json
 """
 
 import argparse
@@ -318,7 +318,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", choices=("zhuangrules", "flores"), required=True)
     parser.add_argument("--direction", choices=("za2zh", "zh2za"), default="za2zh")
-    parser.add_argument("--config", default="zho_Hans")
+    parser.add_argument("--config", default="cmn_Hans")
     parser.add_argument("--model", "--model-name", dest="model_name", default="Qwen/Qwen3.8-27B")
     parser.add_argument("--batch-size", type=int, default=2)
     parser.add_argument("--chunk-size", type=int, default=100)
