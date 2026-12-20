@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Translate English with the entire Kalamang grammar book as context."""
+"""Translate with the entire Kalamang grammar book as context."""
 
 import argparse
 import json
@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 CHUNK_SIZE = 100
 
 
-def read_examples(path: Path) -> list[tuple[str, str | None]]:
+def read_examples(path: Path, direction: str) -> list[tuple[str, str | None]]:
     rows = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(rows, list):
         raise ValueError("Input JSON must be a list")
@@ -22,21 +22,26 @@ def read_examples(path: Path) -> list[tuple[str, str | None]]:
         if isinstance(row, str):
             examples.append((row, None))
         elif isinstance(row, dict):
-            sentence = row.get("original") or row.get("en")
+            sentence = (
+                row.get("original") if direction == "ek" else row.get("translation")
+            ) or (row.get("en") if direction == "ek" else None)
             if sentence:
                 examples.append((sentence, row.get("ground_truth")))
     return examples
 
 
-def make_prompt(book: str, sentence: str) -> tuple[str, str]:
+def make_prompt(book: str, sentence: str, direction: str) -> tuple[str, str]:
+    source, target = (
+        ("English", "Kalamang") if direction == "ek" else ("Kalamang", "English")
+    )
     system = (
-        "You are a professional translation engine. You translate from English "
-        "to Kalamang. Provide ONLY the translation and no explanation."
+        f"You are a professional translation engine. You translate from {source} "
+        f"to {target}. Provide ONLY the translation and no explanation."
     )
     user = (
         f"Kalamang grammar book:\n{book}\nEnd of grammar book.\n\n"
-        f"Translate the following sentence from English to Kalamang:\n{sentence}\n\n"
-        "Kalamang translation:"
+        f"Translate the following sentence from {source} to {target}:\n{sentence}\n\n"
+        f"{target} translation:"
     )
     return system, user
 
@@ -45,6 +50,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input-file", type=Path, required=True)
     parser.add_argument("--model-name", default="Qwen/Qwen3.8-27B")
+    parser.add_argument("--direction", choices=("ek", "ke"), default="ek")
     parser.add_argument(
         "--book-path",
         type=Path,
@@ -61,7 +67,7 @@ def main() -> None:
     from mtob.pipeline import generate
     from mtob.rule_selection import get_rule_classifier
 
-    examples = read_examples(args.input_file)
+    examples = read_examples(args.input_file, args.direction)
     if not examples:
         raise ValueError("No English sentences found in the input")
     book = args.book_path.read_text(encoding="utf-8")
@@ -93,7 +99,10 @@ def main() -> None:
             ) as progress:
                 for start in range(0, len(chunk), args.batch_size):
                     batch = chunk[start:start + args.batch_size]
-                    prompts = [make_prompt(book, sentence) for sentence, _ in batch]
+                    prompts = [
+                        make_prompt(book, sentence, args.direction)
+                        for sentence, _ in batch
+                    ]
                     translations = (
                         ["<<TESTING>>"] * len(batch)
                         if args.debug

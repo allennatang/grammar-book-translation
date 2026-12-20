@@ -1,29 +1,30 @@
-"""Precompute applicable ZhuangRules rules for English translation inputs.
+"""Precompute applicable grammar rules for translation inputs.
 
-Example usage:
-
-# FLORES 200
+# FLORES test data
 python src/mtob/generate_rule_caches.py \
   --dataset flores \
   --model Qwen/Qwen3.8-27B \
   --batch-size 4
 
-# XLR-MTOB
+# XLR-MTOB test set (English -> KGV)
 python src/mtob/generate_rule_caches.py \
   --dataset mtob \
-  --model Qwen/Qwen3.8-27B \
-  --batch-size 4
-
-# XLR-MTOB test set
-python src/mtob/generate_rule_caches.py \
-  --dataset mtob \
+  --direction ek \
   --input-file data/splits/xlr_mtob/test_examples_ek_full.json \
   --output-dir data/rule_caches/xlr_mtob_test \
   --model Qwen/Qwen3.8-27B \
   --batch-size 4
 
-Use batch-size 4 for 4 GPU, batch-size 2 for 2 GPU.
+# XLR-MTOB test set (KGV -> English)
+python src/mtob/generate_rule_caches.py \
+  --dataset mtob \
+  --direction ke \
+  --input-file data/splits/xlr_mtob/test_examples_ke_full.json \
+  --output-dir data/rule_caches/xlr_mtob_test_ke \
+  --model Qwen/Qwen3.8-27B \
+  --batch-size 4
 
+Use batch-size 2 for two GPUs.
 """
 
 import sys
@@ -41,7 +42,8 @@ from pathlib import Path
 from tqdm import tqdm
 
 
-def read_pairs(path: Path) -> list[dict]:
+def read_pairs(path: Path, direction: str = "ek") -> list[dict]:
+    """Read parallel MTOB rows, keeping the source language for ``direction``."""
     pairs = []
     for index, item in enumerate(json.loads(path.read_text(encoding="utf-8"))):
         translation = item.get("ground_truth") or item.get("translation")
@@ -75,16 +77,17 @@ def read_flores_pairs() -> list[dict]:
     return flores_pairs(load_dataset("openlanguagedata/flores_plus", "eng_Latn"))
 
 
-def deduplicate_pairs(pairs):
+def deduplicate_pairs(pairs, direction: str = "ek"):
     unique, seen = [], set()
+    source_key = "eng" if direction == "ek" else "kgv"
     for pair in pairs:
-        if pair["eng"] not in seen:
+        if pair[source_key] not in seen:
             unique.append(pair)
-            seen.add(pair["eng"])
+            seen.add(pair[source_key])
     return unique
 
 
-def classify(sentences, rules, model, tokenizer, batch_size):
+def classify(sentences, rules, model, tokenizer, batch_size, direction):
     from mtob.rule_selection import ask_llm_rule_applies
 
     applications = defaultdict(list)
@@ -96,6 +99,7 @@ def classify(sentences, rules, model, tokenizer, batch_size):
                 [sentence for sentence, _ in batch],
                 [rule for _, rule in batch],
                 model_tokenizer=(model, tokenizer),
+                direction=direction,
             )
             for (sentence, rule), applies in zip(batch, answers):
                 if applies:
@@ -104,16 +108,16 @@ def classify(sentences, rules, model, tokenizer, batch_size):
     return applications
 
 
-def format_cache(pairs, rules, applications):
+def format_cache(pairs, rules, applications, direction: str = "ek"):
     examples_by_rule = defaultdict(list)
+    source_key = "eng" if direction == "ek" else "kgv"
+    descriptions = {rule["rule_id"]: rule["description"] for rule in rules}
     for pair in pairs:
-        for rule_id in applications[pair["eng"]]:
+        for rule_id in applications[pair[source_key]]:
             examples_by_rule[rule_id].append(
                 {
                     **pair,
-                    "description": next(
-                        r["description"] for r in rules if r["rule_id"] == rule_id
-                    ),
+                    "description": descriptions[rule_id],
                     "related_words": {},
                 }
             )
@@ -136,19 +140,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", "--model-name", dest="model_name", required=True)
     parser.add_argument("--dataset", choices=("mtob", "flores"), required=True)
+    parser.add_argument("--direction", choices=("ke", "ek"), default="ek")
     parser.add_argument("--input-file", type=Path)
     parser.add_argument("--output-dir", type=Path)
-    parser.add_argument(
-        "--rules-path",
-        type=Path,
-        default="data/resources/zhuangrules/data/kalamang/code_rules_eng2kgv.json",
-    )
+    parser.add_argument("--rules-path", type=Path)
     parser.add_argument("--batch-size", type=int, default=4)
     parser.add_argument(
         "--debug", action="store_true", help="Process only the first four sentences"
     )
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
+
+    if args.rules_path is None:
+        filename = (
+            "code_rules_eng2kgv.json"
+            if args.direction == "ek"
+            else "code_rules_kgv2eng.json"
+        )
+        args.rules_path = Path("data/resources/zhuangrules/data/kalamang") / filename
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
     if args.dataset == "flores" and args.input_file:
@@ -158,15 +167,21 @@ def main():
         input_file = args.input_file or Path(
             "data/splits/xlr_mtob/train_full_parallel.json"
         )
-        pairs = deduplicate_pairs(read_pairs(input_file))
-        args.output_dir = args.output_dir or (
-            Path("data/rule_caches/xlr_mtob")
-            if args.input_file is None
-            else Path("data/rule_caches") / input_file.stem
-        )
+        pairs = deduplicate_pairs(read_pairs(input_file, args.direction), args.direction)
+        if args.output_dir is None:
+            args.output_dir = (
+                Path("data/rule_caches/xlr_mtob")
+                if args.input_file is None and args.direction == "ek"
+                else Path("data/rule_caches/xlr_mtob_ke")
+                if args.input_file is None
+                else Path("data/rule_caches") / input_file.stem
+            )
     else:
+        if args.direction == "ke":
+            parser.error("--direction ke requires --dataset mtob with Kalamang pairs")
         pairs = read_flores_pairs()
         args.output_dir = args.output_dir or Path("data/rule_caches/flores_plus")
+
     if args.debug:
         pairs = pairs[:4]
         args.output_dir /= "debug"
@@ -184,15 +199,17 @@ def main():
     from mtob.rule_selection import get_rule_classifier
 
     model, tokenizer = get_rule_classifier(args.model_name)
-
     args.output_dir.mkdir(parents=True, exist_ok=True)
+    source_key = "eng" if args.direction == "ek" else "kgv"
     for index, checkpoint_pairs in pending:
         output = args.output_dir / f"chunk_{index}.json"
-        sentences = list(dict.fromkeys(pair["eng"] for pair in checkpoint_pairs))
-        applications = classify(sentences, rules, model, tokenizer, args.batch_size)
+        sentences = list(dict.fromkeys(pair[source_key] for pair in checkpoint_pairs))
+        applications = classify(
+            sentences, rules, model, tokenizer, args.batch_size, args.direction
+        )
         output.write_text(
             json.dumps(
-                format_cache(checkpoint_pairs, rules, applications),
+                format_cache(checkpoint_pairs, rules, applications, args.direction),
                 indent=2,
                 ensure_ascii=False,
             )

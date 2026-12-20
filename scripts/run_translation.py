@@ -122,9 +122,19 @@ def run_retrieval(argv: list[str]) -> None:
     parser.add_argument("--debug", action="store_true")
     parser.add_argument("--wordlist-path", type=Path, default=ROOT / "data/resources/wordlist.json")
     parser.add_argument("--parallel-data-path", type=Path, default=ROOT / "data/splits/train_examples.json")
-    parser.add_argument("--rules-path", type=Path, default=ROOT / "data/resources/zhuangrules/data/kalamang/code_rules_eng2kgv.json")
-    parser.add_argument("--cached-rule-scores-path", type=Path, default=ROOT / "data/rule_caches/xlr_mtob")
+    parser.add_argument("--rules-path", type=Path)
+    parser.add_argument("--cached-rule-scores-path", type=Path)
     args = parser.parse_args(argv)
+    args.cached_rule_scores_path = args.cached_rule_scores_path or ROOT / (
+        "data/rule_caches/xlr_mtob"
+        if args.direction == "ek"
+        else "data/rule_caches/xlr_mtob_ke"
+    )
+    args.rules_path = args.rules_path or ROOT / (
+        "data/resources/zhuangrules/data/kalamang/code_rules_eng2kgv.json"
+        if args.direction == "ek"
+        else "data/resources/zhuangrules/data/kalamang/code_rules_kgv2eng.json"
+    )
     if args.batch_size < 1:
         parser.error("--batch-size must be at least 1")
     args.output = args.output or generated_output_path(args)
