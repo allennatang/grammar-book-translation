@@ -1,5 +1,4 @@
-"""Generate transitive English examples and their Kalamang translations."""
-
+from nltk import CFG, Nonterminal
 import argparse
 import json
 import random
@@ -8,6 +7,10 @@ from pathlib import Path
 
 
 HERE = Path(__file__).resolve().parent
+GRAMMAR_PATH = HERE / "english_grammar.cfg"
+
+
+
 WORDLIST_PATH = HERE.parents[2] / "data" / "resources" / "wordlist.json"
 TRANSITIVE_VERBS = {
     "add", "adjust", "answer", "arrange", "ask", "bite", "block", "blow",
@@ -45,8 +48,12 @@ IRREGULAR_LEMMAS = {
 
 
 def load_lexicons():
-    """Build verified English-to-Kalamang noun and verb mappings from ke entries."""
-    with WORDLIST_PATH.open(encoding="utf-8") as wordlist_file:
+    """Build verified English-to-Kalamang noun and verb mappings from ke entries.
+    
+    Output:
+        nouns = {}
+    """
+    with [WORDLIST_PATH].open(encoding="utf-8") as wordlist_file:
         data = json.load(wordlist_file)
 
     nouns = {}
@@ -130,49 +137,124 @@ def inflect_third_person(lemma):
     return lemma + "s"
 
 
+def fix_article(det, noun):
+    """Correct the indefinite article based on the noun."""
+
+    if noun[0].isupper():
+        return "the"
+
+    if det in ("a", "an"):
+        return "an" if noun[0].lower() in "aeiou" else "a"
+
+    return det
+
+
+def sample_cfg(grammar, rng, cfactor=0.25):
+    """Generate a random sentence from a CFG, while discouraging recursive expansions.
+
+    Parameters:
+        grammar: a set of production rules loaded from a .cfg file
+        rng: a random seed generator
+        cfactor: the probability by which a weight is multiplied each time it's been selected. controls how tight the convergence is. 0 < cfactor < 1.0
+    
+    Example:
+    >>> sample_cfg(grammar, rng)
+    ??
+
+    """
+
+    counts = Counter()
+
+    def expand(symbol):
+        # Base case: terminal (a word or a clitic)
+        if isinstance(symbol, str): 
+            return [symbol]
+
+        # Takes productions which have the chosen symbol on the lhs. In the case where there are multiple, it takes all of them. 
+        rules = grammar.productions(lhs=symbol)
+
+        # Reduce the weight of previously selected productions
+        weights = [cfactor ** counts[rule] for rule in rules]
+
+        # Randomly samples 10 production rules with replacement based on weights, takes first sampled rule
+        rule = rng.choices(rules, weights=weights, k=10)[0]
+
+        counts[rule] += 1 # Enter the production
+
+        words = []
+        # Recursively expand children
+        for child in rule.rhs():
+            words.extend(expand(child))
+
+        # Backtracking - exit the production
+        counts[rule] -= 1
+
+        return words
+
+    return expand(grammar.start())
+
+
 def generate_sentences(n=10, seed=None):
-    """Return n (English, Kalamang) transitive sentence pairs."""
+    """Generate English sentences and their Kalamang translations"""
+
     if n < 0:
         raise ValueError("n must be non-negative")
-    nouns, verbs = load_lexicons()
-    if not nouns or not verbs:
-        raise ValueError("The wordlist has no verified noun or verb equivalents")
 
     rng = random.Random(seed)
-    english_nouns = list(nouns)
-    english_verbs = list(verbs)
+
+    # English-to-Kalamang dictionaries
+    nouns, verbs = load_lexicons()
+
+    # Load English CFG
+    grammar = CFG.fromstring(
+        GRAMMAR_PATH.read_text(encoding="utf-8")
+    )
+
+    # Keep nouns and transitive verbs with Kalamang equivalents
+    rules = []
+
+    for rule in grammar.productions():
+        category = rule.lhs().symbol()
+
+        if category == "N" and rule.rhs()[0] not in nouns:
+            continue
+
+        if category == "V" and rule.rhs()[0] not in verbs:
+            continue
+
+        rules.append(rule)
+
+    grammar = CFG(grammar.start(), rules)
+
     pairs = []
+
     for _ in range(n):
-        subject = rng.choice(english_nouns)
-        obj = rng.choice(english_nouns)
-        verb_lemma = rng.choice(english_verbs)
-        subject_kalamang = rng.choice(nouns[subject])
-        object_kalamang = rng.choice(nouns[obj])
-        verb_kalamang = rng.choice(verbs[verb_lemma])
+        # Generate English using the CFG
+        # This seems a little too deterministic
+        det1, subject, verb, det2, obj = sample_cfg(grammar, rng)
 
-        verb_form = inflect_third_person(verb_lemma)
-        # T5: normalize the inflected form before using the lexical mapping.
-        normalized_lemma = normalize_verb(verb_form, verbs)
-        verb_kalamang = rng.choice(verbs[normalized_lemma])
+        # Look up Kalamang equivalents
+        subject_ka = rng.choice(nouns[subject])
+        object_ka = rng.choice(nouns[obj])
+        verb_ka = rng.choice(verbs[verb])
 
-        def article(noun):
-            if noun[:1].isupper() or rng.random() < 0.5:
-                return "the"
-            return "an" if noun[:1].casefold() in "aeiou" else "a"
+        # Apply English morphology
+        # Note to self: I guess this isn't handled by the CFG?
+        det1 = fix_article(det1, subject)
+        det2 = fix_article(det2, obj)
+        verb_form = inflect_third_person(verb)
 
-        determiner_subject = article(subject)
-        determiner_object = article(obj)
-        english = (
-            f"{determiner_subject} {subject} {verb_form} "
-            f"{determiner_object} {obj}"
-        )
+        english = f"{det1} {subject} {verb_form} {det2} {obj}"
 
-        # T1: use dictionary-verified equivalents. T2 omits determiners.
-        # T3 marks the direct object. T4 orders subject-object-verb.
-        kalamang = f"{subject_kalamang} {object_kalamang}=at {verb_kalamang}"
+        # Kalamang: SOV order, object marking, omit determiners
+        kalamang = f"{subject_ka} {object_ka}=at {verb_ka}"
+
         pairs.append((english, kalamang))
+
     return pairs
 
+
+    
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -187,8 +269,5 @@ def main():
         print(f"{index}. EN: {english}")
         print(f"   KA: {kalamang}")
 
-
 if __name__ == "__main__":
     main()
-
-
