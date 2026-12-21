@@ -20,14 +20,14 @@ def clone(url: str, dest: Path) -> None:
 
 
 def main():
-    resources_dir = ROOT / 'resources'
+    resources_dir = ROOT / 'data' / 'resources'
     cache = ROOT / '_repos'
 
     # clone (Zhuang, 2024) repo into  _repos/ZhuangRules
     clone("https://github.com/Infinite-set/ZhuangRules.git", cache / "ZhuangRules")
 
     # extract encrypted data
-    if not (resources_dir / "zhuangrules" / "kalamang").exists():
+    if not (resources_dir / "zhuangrules" / "data" / "kalamang").exists():
         with pyzipper.AESZipFile(cache / "ZhuangRules" / "data.zip") as z:
             z.setpassword(b"zhuangrules")
             z.extractall(resources_dir / "zhuangrules")

@@ -1,0 +1,16 @@
+name: mtob
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy
+      - pylcs
+      - torch
+      - transformers
+      - typed-argument-parser
+      - tqdm
+      - evaluate
+      - datasets
+      - pyzipper

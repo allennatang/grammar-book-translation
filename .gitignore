@@ -1,8 +1,5 @@
-# Dataset
-splits/*.json
-resources/*.txt
-resources/*.tex
-resources/*.json
+# Raw and prepared research data (see docs/data.md)
+data/
 
 # Custom
 .DS_Store
@@ -48,7 +45,6 @@ test_tube_exp/
 tests/tests_tt_dir/
 tests/save_dir
 default/
-data/
 test_tube_logs/
 test_tube_data/
 datasets/
@@ -148,3 +144,11 @@ explore/.chroma
 
 # cloned repos
 _repos
+
+# Fine-tuning artifacts
+/results/finetune/**
+!/results/finetune/*/
+!/results/finetune/*/chrfpp_metrics.json
+!/results/finetune/*/run_config.json
+!/results/finetune/all_adapters_evaluation.md
+!/results/finetune/*/predictions.json

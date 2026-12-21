@@ -41,7 +41,10 @@ def load_lexicons():
 
 
 def inflect_third_person(lemma):
-    """Return the regular third-person singular form for a generated subject."""
+    """Return the third-person singular form for a generated subject."""
+    irregular_forms = {"do": "does", "go": "goes", "have": "has"}
+    if lemma in irregular_forms:
+        return irregular_forms[lemma]
     if lemma.endswith("y") and len(lemma) > 1 and lemma[-2] not in "aeiou":
         return lemma[:-1] + "ies"
     if lemma.endswith("s"):
