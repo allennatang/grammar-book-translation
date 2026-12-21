@@ -85,15 +85,22 @@ def read_examples(path: Path, direction: str) -> list[tuple[str, str | None]]:
     data = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(data, list):
         raise ValueError("Input JSON must be a list of sentences or example objects")
-    source_key = "translation" if direction == "ke" else "original"
     examples = []
     for item in data:
         if isinstance(item, str):
             examples.append((item, None))
         elif isinstance(item, dict):
-            sentence = item.get(source_key) or (item.get("en") if direction == "ek" else None)
+            if direction == "ke":
+                # Held-out KE files put the source in original and mask translation.
+                sentence = (
+                    item.get("original") if item.get("ground_truth") else item.get("translation")
+                )
+                ground_truth = item.get("ground_truth") or item.get("original")
+            else:
+                sentence = item.get("original") or item.get("en")
+                ground_truth = item.get("ground_truth") or item.get("translation")
             if sentence:
-                examples.append((sentence, item.get("ground_truth")))
+                examples.append((sentence, ground_truth))
     return examples
 
 

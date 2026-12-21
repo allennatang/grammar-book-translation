@@ -49,13 +49,15 @@ def read_pairs(path: Path, direction: str = "ek") -> list[dict]:
         translation = item.get("ground_truth") or item.get("translation")
         if not item.get("original") or not translation:
             raise ValueError(f"No translation in {path} row {index}")
-        pairs.append(
-            {
-                "eng": item["original"],
-                "kgv": translation,
-                "id": f"{path.stem}-{item.get('id', index)}",
-            }
-        )
+        if direction == "ke" and item.get("ground_truth"):
+            english, kalamang = translation, item["original"]
+        else:
+            english, kalamang = item["original"], translation
+        pairs.append({
+            "eng": english,
+            "kgv": kalamang,
+            "id": f"{path.stem}-{item.get('id', index)}",
+        })
     return pairs
 
 

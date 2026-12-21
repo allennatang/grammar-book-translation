@@ -22,11 +22,17 @@ def read_examples(path: Path, direction: str) -> list[tuple[str, str | None]]:
         if isinstance(row, str):
             examples.append((row, None))
         elif isinstance(row, dict):
-            sentence = (
-                row.get("original") if direction == "ek" else row.get("translation")
-            ) or (row.get("en") if direction == "ek" else None)
+            if direction == "ke":
+                # Held-out KE files put the source in original and mask translation.
+                sentence = (
+                    row.get("original") if row.get("ground_truth") else row.get("translation")
+                )
+                ground_truth = row.get("ground_truth") or row.get("original")
+            else:
+                sentence = row.get("original") or row.get("en")
+                ground_truth = row.get("ground_truth") or row.get("translation")
             if sentence:
-                examples.append((sentence, row.get("ground_truth")))
+                examples.append((sentence, ground_truth))
     return examples
 
 
