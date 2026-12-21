@@ -1,112 +1,43 @@
-"""Generate transitive English examples and their Kalamang translations."""
+"""Generate English–Kalamang pairs with python generate_sentences.py 10 --seed 65."""
 
 import argparse
-import json
 import random
-import re
-from pathlib import Path
+from collections import Counter
+
+from nltk import CFG, Tree
+
+if __package__:
+    from . import get_words
+else:
+    import get_words
 
 
-HERE = Path(__file__).resolve().parent
-WORDLIST_PATH = HERE.parents[2] / "data" / "resources" / "wordlist.json"
-TRANSITIVE_VERBS = {
-    "add", "adjust", "answer", "arrange", "ask", "bite", "block", "blow",
-    "boil", "borrow", "braid", "break", "bring", "burn", "bury", "carry",
-    "carve", "catch", "change", "chase", "check", "chop", "close", "collect",
-    "comb", "connect", "consume", "cook", "count", "cut", "destroy", "divide",
-    "drag", "drill", "drink", "drop", "dry", "eat", "expel", "face", "fan",
-    "feel", "fight", "fill", "filter", "finish", "fold", "follow", "force",
-    "forget", "grab", "grow", "hand", "hang", "heap", "hear", "help", "hide",
-    "hit", "hold", "hug", "kindle", "know", "lead", "learn", "leave", "lick",
-    "lift", "like", "load", "lock", "marry", "massage", "measure", "meet", "mix",
-    "move", "nail", "open", "order", "paddle", "paint", "peel", "pestle", "plane",
-    "plant", "play", "pluck", "pour", "prevent", "prick", "promise", "pull", "punch",
-    "push", "put", "read", "receive", "record", "remember", "report", "rinse", "rock",
-    "roll", "scratch", "see", "send", "show", "smell", "squeeze", "take", "teach",
-    "tell", "touch", "use", "wash", "wear", "win", "write",
+GRAMMAR_PATH = get_words.ENGLISH_GRAMMAR_PATH
+VERB_CATEGORIES = {
+    get_words.VERB_TAGS["intransitive"]: "V_intr",
+    get_words.VERB_TAGS["transitive"]: "V_tr",
+    get_words.VERB_TAGS["ditransitive"]: "V_ditr",
 }
 
-IRREGULAR_LEMMAS = {
-    "does": "do",
-    "goes": "go",
-    "has": "have",
+# grammar_book.txt, lines 4008–4037. Use the spellings in the reviewed lexicon.
+RECIPIENT_MARKERS = {
+    "naunak": "=at",
+    "kama": "=at",
+    "kiempanait": "=at",
+    "parein": "=konggo",
 }
 
 
 def load_lexicons():
-    """Build verified English-to-Kalamang noun and verb mappings from ke entries."""
-    with WORDLIST_PATH.open(encoding="utf-8") as wordlist_file:
-        data = json.load(wordlist_file)
-
+    """Keep alternative translations in file order within each grammatical category."""
     nouns = {}
-    verbs = {}
-    for kalamang, entry in data["ke"].items():
-        if not entry or len(entry) < 2 or not isinstance(entry[1], str):
-            continue
-        part_of_speech, english = entry[0], entry[1].strip()
-        if not english:
-            continue
-        # Removes leading English article before using it as a noun in a generated sentence. Generator will add its own determiner.
-        if part_of_speech == "n":
-            english = re.sub(r"^(?:a|an|the)\s+", "", english, flags=re.IGNORECASE)
-            if is_usable_noun(english):
-                nouns.setdefault(english, []).append(kalamang)
-        elif part_of_speech == "v":
-            lemma = normalize_verb(english)
-            # Keep this minimal fragment to single-word verbs so inflection and
-            # lexical lookup are unambiguous.
-            if lemma in TRANSITIVE_VERBS:
-                verbs.setdefault(lemma.casefold(), []).append(kalamang)
-    known_lemmas = set(verbs)
-    verbs = {
-        lemma: equivalents
-        for lemma, equivalents in verbs.items()
-        if normalize_verb(inflect_third_person(lemma), known_lemmas) == lemma
-    }
+    verbs = {category: {} for category in VERB_CATEGORIES.values()}
+    for entry, word in get_words.matching_entries(get_words.NOUN_TRANSLATIONS_PATH, {"n"}):
+        nouns.setdefault(word, []).append(entry["kalamang"])
+    for entry, word in get_words.matching_entries(get_words.VERB_TRANSLATIONS_PATH, VERB_CATEGORIES):
+        category = VERB_CATEGORIES[entry["english_pos"]]
+        verbs[category].setdefault(word, []).append(entry["kalamang"])
     return nouns, verbs
-
-
-def is_usable_noun(english):
-    """Exclude gloss lists, punctuation, and obvious plural head nouns."""
-    if not re.fullmatch(r"[A-Za-z][A-Za-z -]*", english):
-        return False
-    words = english.casefold().split()
-    if words[0] in {"his", "her", "my", "your", "our", "their"}:
-        return False
-    head = words[-1]
-    singular_s_exceptions = {"bus", "fish", "news", "species"}
-    return not (
-        head.endswith("s")
-        and not head.endswith("ss")
-        and head not in singular_s_exceptions
-    )
-
-
-def normalize_verb(form, known_lemmas=None):
-    """Map regular third-person/past forms and common irregulars to a lemma."""
-    word = form.strip().casefold()
-    if word in IRREGULAR_LEMMAS:
-        return IRREGULAR_LEMMAS[word]
-    if re.fullmatch(r"[a-z]+", word):
-        if known_lemmas is not None and word.endswith("ies") and len(word) > 3:
-            candidates = (word[:-3] + "y", word[:-3] + "ie")
-            return next((c for c in candidates if known_lemmas and c in known_lemmas), candidates[0])
-        if word.endswith("ied") and len(word) > 3:
-            return word[:-3] + "y"
-        if known_lemmas is not None and word.endswith(("ches", "shes", "xes", "zes", "sses", "oes")):
-            candidates = (word[:-2], word[:-1])
-            return next((c for c in candidates if known_lemmas and c in known_lemmas), candidates[0])
-        if known_lemmas is not None and word.endswith("s") and len(word) > 1:
-            candidate = word[:-1]
-            return candidate if known_lemmas is None or candidate in known_lemmas else word
-        if word.endswith("ed") and len(word) > 3:
-            stem = word[:-2]
-            if stem.endswith(stem[-1:] * 2) and len(stem) > 2:
-                return stem[:-1]
-            if stem.endswith(("c", "g", "v", "z")):
-                return stem + "e"
-            return stem
-    return word
 
 
 def inflect_third_person(lemma):
@@ -123,55 +54,131 @@ def inflect_third_person(lemma):
     return lemma + "s"
 
 
+def inflect_verb_phrase(verb):
+    words = verb.split()
+    words[0] = inflect_third_person(words[0])
+    return " ".join(words)
+
+
+def fix_article(det, noun):
+    """Correct the indefinite article based on the noun."""
+
+    if noun[0].isupper():
+        return "the"
+
+    if det in ("a", "an"):
+        return "an" if noun[0].lower() in "aeiou" else "a"
+
+    return det
+
+
+def sample_cfg(grammar, rng, cfactor=0.25):
+    """Sample a tree, discounting productions already on the current branch."""
+    counts = Counter()
+
+    def expand(symbol):
+        if isinstance(symbol, str):
+            return symbol
+
+        rules = grammar.productions(lhs=symbol)
+        if not rules:
+            raise ValueError(f"No productions for nonterminal {symbol}")
+        weights = [cfactor ** counts[rule] for rule in rules]
+        rule = rng.choices(rules, weights=weights, k=1)[0]
+
+        counts[rule] += 1
+        try:
+            children = [expand(child) for child in rule.rhs()]
+            return Tree(symbol.symbol(), children)
+        finally:
+            counts[rule] -= 1
+
+    return expand(grammar.start())
+
+
+def translate_np(np, nouns, rng):
+    """Realize Det N in English and just the noun in Kalamang."""
+    det, noun = np.leaves()
+    return f"{fix_article(det, noun)} {noun}", rng.choice(nouns[noun])
+
+
+def translate_intransitive(subject, verb):
+    return f"{subject} {verb}"
+
+
+def translate_transitive(subject, verb, obj):
+    return f"{subject} {obj}=at {verb}"
+
+
+def translate_ditransitive(subject, verb, recipient, theme):
+    marker = RECIPIENT_MARKERS[verb]
+    return f"{subject} {theme}=at {recipient}{marker} {verb}"
+
+
+TRANSLATORS = {
+    "V_intr": translate_intransitive,
+    "V_tr": translate_transitive,
+    "V_ditr": translate_ditransitive,
+}
+
+
+def translate_tree(tree, nouns, verbs, rng):
+    subject_np, vp = tree
+    category = vp[0].label()
+    verb = vp[0][0]
+    subject_en, subject_ka = translate_np(subject_np, nouns, rng)
+    verb_ka = rng.choice(verbs[category][verb])
+
+    # Keep objects in English order until the Kalamang translator assigns roles.
+    objects = [translate_np(np, nouns, rng) for np in vp[1:]]
+    english = " ".join([subject_en, inflect_verb_phrase(verb), *(en for en, ka in objects)])
+    kalamang = TRANSLATORS[category](subject_ka, verb_ka, *(ka for en, ka in objects))
+    return english, kalamang
+
+
 def generate_sentences(n=10, seed=None):
-    """Return n (English, Kalamang) transitive sentence pairs."""
+    """Generate English sentences and their Kalamang translations"""
+
     if n < 0:
         raise ValueError("n must be non-negative")
-    nouns, verbs = load_lexicons()
-    if not nouns or not verbs:
-        raise ValueError("The wordlist has no verified noun or verb equivalents")
 
     rng = random.Random(seed)
-    english_nouns = list(nouns)
-    english_verbs = list(verbs)
-    pairs = []
-    for _ in range(n):
-        subject = rng.choice(english_nouns)
-        obj = rng.choice(english_nouns)
-        verb_lemma = rng.choice(english_verbs)
-        subject_kalamang = rng.choice(nouns[subject])
-        object_kalamang = rng.choice(nouns[obj])
-        verb_kalamang = rng.choice(verbs[verb_lemma])
 
-        verb_form = inflect_third_person(verb_lemma)
-        # T5: normalize the inflected form before using the lexical mapping.
-        normalized_lemma = normalize_verb(verb_form, verbs)
-        verb_kalamang = rng.choice(verbs[normalized_lemma])
+    # English-to-Kalamang dictionaries
+    nouns, verbs = load_lexicons()
 
-        def article(noun):
-            if noun[:1].isupper() or rng.random() < 0.5:
-                return "the"
-            return "an" if noun[:1].casefold() in "aeiou" else "a"
+    # Load English CFG
+    grammar = CFG.fromstring(
+        GRAMMAR_PATH.read_text(encoding="utf-8")
+    )
 
-        determiner_subject = article(subject)
-        determiner_object = article(obj)
-        english = (
-            f"{determiner_subject} {subject} {verb_form} "
-            f"{determiner_object} {obj}"
-        )
+    # Keep nouns and verbs with Kalamang equivalents
+    rules = []
 
-        # T1: use dictionary-verified equivalents. T2 omits determiners.
-        # T3 marks the direct object. T4 orders subject-object-verb.
-        kalamang = f"{subject_kalamang} {object_kalamang}=at {verb_kalamang}"
-        pairs.append((english, kalamang))
-    return pairs
+    for rule in grammar.productions():
+        category = rule.lhs().symbol()
+
+        if category == "N" and rule.rhs()[0] not in nouns:
+            continue
+
+        if category in verbs and rule.rhs()[0] not in verbs[category]:
+            continue
+
+        rules.append(rule)
+
+    grammar = CFG(grammar.start(), rules)
+
+    return [
+        translate_tree(sample_cfg(grammar, rng), nouns, verbs, rng)
+        for _ in range(n)
+    ]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("n", nargs="?", type=int, default=10,
                         help="number of sentence pairs to generate (default: 10)")
-    parser.add_argument("--seed", type=int, help="seed for repeatable output")
+    parser.add_argument("--seed", type=int, default=65, help="seed for repeatable output")
     args = parser.parse_args()
 
     for index, (english, kalamang) in enumerate(
@@ -180,8 +187,5 @@ def main():
         print(f"{index}. EN: {english}")
         print(f"   KA: {kalamang}")
 
-
 if __name__ == "__main__":
     main()
-
-
