@@ -3,25 +3,29 @@
     "kalamang": "kama",
     "kalamang_pos": "dv",
     "english": "send",
-    "english_pos": "dv"
+    "english_pos": "dv",
+    "recipient_marker": "=at"
   },
   {
     "kalamang": "kiempanait",
     "kalamang_pos": "dv",
     "english": "send",
-    "english_pos": "dv"
+    "english_pos": "dv",
+    "recipient_marker": "=at"
   },
   {
     "kalamang": "naunak",
     "kalamang_pos": "dv",
     "english": "show",
-    "english_pos": "dv"
+    "english_pos": "dv",
+    "recipient_marker": "=at"
   },
   {
     "kalamang": "parein",
     "kalamang_pos": "dv",
     "english": "sell",
-    "english_pos": "dv"
+    "english_pos": "dv",
+    "recipient_marker": "=konggo"
   },
   {
     "kalamang": "arekmang",

@@ -111,9 +111,21 @@ def replace_section(grammar_text, start_marker, end_marker, rule):
 def update_grammar(noun_dict, dt_verb_dict, it_verb_dict, tr_verb_dict):
     """Write noun and verb lexical rules to kalamang_grammar.cfg."""
     grammar_text = GRAMMAR_PATH.read_text(encoding="utf-8")
+    # Group ditransitives by recipient marking (grammar_book.txt, lines 4008–4037).
+    entries = json.loads(VERB_TRANSLATIONS_PATH.read_text(encoding="utf-8"))
+    markers = {e["kalamang"]: e["recipient_marker"] for e in entries if e["kalamang_pos"] == "dv"}
+    groups = {"=at": [], "=konggo": []}
+    for word in dt_verb_dict:
+        groups[markers[word]].append(json.dumps(word, ensure_ascii=False))
+
+    dv_rules = []
+    for category, marker in (("DV_at", "=at"), ("DV_loc", "=konggo")):
+        if groups[marker]:
+            dv_rules.append(f"{category} -> " + " | ".join(groups[marker]))
+    grammar_text = replace_section(grammar_text, DT_VERBS_START, DT_VERBS_END, "\n".join(dv_rules))
+
     for category, words, start_marker, end_marker in (
         ("N", noun_dict, NOUNS_START, NOUNS_END),
-        ("DV", dt_verb_dict, DT_VERBS_START, DT_VERBS_END),
         ("IT", it_verb_dict, IT_VERBS_START, IT_VERBS_END),
         ("TR", tr_verb_dict, TR_VERBS_START, TR_VERBS_END)
     ):

@@ -19,12 +19,12 @@ VERB_CATEGORIES = {
     get_words.VERB_TAGS["ditransitive"]: "V_ditr",
 }
 
-# grammar_book.txt, lines 4008–4037. Use the spellings in the reviewed lexicon.
-RECIPIENT_MARKERS = {
-    "naunak": "=at",
-    "kama": "=at",
-    "kiempanait": "=at",
-    "parein": "=konggo",
+# Only cross-language correspondences belong here. The target CFG supplies
+# constituent order and selects the recipient construction for each verb.
+TARGET_VERBS = {
+    "V_intr": {"IT"},
+    "V_tr": {"TR"},
+    "V_ditr": {"DV_at", "DV_loc"},
 }
 
 
@@ -96,48 +96,90 @@ def sample_cfg(grammar, rng, cfactor=0.25):
     return expand(grammar.start())
 
 
-def translate_np(np, nouns, rng):
-    """Realize Det N in English and just the noun in Kalamang."""
-    det, noun = np.leaves()
-    return f"{fix_article(det, noun)} {noun}", rng.choice(nouns[noun])
+def translate_tree(tree, nouns, verbs, rng, target_grammar):
+    """Build a Kalamang tree from an English tree and POS-matched dictionaries."""
+    subject, vp = tree
+    verb = vp[0]
+    category = verb.label()
+
+    # Choose translations in source order, before rearranging the constituents.
+    # Use grammatical roles so a recipient stays a recipient when objects move.
+    def translate_noun(np):
+        noun = next(child[0] for child in np if child.label() == "N")
+        return rng.choice(nouns[noun])
+
+    noun_by_role = {subject.label(): translate_noun(subject)}
+    verb_ka = rng.choice(verbs[category][verb[0]])
+    for obj in vp[1:]:
+        noun_by_role[obj.label()] = translate_noun(obj)
+
+    # Look up the translated verb's lexical production, e.g. DV_loc -> "parein".
+    verb_labels = [
+        rule.lhs() for rule in target_grammar.productions(rhs=verb_ka)
+        if rule.lhs().symbol() in TARGET_VERBS[category]
+    ]
+    if len(verb_labels) != 1:
+        raise ValueError(f"Expected one Kalamang verb class for {category} {verb_ka!r}")
+    verb_symbol = verb_labels[0]
+
+    def expand(symbol, role=None):
+        """Follow the target CFG, filling each lexical slot with its translation."""
+        if isinstance(symbol, str):
+            return symbol
+
+        label = symbol.symbol()
+        rules = target_grammar.productions(lhs=symbol)
+        if label == "VP":
+            # The verb class selects the VP production, including object order.
+            rules = [rule for rule in rules if verb_symbol in rule.rhs()]
+        elif label == "N" or symbol == verb_symbol:
+            word = noun_by_role[role] if label == "N" else verb_ka
+            rules = [rule for rule in target_grammar.productions(rhs=word)
+                     if rule.lhs() == symbol]
+        elif label.startswith("NP_"):
+            # Both recipient constructions correspond to the same English role.
+            role = "NP_indirect" if label == "NP_indirect_loc" else label
+
+        if len(rules) != 1:
+            raise ValueError(f"Expected one matching production for {label}, got {len(rules)}")
+        children = [expand(child, role) for child in rules[0].rhs()]
+        return Tree(label, children)
+
+    return expand(target_grammar.start())
 
 
-def translate_intransitive(subject, verb):
-    return f"{subject} {verb}"
+def realize_english(tree):
+    """Apply English morphology to a copy, preserving the sampled lemmas."""
+    surface = tree.copy(deep=True)
+    for node in surface.subtrees():
+        if node.label().startswith("NP_"):
+            det, noun = node
+            det[0] = fix_article(det[0], noun[0])
+        elif node.label() in TARGET_VERBS:
+            node[0] = inflect_verb_phrase(node[0])
+    return " ".join(surface.leaves())
 
 
-def translate_transitive(subject, verb, obj):
-    return f"{subject} {obj}=at {verb}"
+def realize_kalamang(tree):
+    """Attach clitics to their hosts while keeping separate nodes in the tree."""
+    words = []
+    for token in tree.leaves():
+        if token.startswith("="):
+            words[-1] += token
+        else:
+            words.append(token)
+    return " ".join(words)
 
 
-def translate_ditransitive(subject, verb, recipient, theme):
-    marker = RECIPIENT_MARKERS[verb]
-    return f"{subject} {theme}=at {recipient}{marker} {verb}"
+def tree_to_dict(tree):
+    """Serialize a tree with a token at each preterminal and children elsewhere."""
+    if len(tree) == 1 and isinstance(tree[0], str):
+        return {"label": tree.label(), "token": tree[0]}
+    return {"label": tree.label(), "children": [tree_to_dict(child) for child in tree]}
 
 
-TRANSLATORS = {
-    "V_intr": translate_intransitive,
-    "V_tr": translate_transitive,
-    "V_ditr": translate_ditransitive,
-}
-
-
-def translate_tree(tree, nouns, verbs, rng):
-    subject_np, vp = tree
-    category = vp[0].label()
-    verb = vp[0][0]
-    subject_en, subject_ka = translate_np(subject_np, nouns, rng)
-    verb_ka = rng.choice(verbs[category][verb])
-
-    # Keep objects in English order until the Kalamang translator assigns roles.
-    objects = [translate_np(np, nouns, rng) for np in vp[1:]]
-    english = " ".join([subject_en, inflect_verb_phrase(verb), *(en for en, ka in objects)])
-    kalamang = TRANSLATORS[category](subject_ka, verb_ka, *(ka for en, ka in objects))
-    return english, kalamang
-
-
-def generate_sentences(n=10, seed=None):
-    """Generate English sentences and their Kalamang translations"""
+def generate_trees(n=10, seed=None):
+    """Yield aligned English and Kalamang trees, loading both grammars once."""
 
     if n < 0:
         raise ValueError("n must be non-negative")
@@ -168,9 +210,19 @@ def generate_sentences(n=10, seed=None):
 
     grammar = CFG(grammar.start(), rules)
 
+    target_grammar = CFG.fromstring(get_words.GRAMMAR_PATH.read_text(encoding="utf-8"))
+
+    for _ in range(n):
+        english_tree = sample_cfg(grammar, rng)
+        kalamang_tree = translate_tree(english_tree, nouns, verbs, rng, target_grammar)
+        yield english_tree, kalamang_tree
+
+
+def generate_sentences(n=10, seed=None):
+    """Return surface sentence pairs for the existing CLI and dataset callers."""
     return [
-        translate_tree(sample_cfg(grammar, rng), nouns, verbs, rng)
-        for _ in range(n)
+        (realize_english(source), realize_kalamang(target))
+        for source, target in generate_trees(n, seed)
     ]
 
 

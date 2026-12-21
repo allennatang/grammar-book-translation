@@ -99,10 +99,13 @@ def make_prompt(
     direction: str,
     *,
     enable_thinking: bool | None = None,
+    reasoning_effort: str | None = None,
 ) -> str:
     """Format a source with pipeline instructions and optional template controls."""
     messages = _prompt_messages(source, direction)
     template_kwargs = {}
+    if reasoning_effort is not None:
+        template_kwargs["reasoning_effort"] = reasoning_effort
     if enable_thinking is not None:
         template_kwargs["enable_thinking"] = enable_thinking
     return tokenizer.apply_chat_template(
@@ -113,11 +116,12 @@ def make_prompt(
     )
 
 
-def tokenize_pairs(tokenizer, pairs: list[tuple[str, str]], direction: str, max_length: int):
+def tokenize_pairs(tokenizer, pairs: list[tuple[str, str]], direction: str, max_length: int, *, reasoning_effort=None):
     """Create prompt-completion examples and mask prompt tokens from the loss."""
     examples = []
+    template_kwargs = {"reasoning_effort": reasoning_effort} if reasoning_effort else {}
     for source, target in pairs:
-        prompt = make_prompt(tokenizer, source, direction)
+        prompt = make_prompt(tokenizer, source, direction, **template_kwargs)
         full = tokenizer.apply_chat_template(
             [
                 *_prompt_messages(source, direction),
@@ -125,6 +129,7 @@ def tokenize_pairs(tokenizer, pairs: list[tuple[str, str]], direction: str, max_
             ],
             tokenize=False,
             add_generation_prompt=False,
+            **template_kwargs,
         )
         prompt_ids = tokenizer(prompt, add_special_tokens=False, truncation=True, max_length=max_length)["input_ids"]
         encoded = tokenizer(full, add_special_tokens=False, truncation=True, max_length=max_length)

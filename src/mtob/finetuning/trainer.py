@@ -96,8 +96,9 @@ def train(config_path: str | Path) -> None:
     train_pairs.extend(
         load_synthetic_pairs(config.get("synthetic_train_file"), config["direction"])
     )
-    train_data = tokenize_pairs(tokenizer, train_pairs, config["direction"], max_length)
-    validation_data = tokenize_pairs(tokenizer, validation_pairs, config["direction"], max_length)
+    template_args = {"reasoning_effort": config.get("reasoning_effort")}
+    train_data = tokenize_pairs(tokenizer, train_pairs, config["direction"], max_length, **template_args)
+    validation_data = tokenize_pairs(tokenizer, validation_pairs, config["direction"], max_length, **template_args)
 
     training_args = dict(
         output_dir=config["output_dir"],
