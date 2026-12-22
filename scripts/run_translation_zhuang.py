@@ -134,7 +134,9 @@ def make_prompt(source, parallel_examples, word_examples, rules, direction, n_se
 
 
 def load_rule_cache(path: Path, rules: list[dict], source_key: str):
-    paths = [path] if path.is_file() else sorted(path.glob("chunk_*.json"))
+    paths = [path] if path.is_file() else [path / "all.json"]
+    if not paths[0].is_file():
+        paths = sorted(path.glob("chunk_*.json"))
     if not paths:
         raise FileNotFoundError(f"No rule-cache chunks found at {path}")
     rules_by_id = {rule["rule_id"]: rule for rule in rules}
