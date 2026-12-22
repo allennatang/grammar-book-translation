@@ -11,7 +11,7 @@ Chinese FLORES+ translation using a cached rule selection:
   python scripts/run_translation_zhuang.py \
     --dataset flores --direction zh2za --model Qwen/Qwen3.8-27B \
     --rule-cache data/rule_caches/flores_zhuang/cmn_Hans \
-    --output results/flores_zhuang/flores_cmn_Hans_to_za.json
+    --output results/flores_zhuang/flores_cmn_Hans_dev_to_za.json
 """
 
 import argparse
@@ -72,7 +72,9 @@ def load_flores(config: str):
         }
         for split, rows in dataset.items()
         for row in rows
-        if row["iso_639_3"] == "cmn" and row["iso_15924"] == "Hans"
+        if split == "dev"
+        and row["iso_639_3"] == "cmn"
+        and row["iso_15924"] == "Hans"
     ]
 
 
@@ -266,7 +268,7 @@ def run_flores(args):
         raise ValueError(f"Rule cache {args.rule_cache} is missing {len(missing)} FLORES sentences")
     if args.debug:
         flores = flores[:4]
-    output = args.output or ROOT / "results/flores_zhuang" / f"flores_{args.config}_to_za.json"
+    output = args.output or ROOT / "results/flores_zhuang" / f"flores_{args.config}_dev_to_za.json"
     output.parent.mkdir(parents=True, exist_ok=True)
     chunks = [flores[start : start + args.chunk_size] for start in range(0, len(flores), args.chunk_size)]
     checkpoints = [output.with_name(f"{output.stem}_chunk_{i}{output.suffix}") for i in range(1, len(chunks) + 1)]

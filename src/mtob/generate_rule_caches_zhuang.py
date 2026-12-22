@@ -154,7 +154,7 @@ def main():
     if args.dataset == "flores" and args.direction != "zh2za":
         parser.error("FLORES Chinese inputs require --direction zh2za")
     if args.output_dir is None:
-        flores_cache_name = args.config if args.split is None else f"{args.config}_{args.split}"
+        flores_cache_name = args.config
         args.output_dir = (
             Path("data/rule_caches/flores_zhuang") / flores_cache_name
             if args.dataset == "flores"
