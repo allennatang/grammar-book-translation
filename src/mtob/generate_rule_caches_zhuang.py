@@ -30,16 +30,17 @@ from pathlib import Path
 from tqdm import tqdm
 
 
-def read_flores_pairs(config: str) -> list[dict]:
+def read_flores_pairs(config: str, split: str | None = None) -> list[dict]:
     from datasets import load_dataset
 
     dataset = load_dataset("openlanguagedata/flores_plus", config)
     return [
         {
             "zh": row["text"],
-            "id": f"flores_plus-{split}-{row['id']}",
+            "id": f"flores_plus-{split_name}-{row['id']}",
         }
-        for split, rows in dataset.items()
+        for split_name, rows in dataset.items()
+        if split is None or split_name == split
         for row in rows
         if row["iso_639_3"] == "cmn" and row["iso_15924"] == "Hans"
     ]
@@ -134,6 +135,7 @@ def main():
     parser.add_argument("--model", "--model-name", dest="model_name", required=True)
     parser.add_argument("--dataset", choices=("flores", "zhuangrules"), required=True)
     parser.add_argument("--config", default="cmn_Hans")
+    parser.add_argument("--split", choices=("dev", "devtest"))
     parser.add_argument("--direction", choices=("zh2za", "za2zh"), default="zh2za")
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--rules-path", type=Path)
@@ -152,13 +154,14 @@ def main():
     if args.dataset == "flores" and args.direction != "zh2za":
         parser.error("FLORES Chinese inputs require --direction zh2za")
     if args.output_dir is None:
+        flores_cache_name = args.config if args.split is None else f"{args.config}_{args.split}"
         args.output_dir = (
-            Path("data/rule_caches/flores_zhuang") / args.config
+            Path("data/rule_caches/flores_zhuang") / flores_cache_name
             if args.dataset == "flores"
             else Path("data/rule_caches/zhuangrules") / args.direction
         )
     if args.dataset == "flores":
-        pairs = read_flores_pairs(args.config)
+        pairs = read_flores_pairs(args.config, args.split)
     else:
         pairs = read_zhuangrules_pairs(
             Path("data/resources/zhuangrules/data/zhuangrules_v0.json")
