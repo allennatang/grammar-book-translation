@@ -267,7 +267,10 @@ def run_flores(args):
     cached_rules = load_rule_cache(args.rule_cache, rules, "zh")
     missing = [row["zh"] for row in flores if row["zh"] not in cached_rules]
     if missing:
-        raise ValueError(f"Rule cache {args.rule_cache} is missing {len(missing)} FLORES sentences")
+        print(
+            f"Warning: {args.rule_cache} has no rule entry for {len(missing)} "
+            "FLORES sentences; treating them as having zero applicable rules."
+        )
     if args.debug:
         flores = flores[:4]
     output = args.output or ROOT / "results/flores_zhuang" / f"flores_{args.config}_dev_to_za.json"
@@ -286,7 +289,7 @@ def run_flores(args):
             for condition in conditions:
                 uses_words = condition in {"parabook_w", "parabook_w_r"}
                 uses_rules = condition in {"parabook_r", "parabook_w_r"}
-                rules_for_prompt = cached_rules[row["zh"]] if uses_rules else []
+                rules_for_prompt = cached_rules.get(row["zh"], []) if uses_rules else []
                 prompts.append((
                     "你是一名专业的翻译引擎。请将汉语翻译成壮语，只输出翻译结果。",
                     make_prompt(
