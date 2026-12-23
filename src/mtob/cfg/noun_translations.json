@@ -1,0 +1,8724 @@
+[
+  {
+    "kalamang": "adat",
+    "kalamang_pos": "n",
+    "english": "tradition",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "afukat",
+    "kalamang_pos": "n",
+    "english": "avocado",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ahat",
+    "kalamang_pos": "n",
+    "english": "sunday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "ak",
+    "kalamang_pos": "n",
+    "english": "sea-side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "akal",
+    "kalamang_pos": "n",
+    "english": "sense",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "aknar",
+    "kalamang_pos": "n",
+    "english": "chest",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "aknar kangun",
+    "kalamang_pos": "n",
+    "english": "collar bone",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "akpis",
+    "kalamang_pos": "n",
+    "english": "convex side",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*al",
+    "kalamang_pos": "n",
+    "english": "string",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "alar",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Almahera",
+    "kalamang_pos": "n",
+    "english": "Halmahera",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "am",
+    "kalamang_pos": "n",
+    "english": "breast",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "am belun",
+    "kalamang_pos": "n",
+    "english": "nipple",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "am perun",
+    "kalamang_pos": "n",
+    "english": "breast milk",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "amdir",
+    "kalamang_pos": "n",
+    "english": "garden",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Andan",
+    "kalamang_pos": "n",
+    "english": "Banda Islands",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "ang",
+    "kalamang_pos": "n",
+    "english": "turban shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "anggas",
+    "kalamang_pos": "n",
+    "english": "door",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "anggas padenun",
+    "kalamang_pos": "n",
+    "english": "doorpost",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "anka",
+    "kalamang_pos": "n",
+    "english": "number",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "anti",
+    "kalamang_pos": "n",
+    "english": "antidote; resistant",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "anting",
+    "kalamang_pos": "n",
+    "english": "earrings",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Arabir",
+    "kalamang_pos": "n",
+    "english": "Arabir",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "aragadi",
+    "kalamang_pos": "n",
+    "english": "saw",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "arat",
+    "kalamang_pos": "n",
+    "english": "seam",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "arep",
+    "kalamang_pos": "n",
+    "english": "pond; bay",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "arepner",
+    "kalamang_pos": "n",
+    "english": "Arepner",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "ariemun",
+    "kalamang_pos": "n",
+    "english": "Friday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "arun",
+    "kalamang_pos": "n",
+    "english": "stem",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "arwa",
+    "kalamang_pos": "n",
+    "english": "spirit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*as",
+    "kalamang_pos": "n",
+    "english": "edge",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "asar",
+    "kalamang_pos": "n",
+    "english": "afternoon",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "asun",
+    "kalamang_pos": "n",
+    "english": "edge",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "au",
+    "kalamang_pos": "n",
+    "english": "infant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bak",
+    "kalamang_pos": "n",
+    "english": "container",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Baki Tanggiun",
+    "kalamang_pos": "n",
+    "english": "Baki Tanggiun",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "bal",
+    "kalamang_pos": "n",
+    "english": "dog",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "balak",
+    "kalamang_pos": "n",
+    "english": "beam",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "balikawuok",
+    "kalamang_pos": "n",
+    "english": "green bean",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Baliwawa Anggasun",
+    "kalamang_pos": "n",
+    "english": "Baliwawa Anggasun",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "balkawuok",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "baluku",
+    "kalamang_pos": "n",
+    "english": "eel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "banku",
+    "kalamang_pos": "n",
+    "english": "bench",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "barala",
+    "kalamang_pos": "n",
+    "english": "illness",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "barang",
+    "kalamang_pos": "n",
+    "english": "turmeric",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bataku",
+    "kalamang_pos": "n",
+    "english": "brick",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bawang iriskapten",
+    "kalamang_pos": "n",
+    "english": "garlic",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bawang kerkapten",
+    "kalamang_pos": "n",
+    "english": "red onion",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "bayam",
+    "kalamang_pos": "n",
+    "english": "spinach",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bayas",
+    "kalamang_pos": "n",
+    "english": "sea sand",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "bebak",
+    "kalamang_pos": "n",
+    "english": "duck",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bekiem",
+    "kalamang_pos": "n",
+    "english": "shoulder",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bekiemkang",
+    "kalamang_pos": "n",
+    "english": "shoulder blade",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Beladar",
+    "kalamang_pos": "n",
+    "english": "The Netherlands",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "belek",
+    "kalamang_pos": "n",
+    "english": "can",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "belen",
+    "kalamang_pos": "n",
+    "english": "tongue",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bet",
+    "kalamang_pos": "n",
+    "english": "goal",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "biawas",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bintang",
+    "kalamang_pos": "n",
+    "english": "washtub",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bintulak",
+    "kalamang_pos": "n",
+    "english": "tilefish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bir",
+    "kalamang_pos": "n",
+    "english": "beer",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bira",
+    "kalamang_pos": "n",
+    "english": "bira",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "birbir",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bol",
+    "kalamang_pos": "n",
+    "english": "mouth; rim",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bola",
+    "kalamang_pos": "n",
+    "english": "ball",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bolkul",
+    "kalamang_pos": "n",
+    "english": "lip",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "boncis",
+    "kalamang_pos": "n",
+    "english": "green beans",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "borun",
+    "kalamang_pos": "n",
+    "english": "road",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bot",
+    "kalamang_pos": "n",
+    "english": "journey",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "botal",
+    "kalamang_pos": "n",
+    "english": "bottle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bubir",
+    "kalamang_pos": "n",
+    "english": "porridge",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bugar",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "buk",
+    "kalamang_pos": "n",
+    "english": "book",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bula",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "bunga",
+    "kalamang_pos": "n",
+    "english": "flower",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bunga arun",
+    "kalamang_pos": "n",
+    "english": "blossom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bunga kupukupu",
+    "kalamang_pos": "n",
+    "english": "bastard valerian",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "bunga rampi",
+    "kalamang_pos": "n",
+    "english": "pandanus leaf",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "buok",
+    "kalamang_pos": "n",
+    "english": "betel; betel nut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "buok teun",
+    "kalamang_pos": "n",
+    "english": "betel nut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "buoksarun",
+    "kalamang_pos": "n",
+    "english": "offering",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Burewun",
+    "kalamang_pos": "n",
+    "english": "Burewun",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "busbus",
+    "kalamang_pos": "n",
+    "english": "parrot",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bustang",
+    "kalamang_pos": "n",
+    "english": "nose",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "bustang posun",
+    "kalamang_pos": "n",
+    "english": "nostril",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "but",
+    "kalamang_pos": "n",
+    "english": "stairs\\endletter",
+    "english_pos": "n",
+    "terminal": "stairs"
+  },
+  {
+    "kalamang": "-ca",
+    "kalamang_pos": "n",
+    "english": "man",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "cam",
+    "kalamang_pos": "n",
+    "english": "tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "-cam",
+    "kalamang_pos": "n",
+    "english": "man",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "canam",
+    "kalamang_pos": "n",
+    "english": "man; male",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "cangkir",
+    "kalamang_pos": "n",
+    "english": "cup",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "caun",
+    "kalamang_pos": "n",
+    "english": "small",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "-ce",
+    "kalamang_pos": "n",
+    "english": "your (\\textscpl)",
+    "english_pos": "det"
+  },
+  {
+    "kalamang": "cengki",
+    "kalamang_pos": "n",
+    "english": "clove tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "cerita",
+    "kalamang_pos": "n",
+    "english": "story",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "cici",
+    "kalamang_pos": "n",
+    "english": "drop",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "cigi",
+    "kalamang_pos": "n",
+    "english": "k.o. fish hook",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "cok",
+    "kalamang_pos": "n",
+    "english": "sugar palm\\endletter",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "dadir",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "dagim",
+    "kalamang_pos": "n",
+    "english": "meat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "daladala",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "daluang",
+    "kalamang_pos": "n",
+    "english": "bamboo",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "damar lelak",
+    "kalamang_pos": "n",
+    "english": "tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Damartimtim",
+    "kalamang_pos": "n",
+    "english": "Damartimtim",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "dandang",
+    "kalamang_pos": "n",
+    "english": "boiler",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dari",
+    "kalamang_pos": "n",
+    "english": "net",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "daria",
+    "kalamang_pos": "n",
+    "english": "k.o. shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "daru",
+    "kalamang_pos": "n",
+    "english": "west",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dauk",
+    "kalamang_pos": "n",
+    "english": "sibling-in-law",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "daun salam",
+    "kalamang_pos": "n",
+    "english": "spice",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dedesi",
+    "kalamang_pos": "n",
+    "english": "noose",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "didir",
+    "kalamang_pos": "n",
+    "english": "fireplace",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "didiras",
+    "kalamang_pos": "n",
+    "english": "kitchen",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "diguar",
+    "kalamang_pos": "n",
+    "english": "smoke",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dilurpak",
+    "kalamang_pos": "n",
+    "english": "month",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "din",
+    "kalamang_pos": "n",
+    "english": "fire",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "din paras",
+    "kalamang_pos": "n",
+    "english": "flames",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "din songsong",
+    "kalamang_pos": "n",
+    "english": "embers",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Distrik",
+    "kalamang_pos": "n",
+    "english": "Malakuli",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "diwadiwal",
+    "kalamang_pos": "n",
+    "english": "k.o. pandanus",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "doa",
+    "kalamang_pos": "n",
+    "english": "prayer",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Dobu",
+    "kalamang_pos": "n",
+    "english": "Aru islands",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "dodon",
+    "kalamang_pos": "n",
+    "english": "things; clothes",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "-dok",
+    "kalamang_pos": "n",
+    "english": "side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "doka",
+    "kalamang_pos": "n",
+    "english": "heron",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dokadoka",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Dolok",
+    "kalamang_pos": "n",
+    "english": "Dolok",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "don",
+    "kalamang_pos": "n",
+    "english": "thing",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "don iriskap",
+    "kalamang_pos": "n",
+    "english": "sugar; white cloth",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "don konkon",
+    "kalamang_pos": "n",
+    "english": "anything",
+    "english_pos": "pron"
+  },
+  {
+    "kalamang": "don penpen",
+    "kalamang_pos": "n",
+    "english": "sugar",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "don pernanan",
+    "kalamang_pos": "n",
+    "english": "glass",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "don yuolyuol",
+    "kalamang_pos": "n",
+    "english": "lamp",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "donenet",
+    "kalamang_pos": "n",
+    "english": "black ant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "donselet",
+    "kalamang_pos": "n",
+    "english": "cloth",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dorom",
+    "kalamang_pos": "n",
+    "english": "barrel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dowi",
+    "kalamang_pos": "n",
+    "english": "seed",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Duan",
+    "kalamang_pos": "n",
+    "english": "Duan",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "dudan",
+    "kalamang_pos": "n",
+    "english": "cousin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dudin",
+    "kalamang_pos": "n",
+    "english": "cockroach",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "duk",
+    "kalamang_pos": "n",
+    "english": "edge",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*dun",
+    "kalamang_pos": "n",
+    "english": "sibling",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "duran",
+    "kalamang_pos": "n",
+    "english": "durian",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "duran walanda",
+    "kalamang_pos": "n",
+    "english": "soursop",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "el",
+    "kalamang_pos": "n",
+    "english": "k.o. coarse woven mat",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*elak",
+    "kalamang_pos": "n",
+    "english": "bottom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "elam",
+    "kalamang_pos": "n",
+    "english": "firefly",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "elao",
+    "kalamang_pos": "n",
+    "english": "under",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "elaun",
+    "kalamang_pos": "n",
+    "english": "bottom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "elkin",
+    "kalamang_pos": "n",
+    "english": "sack",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "elkin narun",
+    "kalamang_pos": "n",
+    "english": "testicles",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Elkorom",
+    "kalamang_pos": "n",
+    "english": "Elkorom",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "ema",
+    "kalamang_pos": "n",
+    "english": "mother; aunt; adult woman",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ema caun",
+    "kalamang_pos": "n",
+    "english": "aunt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ema temun",
+    "kalamang_pos": "n",
+    "english": "aunt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "emgokuk",
+    "kalamang_pos": "n",
+    "english": "k.o. bird",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "emguk",
+    "kalamang_pos": "n",
+    "english": "vomit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "emnem",
+    "kalamang_pos": "n",
+    "english": "old woman",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "emumur",
+    "kalamang_pos": "n",
+    "english": "women",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "emun",
+    "kalamang_pos": "n",
+    "english": "big",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "enem",
+    "kalamang_pos": "n",
+    "english": "older or respected woman",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "enemtumun",
+    "kalamang_pos": "n",
+    "english": "female infant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*ep",
+    "kalamang_pos": "n",
+    "english": "back",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "epkadok",
+    "kalamang_pos": "n",
+    "english": "backside",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "epko",
+    "kalamang_pos": "n",
+    "english": "behind",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "eren",
+    "kalamang_pos": "n",
+    "english": "body",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "erteng",
+    "kalamang_pos": "n",
+    "english": "k.o. small tree snake",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "es",
+    "kalamang_pos": "n",
+    "english": "ice",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "esa",
+    "kalamang_pos": "n",
+    "english": "father; adult man; uncle",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "esa caun",
+    "kalamang_pos": "n",
+    "english": "uncle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Esa Tanggiun",
+    "kalamang_pos": "n",
+    "english": "Esa Tanggiun",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "esa temun",
+    "kalamang_pos": "n",
+    "english": "uncle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "eskop",
+    "kalamang_pos": "n",
+    "english": "shovel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "esmumur",
+    "kalamang_pos": "n",
+    "english": "men",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "esnem",
+    "kalamang_pos": "n",
+    "english": "grandfather; man",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "esnemtumun",
+    "kalamang_pos": "n",
+    "english": "male infant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "-et",
+    "kalamang_pos": "n",
+    "english": "person",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "et",
+    "kalamang_pos": "n",
+    "english": "canoe",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "eun",
+    "kalamang_pos": "n",
+    "english": "nest",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ewarom",
+    "kalamang_pos": "n",
+    "english": "drool",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Ewarong",
+    "kalamang_pos": "n",
+    "english": "Ewarong",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "ewun",
+    "kalamang_pos": "n",
+    "english": "tree trunk; base\\endletter",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "fam",
+    "kalamang_pos": "n",
+    "english": "family name",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "farlak",
+    "kalamang_pos": "n",
+    "english": "tarpaulin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "farlu",
+    "kalamang_pos": "n",
+    "english": "need",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "fer",
+    "kalamang_pos": "n",
+    "english": "fish trap",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "fiber",
+    "kalamang_pos": "n",
+    "english": "fibre boat",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "fikfika",
+    "kalamang_pos": "n",
+    "english": "palm cockatoo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "gading",
+    "kalamang_pos": "n",
+    "english": "plank in boat",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "gain",
+    "kalamang_pos": "n",
+    "english": "mangosteen",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gala",
+    "kalamang_pos": "n",
+    "english": "spear",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "galip",
+    "kalamang_pos": "n",
+    "english": "bud",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gambar",
+    "kalamang_pos": "n",
+    "english": "picture",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gampang",
+    "kalamang_pos": "n",
+    "english": "happy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "gantor",
+    "kalamang_pos": "n",
+    "english": "office",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "garawi",
+    "kalamang_pos": "n",
+    "english": "k.o. coconut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "garumbang",
+    "kalamang_pos": "n",
+    "english": "tent",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gaus",
+    "kalamang_pos": "n",
+    "english": "bamboo",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gawar",
+    "kalamang_pos": "n",
+    "english": "fish trap",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "gawawi",
+    "kalamang_pos": "n",
+    "english": "chiton",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gayam",
+    "kalamang_pos": "n",
+    "english": "chestnut",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gedung",
+    "kalamang_pos": "n",
+    "english": "village building",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "gelembung",
+    "kalamang_pos": "n",
+    "english": "bubble",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gelemun",
+    "kalamang_pos": "n",
+    "english": "tusk",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "geries emun",
+    "kalamang_pos": "n",
+    "english": "scrubfowl",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gier",
+    "kalamang_pos": "n",
+    "english": "teeth",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gierkawer",
+    "kalamang_pos": "n",
+    "english": "gums",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gigiwang",
+    "kalamang_pos": "n",
+    "english": "earrings",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ginana",
+    "kalamang_pos": "n",
+    "english": "glass",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ginggir",
+    "kalamang_pos": "n",
+    "english": "afternoon",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "girawar",
+    "kalamang_pos": "n",
+    "english": "tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "giringgining",
+    "kalamang_pos": "n",
+    "english": "bee-eater",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "git",
+    "kalamang_pos": "n",
+    "english": "shadow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "go",
+    "kalamang_pos": "n",
+    "english": "condition",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "godarung",
+    "kalamang_pos": "n",
+    "english": "thunder",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "godelep",
+    "kalamang_pos": "n",
+    "english": "lightning",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gogit",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "gol",
+    "kalamang_pos": "n",
+    "english": "ball",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "golip",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gonggong",
+    "kalamang_pos": "n",
+    "english": "jew's harp",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "goni",
+    "kalamang_pos": "n",
+    "english": "sack",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "goparar",
+    "kalamang_pos": "n",
+    "english": "wall",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*gor",
+    "kalamang_pos": "n",
+    "english": "stalk",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "goras",
+    "kalamang_pos": "n",
+    "english": "periwinkle shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Goras Panuan",
+    "kalamang_pos": "n",
+    "english": "Goras Panuan",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "gorip",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gorun",
+    "kalamang_pos": "n",
+    "english": "stalk",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gos",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Gos Ketkein",
+    "kalamang_pos": "n",
+    "english": "Gos Ketkein",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "gous",
+    "kalamang_pos": "n",
+    "english": "k.o. bamboo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Gowien",
+    "kalamang_pos": "n",
+    "english": "Tana Besar",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "gowienkier",
+    "kalamang_pos": "n",
+    "english": "wasp nest; beehive",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "goyas",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gual",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "guap",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "guarten",
+    "kalamang_pos": "n",
+    "english": "white person",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "gulas",
+    "kalamang_pos": "n",
+    "english": "eel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gulasi",
+    "kalamang_pos": "n",
+    "english": "ginger-like root",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "gunting",
+    "kalamang_pos": "n",
+    "english": "rafter",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "guru",
+    "kalamang_pos": "n",
+    "english": "teacher",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "gusi",
+    "kalamang_pos": "n",
+    "english": "vase\\endletter",
+    "english_pos": "n",
+    "terminal": "vase"
+  },
+  {
+    "kalamang": "hajiwak",
+    "kalamang_pos": "n",
+    "english": "name of a month",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "halar",
+    "kalamang_pos": "n",
+    "english": "marriage",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "handuk",
+    "kalamang_pos": "n",
+    "english": "towel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "hari",
+    "kalamang_pos": "n",
+    "english": "day",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "hari minggu",
+    "kalamang_pos": "n",
+    "english": "Sunday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "hidup",
+    "kalamang_pos": "n",
+    "english": "life",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "holang",
+    "kalamang_pos": "n",
+    "english": "dish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "hukat",
+    "kalamang_pos": "n",
+    "english": "fish net",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "hukat narun",
+    "kalamang_pos": "n",
+    "english": "drivers\\endletter",
+    "english_pos": "n",
+    "terminal": "drivers"
+  },
+  {
+    "kalamang": "iar",
+    "kalamang_pos": "n",
+    "english": "cave",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "iban",
+    "kalamang_pos": "n",
+    "english": "worm",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "iem",
+    "kalamang_pos": "n",
+    "english": "gallbladder",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "im",
+    "kalamang_pos": "n",
+    "english": "banana",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "im pawan",
+    "kalamang_pos": "n",
+    "english": "k.o. banana",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "im polun",
+    "kalamang_pos": "n",
+    "english": "banana sap",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "im sarawuar",
+    "kalamang_pos": "n",
+    "english": "k.o. banana",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "im selen",
+    "kalamang_pos": "n",
+    "english": "k.o. banana",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "im sepatu",
+    "kalamang_pos": "n",
+    "english": "k.o. banana",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "im sontum",
+    "kalamang_pos": "n",
+    "english": "k.o. banana",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "im yuol putkansuor",
+    "kalamang_pos": "n",
+    "english": "k.o. banana",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "imanana",
+    "kalamang_pos": "n",
+    "english": "giant trevally",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "imol",
+    "kalamang_pos": "n",
+    "english": "banana leaf",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "inamurin",
+    "kalamang_pos": "n",
+    "english": "k.o. illness",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ingatan",
+    "kalamang_pos": "n",
+    "english": "memory",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Inggrismang",
+    "kalamang_pos": "n",
+    "english": "English",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "irar",
+    "kalamang_pos": "n",
+    "english": "mat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "irausi",
+    "kalamang_pos": "n",
+    "english": "golden trevally",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "irong",
+    "kalamang_pos": "n",
+    "english": "lizard",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "isa",
+    "kalamang_pos": "n",
+    "english": "8 PM",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "isak",
+    "kalamang_pos": "n",
+    "english": "eastern koel",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "isis",
+    "kalamang_pos": "n",
+    "english": "Kuhl's stingray",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "iskor",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "istrat",
+    "kalamang_pos": "n",
+    "english": "street",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "istrep",
+    "kalamang_pos": "n",
+    "english": "stripe",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "istup",
+    "kalamang_pos": "n",
+    "english": "terrace",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "iun",
+    "kalamang_pos": "n",
+    "english": "seedling",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "iwala",
+    "kalamang_pos": "n",
+    "english": "tree fern",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "iwora",
+    "kalamang_pos": "n",
+    "english": "monitor lizard\\endletter",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "jam",
+    "kalamang_pos": "n",
+    "english": "hour; o'clock",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "jangkut",
+    "kalamang_pos": "n",
+    "english": "beard",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Jawa",
+    "kalamang_pos": "n",
+    "english": "Java; Javanese",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "jendela",
+    "kalamang_pos": "n",
+    "english": "window",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "jim",
+    "kalamang_pos": "n",
+    "english": "jinn",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "jojon",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "jonsong",
+    "kalamang_pos": "n",
+    "english": "motor boat\\endletter",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kababa",
+    "kalamang_pos": "n",
+    "english": "palala",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "kababur",
+    "kalamang_pos": "n",
+    "english": "fruit set",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kabai",
+    "kalamang_pos": "n",
+    "english": "shirt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kabaruap",
+    "kalamang_pos": "n",
+    "english": "grouper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kabaruap kerkapkap",
+    "kalamang_pos": "n",
+    "english": "grouper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kabaruap kotamtam",
+    "kalamang_pos": "n",
+    "english": "roving coral grouper",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kabaruap kuskap",
+    "kalamang_pos": "n",
+    "english": "grouper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kabasar",
+    "kalamang_pos": "n",
+    "english": "pufferfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kabiep",
+    "kalamang_pos": "n",
+    "english": "club",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kabor",
+    "kalamang_pos": "n",
+    "english": "stomach",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kabor elaun",
+    "kalamang_pos": "n",
+    "english": "rough side leaf",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kabornar",
+    "kalamang_pos": "n",
+    "english": "stomach illness",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Kabuep",
+    "kalamang_pos": "n",
+    "english": "Kabuep",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kabun",
+    "kalamang_pos": "n",
+    "english": "intestines",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaburun",
+    "kalamang_pos": "n",
+    "english": "small unripe fruit",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kadam",
+    "kalamang_pos": "n",
+    "english": "striped eel catfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kaden",
+    "kalamang_pos": "n",
+    "english": "body",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaden kies",
+    "kalamang_pos": "n",
+    "english": "vein",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaden kieskies",
+    "kalamang_pos": "n",
+    "english": "veins",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kadenenen",
+    "kalamang_pos": "n",
+    "english": "body hair",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kadera",
+    "kalamang_pos": "n",
+    "english": "chair",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kadok",
+    "kalamang_pos": "n",
+    "english": "sarong",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "-kadok",
+    "kalamang_pos": "n",
+    "english": "side; part",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kahalongkahalong",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kahaman",
+    "kalamang_pos": "n",
+    "english": "bottom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kahamanpos",
+    "kalamang_pos": "n",
+    "english": "anus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kahaminpat",
+    "kalamang_pos": "n",
+    "english": "planks roof",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kai",
+    "kalamang_pos": "n",
+    "english": "firewood; medicine",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kai kala",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kai kawas",
+    "kalamang_pos": "n",
+    "english": "cotton",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kai manis",
+    "kalamang_pos": "n",
+    "english": "spice",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kai modar",
+    "kalamang_pos": "n",
+    "english": "marungga",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "kai taul",
+    "kalamang_pos": "n",
+    "english": "cannonball tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kainasu",
+    "kalamang_pos": "n",
+    "english": "pineapple",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaipur",
+    "kalamang_pos": "n",
+    "english": "firewood",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaituki",
+    "kalamang_pos": "n",
+    "english": "umbilical ovula",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kalabet",
+    "kalamang_pos": "n",
+    "english": "earthworm",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kalamang",
+    "kalamang_pos": "n",
+    "english": "Karas inhabitant; Karas Island",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "Kalamang lempuang",
+    "kalamang_pos": "n",
+    "english": "Karas island",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kalaor",
+    "kalamang_pos": "n",
+    "english": "front",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kalap",
+    "kalamang_pos": "n",
+    "english": "wild sugarcane",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kale",
+    "kalamang_pos": "n",
+    "english": "kidneys",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kalifan",
+    "kalamang_pos": "n",
+    "english": "mat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaling",
+    "kalamang_pos": "n",
+    "english": "frying pan",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kalip",
+    "kalamang_pos": "n",
+    "english": "root vegetable",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kalis tanggir",
+    "kalamang_pos": "n",
+    "english": "rainbow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kalkalet",
+    "kalamang_pos": "n",
+    "english": "mosquito",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kalolang",
+    "kalamang_pos": "n",
+    "english": "plumb rule",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kalot",
+    "kalamang_pos": "n",
+    "english": "room",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kalour",
+    "kalamang_pos": "n",
+    "english": "custom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kalsum",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kalung",
+    "kalamang_pos": "n",
+    "english": "necklace",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaman",
+    "kalamang_pos": "n",
+    "english": "disease",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kamandi",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kamanget",
+    "kalamang_pos": "n",
+    "english": "medicine man",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kamaser",
+    "kalamang_pos": "n",
+    "english": "orchid",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kambala",
+    "kalamang_pos": "n",
+    "english": "Kambala",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kambanau",
+    "kalamang_pos": "n",
+    "english": "waspfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kambera",
+    "kalamang_pos": "n",
+    "english": "Kambera",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Kambur",
+    "kalamang_pos": "n",
+    "english": "Kambur",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kamel",
+    "kalamang_pos": "n",
+    "english": "stingray",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kamel kir",
+    "kalamang_pos": "n",
+    "english": "black-spotted stingray",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kamel muradik",
+    "kalamang_pos": "n",
+    "english": "(manta) ray",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kamfor",
+    "kalamang_pos": "n",
+    "english": "stove",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kamis",
+    "kalamang_pos": "n",
+    "english": "Thursday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kamual",
+    "kalamang_pos": "n",
+    "english": "k.o. pandanus",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kamuamual",
+    "kalamang_pos": "n",
+    "english": "needlefish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kamun",
+    "kalamang_pos": "n",
+    "english": "widower",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kamung",
+    "kalamang_pos": "n",
+    "english": "iron",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanai",
+    "kalamang_pos": "n",
+    "english": "pili nut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kanaisasen",
+    "kalamang_pos": "n",
+    "english": "inside of pili nut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kanas",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanas kolkol",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kanastangan",
+    "kalamang_pos": "n",
+    "english": "Kanastangan",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Kandarer",
+    "kalamang_pos": "n",
+    "english": "Kandarer",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kang",
+    "kalamang_pos": "n",
+    "english": "bone",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*kang",
+    "kalamang_pos": "n",
+    "english": "thorn",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggaran",
+    "kalamang_pos": "n",
+    "english": "bamboo floor",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kanggeirun",
+    "kalamang_pos": "n",
+    "english": "game",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggeit",
+    "kalamang_pos": "n",
+    "english": "game",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggin",
+    "kalamang_pos": "n",
+    "english": "vegetable",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kangginwele",
+    "kalamang_pos": "n",
+    "english": "vegetable",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggir",
+    "kalamang_pos": "n",
+    "english": "eye",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggir nenen",
+    "kalamang_pos": "n",
+    "english": "eyelashes",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggir pulun",
+    "kalamang_pos": "n",
+    "english": "eyelid",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggirnar",
+    "kalamang_pos": "n",
+    "english": "pupil; eyeball",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggur",
+    "kalamang_pos": "n",
+    "english": "mouth",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanggurun",
+    "kalamang_pos": "n",
+    "english": "inside canoe",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "kanggus",
+    "kalamang_pos": "n",
+    "english": "jaw; chin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kangkanggarek",
+    "kalamang_pos": "n",
+    "english": "string",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kangkangun",
+    "kalamang_pos": "n",
+    "english": "thorns",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kangun",
+    "kalamang_pos": "n",
+    "english": "thorn",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kangun nerunggo",
+    "kalamang_pos": "n",
+    "english": "marrow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanung",
+    "kalamang_pos": "n",
+    "english": "tortoise",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanus",
+    "kalamang_pos": "n",
+    "english": "greatgrandparent",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kanyuot",
+    "kalamang_pos": "n",
+    "english": "clam",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kapal",
+    "kalamang_pos": "n",
+    "english": "ship",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kapapet",
+    "kalamang_pos": "n",
+    "english": "glassy sweeper",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kapas",
+    "kalamang_pos": "n",
+    "english": "cotton",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kapis",
+    "kalamang_pos": "n",
+    "english": "scabies",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kapuk",
+    "kalamang_pos": "n",
+    "english": "kapok tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kar",
+    "kalamang_pos": "n",
+    "english": "vagina",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Karabar Lempuang",
+    "kalamang_pos": "n",
+    "english": "Karabar Lempuang",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "karabubu",
+    "kalamang_pos": "n",
+    "english": "bubble",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karajang",
+    "kalamang_pos": "n",
+    "english": "work",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karam",
+    "kalamang_pos": "n",
+    "english": "cooking utensil",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "karamba",
+    "kalamang_pos": "n",
+    "english": "fish cage",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "karamun",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "karanjang",
+    "kalamang_pos": "n",
+    "english": "basket",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karariem",
+    "kalamang_pos": "n",
+    "english": "surgeonfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karebar",
+    "kalamang_pos": "n",
+    "english": "red ant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "karek",
+    "kalamang_pos": "n",
+    "english": "rope",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karek ewun saerak",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kareng",
+    "kalamang_pos": "n",
+    "english": "frog",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karep",
+    "kalamang_pos": "n",
+    "english": "lake",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karer",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kariakibi",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kariemun",
+    "kalamang_pos": "n",
+    "english": "cape",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Karing",
+    "kalamang_pos": "n",
+    "english": "Karing",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Karinggoris",
+    "kalamang_pos": "n",
+    "english": "Karinggoris",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "karopkarop",
+    "kalamang_pos": "n",
+    "english": "bee-eater",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karor",
+    "kalamang_pos": "n",
+    "english": "hermit crab",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Karotkarot",
+    "kalamang_pos": "n",
+    "english": "Karotkarot",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "karuan",
+    "kalamang_pos": "n",
+    "english": "bamboo",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "karuar",
+    "kalamang_pos": "n",
+    "english": "drying rack",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Karumar",
+    "kalamang_pos": "n",
+    "english": "Karumar",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "karyak",
+    "kalamang_pos": "n",
+    "english": "blood",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kas",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kasabiti",
+    "kalamang_pos": "n",
+    "english": "squash",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kasalong",
+    "kalamang_pos": "n",
+    "english": "two-pointed spear",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Kasambil",
+    "kalamang_pos": "n",
+    "english": "Kasambil",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kasamin",
+    "kalamang_pos": "n",
+    "english": "bird",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kasamin naun getgetkadok",
+    "kalamang_pos": "n",
+    "english": "bird",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kasawari",
+    "kalamang_pos": "n",
+    "english": "cassowary",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kasiang",
+    "kalamang_pos": "n",
+    "english": "Kasiang",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "*kasir",
+    "kalamang_pos": "n",
+    "english": "joint",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kaskas",
+    "kalamang_pos": "n",
+    "english": "sea bird",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kasom",
+    "kalamang_pos": "n",
+    "english": "tusk shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kasor",
+    "kalamang_pos": "n",
+    "english": "tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kastupi",
+    "kalamang_pos": "n",
+    "english": "parrot",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kasuop",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kat",
+    "kalamang_pos": "n",
+    "english": "river; lake",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kataperor",
+    "kalamang_pos": "n",
+    "english": "catapult",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "katawengga",
+    "kalamang_pos": "n",
+    "english": "wild/forest breadfruit",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "katuk",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kaul",
+    "kalamang_pos": "n",
+    "english": "betel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawalawalan",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kawaram",
+    "kalamang_pos": "n",
+    "english": "triggerfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawaram boldinggap",
+    "kalamang_pos": "n",
+    "english": "k.o. triggerfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kawaramleit",
+    "kalamang_pos": "n",
+    "english": "clown triggerfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kawaret",
+    "kalamang_pos": "n",
+    "english": "drum",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawarsuop",
+    "kalamang_pos": "n",
+    "english": "eel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawas",
+    "kalamang_pos": "n",
+    "english": "thread",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawat",
+    "kalamang_pos": "n",
+    "english": "branch; stem",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawien",
+    "kalamang_pos": "n",
+    "english": "mushroom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawier",
+    "kalamang_pos": "n",
+    "english": "cap",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawir",
+    "kalamang_pos": "n",
+    "english": "christian",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawuok",
+    "kalamang_pos": "n",
+    "english": "bean",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kawuok kahahen",
+    "kalamang_pos": "n",
+    "english": "asparagus bean",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kayakat",
+    "kalamang_pos": "n",
+    "english": "bamboo wall",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kayu nani",
+    "kalamang_pos": "n",
+    "english": "New Guinea Rosewood",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ke",
+    "kalamang_pos": "n",
+    "english": "slave",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kecap",
+    "kalamang_pos": "n",
+    "english": "ketjap",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "kedederet",
+    "kalamang_pos": "n",
+    "english": "bird",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kedua",
+    "kalamang_pos": "n",
+    "english": "darter",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "keibar",
+    "kalamang_pos": "n",
+    "english": "part of outrigger",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kein",
+    "kalamang_pos": "n",
+    "english": "handle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "keir",
+    "kalamang_pos": "n",
+    "english": "parrot",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "keirkeir",
+    "kalamang_pos": "n",
+    "english": "lorikeet",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "keirun",
+    "kalamang_pos": "n",
+    "english": "top",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "keit",
+    "kalamang_pos": "n",
+    "english": "land-side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*keit",
+    "kalamang_pos": "n",
+    "english": "top",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "keitko",
+    "kalamang_pos": "n",
+    "english": "above",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "keitpis",
+    "kalamang_pos": "n",
+    "english": "concave side",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kelelet",
+    "kalamang_pos": "n",
+    "english": "prayer",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "keleng",
+    "kalamang_pos": "n",
+    "english": "armpit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kelengkeleng",
+    "kalamang_pos": "n",
+    "english": "Kelengkeleng",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kelikeli",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kelkam",
+    "kalamang_pos": "n",
+    "english": "ear",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kelkam elaun",
+    "kalamang_pos": "n",
+    "english": "earlobe",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kelkam taun",
+    "kalamang_pos": "n",
+    "english": "concha",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kelkampos",
+    "kalamang_pos": "n",
+    "english": "ear opening",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "keluer",
+    "kalamang_pos": "n",
+    "english": "crab",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kemana",
+    "kalamang_pos": "n",
+    "english": "Kaimana",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kemanur",
+    "kalamang_pos": "n",
+    "english": "west",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kemanurep",
+    "kalamang_pos": "n",
+    "english": "west",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kemanurpak",
+    "kalamang_pos": "n",
+    "english": "west-wind season",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kene",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "keraira",
+    "kalamang_pos": "n",
+    "english": "prohibition",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kerap",
+    "kalamang_pos": "n",
+    "english": "border",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kerar",
+    "kalamang_pos": "n",
+    "english": "turtle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kerker",
+    "kalamang_pos": "n",
+    "english": "medicinal plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kerunggo",
+    "kalamang_pos": "n",
+    "english": "on top of; above",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "ketan",
+    "kalamang_pos": "n",
+    "english": "parent in law; child in law",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "keteles",
+    "kalamang_pos": "n",
+    "english": "maize",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kewa",
+    "kalamang_pos": "n",
+    "english": "small loin cloth",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kewe",
+    "kalamang_pos": "n",
+    "english": "house",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kewe padenun",
+    "kalamang_pos": "n",
+    "english": "house post",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*kia",
+    "kalamang_pos": "n",
+    "english": "sibling",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kiaba",
+    "kalamang_pos": "n",
+    "english": "Kiaba",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kian",
+    "kalamang_pos": "n",
+    "english": "my wife",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*kiar",
+    "kalamang_pos": "n",
+    "english": "wife",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kibi",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kibi karek",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kibibal",
+    "kalamang_pos": "n",
+    "english": "weight watcher",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kibis",
+    "kalamang_pos": "n",
+    "english": "shore, land, inland",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "kiek",
+    "kalamang_pos": "n",
+    "english": "shade",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kiekter",
+    "kalamang_pos": "n",
+    "english": "shadow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kiel",
+    "kalamang_pos": "n",
+    "english": "k.o. prawn",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*kiel",
+    "kalamang_pos": "n",
+    "english": "root",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kiel kierun",
+    "kalamang_pos": "n",
+    "english": "sand mound",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kielar",
+    "kalamang_pos": "n",
+    "english": "k.o. pandanus",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kielun",
+    "kalamang_pos": "n",
+    "english": "root",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kiemsunsun",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kier",
+    "kalamang_pos": "n",
+    "english": "wasp",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kierun",
+    "kalamang_pos": "n",
+    "english": "cloud",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kies koladok",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kiet",
+    "kalamang_pos": "n",
+    "english": "faeces",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kietpak",
+    "kalamang_pos": "n",
+    "english": "large intestines",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kietpo",
+    "kalamang_pos": "n",
+    "english": "fart",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kieun",
+    "kalamang_pos": "n",
+    "english": "his wife",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kieun caun",
+    "kalamang_pos": "n",
+    "english": "second wife",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kilibobang",
+    "kalamang_pos": "n",
+    "english": "butterflyfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kindius",
+    "kalamang_pos": "n",
+    "english": "Kindius",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kinkinun",
+    "kalamang_pos": "n",
+    "english": "the small one(s)",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kip",
+    "kalamang_pos": "n",
+    "english": "snake",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kipkip",
+    "kalamang_pos": "n",
+    "english": "larvae",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kir",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kirarun",
+    "kalamang_pos": "n",
+    "english": "side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kirawat",
+    "kalamang_pos": "n",
+    "english": "bow planks",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kirkangkang",
+    "kalamang_pos": "n",
+    "english": "ribs",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kirun",
+    "kalamang_pos": "n",
+    "english": "flank",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kisileng",
+    "kalamang_pos": "n",
+    "english": "sky",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ko",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "koep",
+    "kalamang_pos": "n",
+    "english": "ashes",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kofir",
+    "kalamang_pos": "n",
+    "english": "coffee",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kokada",
+    "kalamang_pos": "n",
+    "english": "shrimp",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kokas",
+    "kalamang_pos": "n",
+    "english": "Kokas",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kokoak",
+    "kalamang_pos": "n",
+    "english": "helmeted friarbird",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kokok",
+    "kalamang_pos": "n",
+    "english": "chicken",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kokok ladok",
+    "kalamang_pos": "n",
+    "english": "quail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kokok narun",
+    "kalamang_pos": "n",
+    "english": "chicken egg",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*kol",
+    "kalamang_pos": "n",
+    "english": "outside",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "kolak",
+    "kalamang_pos": "n",
+    "english": "mountain; mainland",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kolambu",
+    "kalamang_pos": "n",
+    "english": "mosquito net",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kolet",
+    "kalamang_pos": "n",
+    "english": "stranger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kolga",
+    "kalamang_pos": "n",
+    "english": "from outside",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "koliep",
+    "kalamang_pos": "n",
+    "english": "cheek",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kolkemkem",
+    "kalamang_pos": "n",
+    "english": "sejenis siput gerai",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "kolkiem",
+    "kalamang_pos": "n",
+    "english": "thigh",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kolkiet",
+    "kalamang_pos": "n",
+    "english": "earwax",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kolko",
+    "kalamang_pos": "n",
+    "english": "outside",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "kolkom",
+    "kalamang_pos": "n",
+    "english": "footprint",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kolpanggat",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kolpis",
+    "kalamang_pos": "n",
+    "english": "another place",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "koltengteng",
+    "kalamang_pos": "n",
+    "english": "k.o. small fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kolu welek",
+    "kalamang_pos": "n",
+    "english": "bird",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kom",
+    "kalamang_pos": "n",
+    "english": "cane",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "komang",
+    "kalamang_pos": "n",
+    "english": "throat and neck",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "komanggasir",
+    "kalamang_pos": "n",
+    "english": "neckbone",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "komeri",
+    "kalamang_pos": "n",
+    "english": "candlenut",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "komurkomur",
+    "kalamang_pos": "n",
+    "english": "cucumber",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kondisi",
+    "kalamang_pos": "n",
+    "english": "condition",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "konyak",
+    "kalamang_pos": "n",
+    "english": "squid",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kor",
+    "kalamang_pos": "n",
+    "english": "leg",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kor kawar mat kalot",
+    "kalamang_pos": "n",
+    "english": "back of knee",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "korap",
+    "kalamang_pos": "n",
+    "english": "cross-cousin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "korel",
+    "kalamang_pos": "n",
+    "english": "footsole",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "korkancing",
+    "kalamang_pos": "n",
+    "english": "ankle bone",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "korkasir",
+    "kalamang_pos": "n",
+    "english": "ankle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "korkies",
+    "kalamang_pos": "n",
+    "english": "Achilles heel",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "korlaus",
+    "kalamang_pos": "n",
+    "english": "under side foot",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kormul",
+    "kalamang_pos": "n",
+    "english": "calf of leg",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kornambi",
+    "kalamang_pos": "n",
+    "english": "shearwater",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "korpak",
+    "kalamang_pos": "n",
+    "english": "knee",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "korparokparok",
+    "kalamang_pos": "n",
+    "english": "toes",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kortanggalip",
+    "kalamang_pos": "n",
+    "english": "toenails",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "korus",
+    "kalamang_pos": "n",
+    "english": "shin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kosarun",
+    "kalamang_pos": "n",
+    "english": "aril; mace",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kosin",
+    "kalamang_pos": "n",
+    "english": "window frame",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kosun",
+    "kalamang_pos": "n",
+    "english": "growth",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kota Laut",
+    "kalamang_pos": "n",
+    "english": "Kota Laut",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "kotipol",
+    "kalamang_pos": "n",
+    "english": "black butcherbird",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kous",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "koutpol",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kowar",
+    "kalamang_pos": "n",
+    "english": "rice package",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kowaram",
+    "kalamang_pos": "n",
+    "english": "tongs",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kualitek",
+    "kalamang_pos": "n",
+    "english": "quality",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kuawi",
+    "kalamang_pos": "n",
+    "english": "north",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kubalbal",
+    "kalamang_pos": "n",
+    "english": "angelfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kubir",
+    "kalamang_pos": "n",
+    "english": "grave",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kubirar",
+    "kalamang_pos": "n",
+    "english": "graveyard",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kucai",
+    "kalamang_pos": "n",
+    "english": "grass",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kuda",
+    "kalamang_pos": "n",
+    "english": "horse",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kudakuda",
+    "kalamang_pos": "n",
+    "english": "back of boat",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kue",
+    "kalamang_pos": "n",
+    "english": "pastry",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Kueimang",
+    "kalamang_pos": "n",
+    "english": "Kilimala language",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Kuek",
+    "kalamang_pos": "n",
+    "english": "Kuek",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Kui",
+    "kalamang_pos": "n",
+    "english": "name of people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kuk",
+    "kalamang_pos": "n",
+    "english": "fruit-dove",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kukis",
+    "kalamang_pos": "n",
+    "english": "pastry",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kul",
+    "kalamang_pos": "n",
+    "english": "fig",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kulikuli",
+    "kalamang_pos": "n",
+    "english": "gong",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kulkabok",
+    "kalamang_pos": "n",
+    "english": "medicinal plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kulpanggat",
+    "kalamang_pos": "n",
+    "english": "orange-lined triggerfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kulun",
+    "kalamang_pos": "n",
+    "english": "skin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kumbai",
+    "kalamang_pos": "n",
+    "english": "owl",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*kun",
+    "kalamang_pos": "n",
+    "english": "inside of a tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kunun",
+    "kalamang_pos": "n",
+    "english": "inside of a tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "kuotpol",
+    "kalamang_pos": "n",
+    "english": "parrotfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kupkup",
+    "kalamang_pos": "n",
+    "english": "husks",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kurap",
+    "kalamang_pos": "n",
+    "english": "dolphin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kurera",
+    "kalamang_pos": "n",
+    "english": "basket; sieve",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kurua",
+    "kalamang_pos": "n",
+    "english": "ibis",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kus",
+    "kalamang_pos": "n",
+    "english": "charcoal",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kusukusu",
+    "kalamang_pos": "n",
+    "english": "wild sugarcane\\endletter",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "labis",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "labor",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "labu siam",
+    "kalamang_pos": "n",
+    "english": "chayote",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ladan",
+    "kalamang_pos": "n",
+    "english": "blouze; shirt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lajarang",
+    "kalamang_pos": "n",
+    "english": "horse",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "laksasa",
+    "kalamang_pos": "n",
+    "english": "giant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lam",
+    "kalamang_pos": "n",
+    "english": "soft coral",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "lameli",
+    "kalamang_pos": "n",
+    "english": "grouper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lamora kasamin",
+    "kalamang_pos": "n",
+    "english": "cormorant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lampur",
+    "kalamang_pos": "n",
+    "english": "lamp",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lamut",
+    "kalamang_pos": "n",
+    "english": "skin dirt",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "langgan",
+    "kalamang_pos": "n",
+    "english": "wood",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "langgar",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "langgulanggur",
+    "kalamang_pos": "n",
+    "english": "k.o. illness",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "langsa",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Lapangan",
+    "kalamang_pos": "n",
+    "english": "Lapangan",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "lasiambar",
+    "kalamang_pos": "n",
+    "english": "leopard shark",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "lat",
+    "kalamang_pos": "n",
+    "english": "plank",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "laut",
+    "kalamang_pos": "n",
+    "english": "sea",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lawan",
+    "kalamang_pos": "n",
+    "english": "k.o. small bamboo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "lawarun",
+    "kalamang_pos": "n",
+    "english": "womb",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lawilawi",
+    "kalamang_pos": "n",
+    "english": "onion",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "leba",
+    "kalamang_pos": "n",
+    "english": "imam",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "leis",
+    "kalamang_pos": "n",
+    "english": "stripe",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "leit",
+    "kalamang_pos": "n",
+    "english": "king",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "leit pas",
+    "kalamang_pos": "n",
+    "english": "queen",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lek",
+    "kalamang_pos": "n",
+    "english": "goat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lek nabonabon",
+    "kalamang_pos": "n",
+    "english": "lemongrass",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "leki",
+    "kalamang_pos": "n",
+    "english": "monkey",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lemat",
+    "kalamang_pos": "n",
+    "english": "bamboo string",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "lembaga",
+    "kalamang_pos": "n",
+    "english": "prison",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Lempang",
+    "kalamang_pos": "n",
+    "english": "Kei",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "lempuang",
+    "kalamang_pos": "n",
+    "english": "island",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Lempuangemun",
+    "kalamang_pos": "n",
+    "english": "Cassowary Island",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Lempuangtumun",
+    "kalamang_pos": "n",
+    "english": "Dog Island",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "lemyar",
+    "kalamang_pos": "n",
+    "english": "stone axe",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "leng",
+    "kalamang_pos": "n",
+    "english": "village; place",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lenggalengga",
+    "kalamang_pos": "n",
+    "english": "chilli",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Lenggon",
+    "kalamang_pos": "n",
+    "english": "Karas Darat",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Lengleng",
+    "kalamang_pos": "n",
+    "english": "Lengleng",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "lepalepa",
+    "kalamang_pos": "n",
+    "english": "wooden canoe",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "lepir",
+    "kalamang_pos": "n",
+    "english": "rafter",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lerang",
+    "kalamang_pos": "n",
+    "english": "white gum",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "les",
+    "kalamang_pos": "n",
+    "english": "stem",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lidan",
+    "kalamang_pos": "n",
+    "english": "friend",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lim",
+    "kalamang_pos": "n",
+    "english": "navel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "linggis",
+    "kalamang_pos": "n",
+    "english": "tool",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "liti",
+    "kalamang_pos": "n",
+    "english": "bracelet",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Loflof",
+    "kalamang_pos": "n",
+    "english": "Loflof",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "lohar",
+    "kalamang_pos": "n",
+    "english": "midday",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Lokpon",
+    "kalamang_pos": "n",
+    "english": "Lokpon",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "lokul",
+    "kalamang_pos": "n",
+    "english": "bark",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lolok",
+    "kalamang_pos": "n",
+    "english": "money",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lolouk",
+    "kalamang_pos": "n",
+    "english": "hole",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "loncing",
+    "kalamang_pos": "n",
+    "english": "watch",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lopalopa",
+    "kalamang_pos": "n",
+    "english": "envelope",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lopteng",
+    "kalamang_pos": "n",
+    "english": "bull/reef shark",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "lorap",
+    "kalamang_pos": "n",
+    "english": "foundation",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "los",
+    "kalamang_pos": "n",
+    "english": "harbour",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "losing",
+    "kalamang_pos": "n",
+    "english": "dozen",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lot",
+    "kalamang_pos": "n",
+    "english": "sinker",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "loup",
+    "kalamang_pos": "n",
+    "english": "fruit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lusi",
+    "kalamang_pos": "n",
+    "english": "eagle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "lusi muaun",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "lusi pep jiejie",
+    "kalamang_pos": "n",
+    "english": "eagle\\endletter",
+    "english_pos": "n",
+    "terminal": "eagle"
+  },
+  {
+    "kalamang": "ma cicaun",
+    "kalamang_pos": "n",
+    "english": "lastborn",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ma temun",
+    "kalamang_pos": "n",
+    "english": "firstborn",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "magarip",
+    "kalamang_pos": "n",
+    "english": "magrib",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "-mahap",
+    "kalamang_pos": "n",
+    "english": "all",
+    "english_pos": "det"
+  },
+  {
+    "kalamang": "mahar",
+    "kalamang_pos": "n",
+    "english": "dowry",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Mahem",
+    "kalamang_pos": "n",
+    "english": "Fakfak people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mal",
+    "kalamang_pos": "n",
+    "english": "big loin cloth",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Malai",
+    "kalamang_pos": "n",
+    "english": "Malay",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "malaikat",
+    "kalamang_pos": "n",
+    "english": "angel; curse",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Malaimang",
+    "kalamang_pos": "n",
+    "english": "Indonesian",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "malam",
+    "kalamang_pos": "n",
+    "english": "prayers",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "maliap",
+    "kalamang_pos": "n",
+    "english": "rabbitfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "malkesi",
+    "kalamang_pos": "n",
+    "english": "rabbitfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "malor",
+    "kalamang_pos": "n",
+    "english": "loincloth",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mam",
+    "kalamang_pos": "n",
+    "english": "insect found in rice or flour; heteroptera",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mama",
+    "kalamang_pos": "n",
+    "english": "uncle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mama caun",
+    "kalamang_pos": "n",
+    "english": "uncle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mama temun",
+    "kalamang_pos": "n",
+    "english": "uncle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Mamika",
+    "kalamang_pos": "n",
+    "english": "Kaimana people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mamor",
+    "kalamang_pos": "n",
+    "english": "hornbill",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "man",
+    "kalamang_pos": "n",
+    "english": "handle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "manadu",
+    "kalamang_pos": "n",
+    "english": "taro",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "manggamangga",
+    "kalamang_pos": "n",
+    "english": "gong",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "manggi",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mangmang",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Mania",
+    "kalamang_pos": "n",
+    "english": "Mania",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Maniem",
+    "kalamang_pos": "n",
+    "english": "Maniem",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "maniktambang",
+    "kalamang_pos": "n",
+    "english": "brush turkey",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "maniktapuri",
+    "kalamang_pos": "n",
+    "english": "crowned pigeon",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "manman",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "marau",
+    "kalamang_pos": "n",
+    "english": "gold",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "marur",
+    "kalamang_pos": "n",
+    "english": "mucus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Mas",
+    "kalamang_pos": "n",
+    "english": "Mas",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "masal",
+    "kalamang_pos": "n",
+    "english": "flying fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "masawin",
+    "kalamang_pos": "n",
+    "english": "centipede",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "maser",
+    "kalamang_pos": "n",
+    "english": "starfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "masikit",
+    "kalamang_pos": "n",
+    "english": "mosque",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "masing",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "masinul",
+    "kalamang_pos": "n",
+    "english": "dew",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "masoi",
+    "kalamang_pos": "n",
+    "english": "massoi tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "masriku",
+    "kalamang_pos": "n",
+    "english": "k.o. bird",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Mata",
+    "kalamang_pos": "n",
+    "english": "Fakfak person",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mata bulang",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mata dimdim",
+    "kalamang_pos": "n",
+    "english": "firefly",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "matan sena",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Mauka",
+    "kalamang_pos": "n",
+    "english": "Mauka",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "meja",
+    "kalamang_pos": "n",
+    "english": "table",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mel",
+    "kalamang_pos": "n",
+    "english": "mile (sea-mile)",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "merar",
+    "kalamang_pos": "n",
+    "english": "mole",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mesan",
+    "kalamang_pos": "n",
+    "english": "gravestone",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mesang",
+    "kalamang_pos": "n",
+    "english": "pulp",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "min",
+    "kalamang_pos": "n",
+    "english": "throat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "minar",
+    "kalamang_pos": "n",
+    "english": "larynx",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ming",
+    "kalamang_pos": "n",
+    "english": "oil",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "minggalot",
+    "kalamang_pos": "n",
+    "english": "bedroom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "minggu",
+    "kalamang_pos": "n",
+    "english": "week; Sunday",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "mingtun",
+    "kalamang_pos": "n",
+    "english": "palm oil",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "misilmisil",
+    "kalamang_pos": "n",
+    "english": "cement floor",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mok",
+    "kalamang_pos": "n",
+    "english": "mug",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "momar",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mosun",
+    "kalamang_pos": "n",
+    "english": "season",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "motor",
+    "kalamang_pos": "n",
+    "english": "motor",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "muap",
+    "kalamang_pos": "n",
+    "english": "food",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "muap sabur",
+    "kalamang_pos": "n",
+    "english": "sago tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "muap sabur kunun",
+    "kalamang_pos": "n",
+    "english": "sago flour",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "muap sabur sangganun",
+    "kalamang_pos": "n",
+    "english": "sago grub",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "muapsabursanong",
+    "kalamang_pos": "n",
+    "english": "sago leaf roof",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mujim",
+    "kalamang_pos": "n",
+    "english": "muezzin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "muka",
+    "kalamang_pos": "n",
+    "english": "front",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*mul",
+    "kalamang_pos": "n",
+    "english": "side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "muler",
+    "kalamang_pos": "n",
+    "english": "waist",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Mulmul",
+    "kalamang_pos": "n",
+    "english": "Mulmul",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "mulun",
+    "kalamang_pos": "n",
+    "english": "side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mun",
+    "kalamang_pos": "n",
+    "english": "lime; citrus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "mun sunsun",
+    "kalamang_pos": "n",
+    "english": "nit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Munak",
+    "kalamang_pos": "n",
+    "english": "Munak",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "munin",
+    "kalamang_pos": "n",
+    "english": "west",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "-mur",
+    "kalamang_pos": "n",
+    "english": "plural",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "muradik",
+    "kalamang_pos": "n",
+    "english": "imperial pigeon",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "murkumkum",
+    "kalamang_pos": "n",
+    "english": "k.o. imperial pigeon",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mursambuk",
+    "kalamang_pos": "n",
+    "english": "imperial pigeon",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "musing",
+    "kalamang_pos": "n",
+    "english": "leopard torpedo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mustika",
+    "kalamang_pos": "n",
+    "english": "pearl shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mutam",
+    "kalamang_pos": "n",
+    "english": "flea thing",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "mutil",
+    "kalamang_pos": "n",
+    "english": "marbles",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naharen",
+    "kalamang_pos": "n",
+    "english": "leftover",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naiar",
+    "kalamang_pos": "n",
+    "english": "lontar palm",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "nak",
+    "kalamang_pos": "n",
+    "english": "fruit; root vegetable",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "nakal",
+    "kalamang_pos": "n",
+    "english": "head",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nakal pokpok",
+    "kalamang_pos": "n",
+    "english": "fontanelle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*nam",
+    "kalamang_pos": "n",
+    "english": "husband",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nambiain",
+    "kalamang_pos": "n",
+    "english": "starfruit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "namun",
+    "kalamang_pos": "n",
+    "english": "her husband",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "namun caun",
+    "kalamang_pos": "n",
+    "english": "second husband",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "-nan",
+    "kalamang_pos": "n",
+    "english": "too",
+    "english_pos": "adv"
+  },
+  {
+    "kalamang": "nanam",
+    "kalamang_pos": "n",
+    "english": "east of Karas",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "nar",
+    "kalamang_pos": "n",
+    "english": "egg",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "narasaun",
+    "kalamang_pos": "n",
+    "english": "taste",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Narkon",
+    "kalamang_pos": "n",
+    "english": "Narkon",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "narun",
+    "kalamang_pos": "n",
+    "english": "egg; seed",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nasuena",
+    "kalamang_pos": "n",
+    "english": "sugar",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naun",
+    "kalamang_pos": "n",
+    "english": "soil",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naun kerkap",
+    "kalamang_pos": "n",
+    "english": "clay",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naunin",
+    "kalamang_pos": "n",
+    "english": "sign",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naupar",
+    "kalamang_pos": "n",
+    "english": "morning",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nauwar",
+    "kalamang_pos": "n",
+    "english": "news",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nebidangat",
+    "kalamang_pos": "n",
+    "english": "halfbeak",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nebir",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "neko",
+    "kalamang_pos": "n",
+    "english": "inside",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "nene",
+    "kalamang_pos": "n",
+    "english": "cicada",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*ner",
+    "kalamang_pos": "n",
+    "english": "inside",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "nerun",
+    "kalamang_pos": "n",
+    "english": "inside",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "nerunggo",
+    "kalamang_pos": "n",
+    "english": "inside",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "newer",
+    "kalamang_pos": "n",
+    "english": "payment",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nika",
+    "kalamang_pos": "n",
+    "english": "marriage",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nina",
+    "kalamang_pos": "n",
+    "english": "grandmother",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ninanus",
+    "kalamang_pos": "n",
+    "english": "greatgrandmother",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nop",
+    "kalamang_pos": "n",
+    "english": "bamboo",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "numur",
+    "kalamang_pos": "n",
+    "english": "number",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nun",
+    "kalamang_pos": "n",
+    "english": "sound",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nunggununggu",
+    "kalamang_pos": "n",
+    "english": "snail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nyanyi",
+    "kalamang_pos": "n",
+    "english": "song\\endletter",
+    "english_pos": "n",
+    "terminal": "song"
+  },
+  {
+    "kalamang": "ododa",
+    "kalamang_pos": "n",
+    "english": "gado-gado",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ofin",
+    "kalamang_pos": "n",
+    "english": "oven",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "oioi",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*ol",
+    "kalamang_pos": "n",
+    "english": "leaf",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "olun",
+    "kalamang_pos": "n",
+    "english": "leaf",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "onda",
+    "kalamang_pos": "n",
+    "english": "barracuda",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ongkos",
+    "kalamang_pos": "n",
+    "english": "expenses",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "or",
+    "kalamang_pos": "n",
+    "english": "back; tail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ora",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "oras",
+    "kalamang_pos": "n",
+    "english": "time",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "oronggos",
+    "kalamang_pos": "n",
+    "english": "triggerfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "orun",
+    "kalamang_pos": "n",
+    "english": "tail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "os",
+    "kalamang_pos": "n",
+    "english": "sand",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "os barikbarik",
+    "kalamang_pos": "n",
+    "english": "nerite shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "os kibi",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Os Tumun",
+    "kalamang_pos": "n",
+    "english": "Os Tumun",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "osep",
+    "kalamang_pos": "n",
+    "english": "beach",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "oskeit",
+    "kalamang_pos": "n",
+    "english": "on/at beach",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "oskol",
+    "kalamang_pos": "n",
+    "english": "beach edge",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "osmarera",
+    "kalamang_pos": "n",
+    "english": "wrasse",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ospulpul",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Ostem",
+    "kalamang_pos": "n",
+    "english": "Ostem",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "pabalet",
+    "kalamang_pos": "n",
+    "english": "fly",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pabiep",
+    "kalamang_pos": "n",
+    "english": "club",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "padamual",
+    "kalamang_pos": "n",
+    "english": "pandanus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "paden",
+    "kalamang_pos": "n",
+    "english": "pole",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "paden raor",
+    "kalamang_pos": "n",
+    "english": "pole",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "paden tabur",
+    "kalamang_pos": "n",
+    "english": "king post",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "padewaden",
+    "kalamang_pos": "n",
+    "english": "poles",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "padi",
+    "kalamang_pos": "n",
+    "english": "rice hull; rice.plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "paer",
+    "kalamang_pos": "n",
+    "english": "venus clam",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "paisor",
+    "kalamang_pos": "n",
+    "english": "sea current",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "paisor kesun",
+    "kalamang_pos": "n",
+    "english": "spiral coral",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pak",
+    "kalamang_pos": "n",
+    "english": "moon; month",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pak mangmang",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pak talawak",
+    "kalamang_pos": "n",
+    "english": "new moon",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Pakpak",
+    "kalamang_pos": "n",
+    "english": "Fakfak (town)",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "paksanual",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "palang",
+    "kalamang_pos": "n",
+    "english": "fern",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "palom",
+    "kalamang_pos": "n",
+    "english": "spit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*pan",
+    "kalamang_pos": "n",
+    "english": "heap",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pan",
+    "kalamang_pos": "n",
+    "english": "basket",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "panci",
+    "kalamang_pos": "n",
+    "english": "pan",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pandoki",
+    "kalamang_pos": "n",
+    "english": "nypa palm",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pang",
+    "kalamang_pos": "n",
+    "english": "washingtub",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "panggal",
+    "kalamang_pos": "n",
+    "english": "spider conch",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "panggat",
+    "kalamang_pos": "n",
+    "english": "step",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "panggatpanggat",
+    "kalamang_pos": "n",
+    "english": "caterpillar",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "panggawangga",
+    "kalamang_pos": "n",
+    "english": "leech",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "panggut",
+    "kalamang_pos": "n",
+    "english": "wood tool",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "panok mecuan",
+    "kalamang_pos": "n",
+    "english": "confirmation",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "panpan",
+    "kalamang_pos": "n",
+    "english": "limpet shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "paos",
+    "kalamang_pos": "n",
+    "english": "mud",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "parai",
+    "kalamang_pos": "n",
+    "english": "owl",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "parambura",
+    "kalamang_pos": "n",
+    "english": "curse",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "paramuang",
+    "kalamang_pos": "n",
+    "english": "crocodile",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Parar",
+    "kalamang_pos": "n",
+    "english": "Fatar",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "paras",
+    "kalamang_pos": "n",
+    "english": "embers",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pareinun",
+    "kalamang_pos": "n",
+    "english": "price",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "parok",
+    "kalamang_pos": "n",
+    "english": "finger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "paror",
+    "kalamang_pos": "n",
+    "english": "raised platform",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "parun",
+    "kalamang_pos": "n",
+    "english": "wing; fin",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pasa",
+    "kalamang_pos": "n",
+    "english": "rice",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pasar",
+    "kalamang_pos": "n",
+    "english": "market",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pasarom",
+    "kalamang_pos": "n",
+    "english": "ambarella",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pasiem",
+    "kalamang_pos": "n",
+    "english": "yellow taro",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pasier",
+    "kalamang_pos": "n",
+    "english": "sea",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pasierbol",
+    "kalamang_pos": "n",
+    "english": "shore",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pasirwasir",
+    "kalamang_pos": "n",
+    "english": "brackish",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "paskot",
+    "kalamang_pos": "n",
+    "english": "widow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pasparin",
+    "kalamang_pos": "n",
+    "english": "bride price",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pat",
+    "kalamang_pos": "n",
+    "english": "wing",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "patin ter",
+    "kalamang_pos": "n",
+    "english": "scar",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Patipi",
+    "kalamang_pos": "n",
+    "english": "Onin people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pau",
+    "kalamang_pos": "n",
+    "english": "earth oven",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pawan",
+    "kalamang_pos": "n",
+    "english": "plank",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pawan tabak",
+    "kalamang_pos": "n",
+    "english": "canoe plank",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "-pe",
+    "kalamang_pos": "n",
+    "english": "our (\\textscin)",
+    "english_pos": "det"
+  },
+  {
+    "kalamang": "pearip",
+    "kalamang_pos": "n",
+    "english": "water between roots",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pebis",
+    "kalamang_pos": "n",
+    "english": "woman",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Pebis Ruomun",
+    "kalamang_pos": "n",
+    "english": "Pebis Ruomun",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "peik",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pel",
+    "kalamang_pos": "n",
+    "english": "bunch",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pelalang",
+    "kalamang_pos": "n",
+    "english": "hot water",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pelelu",
+    "kalamang_pos": "n",
+    "english": "cold evening wind",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "peler",
+    "kalamang_pos": "n",
+    "english": "mast",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "penyakit",
+    "kalamang_pos": "n",
+    "english": "illness; curse",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pep",
+    "kalamang_pos": "n",
+    "english": "pig",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Pepgor Karimun",
+    "kalamang_pos": "n",
+    "english": "Pep Karimun",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Pepmang",
+    "kalamang_pos": "n",
+    "english": "Indonesian",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "per",
+    "kalamang_pos": "n",
+    "english": "water",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "per iriskap",
+    "kalamang_pos": "n",
+    "english": "drinking water",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "per kerkap",
+    "kalamang_pos": "n",
+    "english": "tea",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "per kuskap",
+    "kalamang_pos": "n",
+    "english": "coffee",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "per natawarten",
+    "kalamang_pos": "n",
+    "english": "holy water",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "per paiwai",
+    "kalamang_pos": "n",
+    "english": "dragonfly",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "per pasirwasir",
+    "kalamang_pos": "n",
+    "english": "brackish water",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "perbol",
+    "kalamang_pos": "n",
+    "english": "river bank",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "perki",
+    "kalamang_pos": "n",
+    "english": "waterfall",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pertam",
+    "kalamang_pos": "n",
+    "english": "tears",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "perusahan",
+    "kalamang_pos": "n",
+    "english": "company",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pes",
+    "kalamang_pos": "n",
+    "english": "peel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pesawat",
+    "kalamang_pos": "n",
+    "english": "plane",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pesawesa",
+    "kalamang_pos": "n",
+    "english": "spatula",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pespes",
+    "kalamang_pos": "n",
+    "english": "leftovers",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "peti",
+    "kalamang_pos": "n",
+    "english": "box",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pikiran",
+    "kalamang_pos": "n",
+    "english": "thoughts",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pingan",
+    "kalamang_pos": "n",
+    "english": "plate",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Pinggor",
+    "kalamang_pos": "n",
+    "english": "Pinggor",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "pirawilak",
+    "kalamang_pos": "n",
+    "english": "k.o.tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "-pis",
+    "kalamang_pos": "n",
+    "english": "side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Pisor",
+    "kalamang_pos": "n",
+    "english": "Pisor",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "pitis",
+    "kalamang_pos": "n",
+    "english": "money",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pitisnaharen",
+    "kalamang_pos": "n",
+    "english": "change",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "po",
+    "kalamang_pos": "n",
+    "english": "breadfruit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "poalot",
+    "kalamang_pos": "n",
+    "english": "mooring spot",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "poar",
+    "kalamang_pos": "n",
+    "english": "k.o. shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pokpok",
+    "kalamang_pos": "n",
+    "english": "small motor",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "polkayak",
+    "kalamang_pos": "n",
+    "english": "papaya",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ponggul",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "porkang",
+    "kalamang_pos": "n",
+    "english": "stone.hole",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pos",
+    "kalamang_pos": "n",
+    "english": "hole",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "posiwosi",
+    "kalamang_pos": "n",
+    "english": "spear with one point",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "potpot",
+    "kalamang_pos": "n",
+    "english": "blue-spotted stingray",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "poun",
+    "kalamang_pos": "n",
+    "english": "bundle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Pour",
+    "kalamang_pos": "n",
+    "english": "Faor",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "pous",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "powar",
+    "kalamang_pos": "n",
+    "english": "horn shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pueselet",
+    "kalamang_pos": "n",
+    "english": "spider",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pul",
+    "kalamang_pos": "n",
+    "english": "wing",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pulisi",
+    "kalamang_pos": "n",
+    "english": "police",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pulkiet",
+    "kalamang_pos": "n",
+    "english": "betel stem",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pulor",
+    "kalamang_pos": "n",
+    "english": "betel vine",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pulpul",
+    "kalamang_pos": "n",
+    "english": "butterfly",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pulseka",
+    "kalamang_pos": "n",
+    "english": "grasshopper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pungpunggat",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pur",
+    "kalamang_pos": "n",
+    "english": "betel fruit",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "pus",
+    "kalamang_pos": "n",
+    "english": "flower",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "pusir",
+    "kalamang_pos": "n",
+    "english": "bow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rak",
+    "kalamang_pos": "n",
+    "english": "shelf",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ram",
+    "kalamang_pos": "n",
+    "english": "coral reef",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ram kolkemkem",
+    "kalamang_pos": "n",
+    "english": "k.o. coral",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ram parokparok",
+    "kalamang_pos": "n",
+    "english": "k.o. coral",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ram tomtom",
+    "kalamang_pos": "n",
+    "english": "table coral",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "rambu",
+    "kalamang_pos": "n",
+    "english": "sejenis kuskus",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "rang",
+    "kalamang_pos": "n",
+    "english": "open sea",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ranti",
+    "kalamang_pos": "n",
+    "english": "chain",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "raor",
+    "kalamang_pos": "n",
+    "english": "middle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "raorko",
+    "kalamang_pos": "n",
+    "english": "in the middle",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "Rarait",
+    "kalamang_pos": "n",
+    "english": "Seram",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "rasemsem",
+    "kalamang_pos": "n",
+    "english": "pimples",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "regil",
+    "kalamang_pos": "n",
+    "english": "beam",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rer",
+    "kalamang_pos": "n",
+    "english": "story",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rerer",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "resan",
+    "kalamang_pos": "n",
+    "english": "hammer",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "roba",
+    "kalamang_pos": "n",
+    "english": "Wednesday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "robaherpak",
+    "kalamang_pos": "n",
+    "english": "name of a month",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "rombongan",
+    "kalamang_pos": "n",
+    "english": "group",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rontang",
+    "kalamang_pos": "n",
+    "english": "pie",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ror",
+    "kalamang_pos": "n",
+    "english": "tree; wood",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ror buabua",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ror garta",
+    "kalamang_pos": "n",
+    "english": "rubber tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ror iriskap",
+    "kalamang_pos": "n",
+    "english": "gum tree; eucalyptus",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ror kulun",
+    "kalamang_pos": "n",
+    "english": "bark",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ror soren",
+    "kalamang_pos": "n",
+    "english": "unprocessed wood",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ror tabur",
+    "kalamang_pos": "n",
+    "english": "tree stump",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "rorap",
+    "kalamang_pos": "n",
+    "english": "foundation",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rorkarok",
+    "kalamang_pos": "n",
+    "english": "branch",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "roung",
+    "kalamang_pos": "n",
+    "english": "k.o. shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ruam",
+    "kalamang_pos": "n",
+    "english": "sweat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ruar",
+    "kalamang_pos": "n",
+    "english": "shark",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ruar bodaren",
+    "kalamang_pos": "n",
+    "english": "shark",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ruar kanggir nungnung",
+    "kalamang_pos": "n",
+    "english": "tawny nurse shark",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ruar tagirigiri",
+    "kalamang_pos": "n",
+    "english": "shark",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rum",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "rum timbang",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Rumbati",
+    "kalamang_pos": "n",
+    "english": "Onin people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "rumrum",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ruom",
+    "kalamang_pos": "n",
+    "english": "foothill",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ruop",
+    "kalamang_pos": "n",
+    "english": "plug",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rur",
+    "kalamang_pos": "n",
+    "english": "casuarina (tree)",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "rusa",
+    "kalamang_pos": "n",
+    "english": "deer",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rusing",
+    "kalamang_pos": "n",
+    "english": "mortar",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "rusinggain",
+    "kalamang_pos": "n",
+    "english": "pestle for coconut and kanari nut\\endletter",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "saban",
+    "kalamang_pos": "n",
+    "english": "k.o. big bamboo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Sabaor",
+    "kalamang_pos": "n",
+    "english": "Buruwai",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "sabar",
+    "kalamang_pos": "n",
+    "english": "front (of a boat)",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sabarak",
+    "kalamang_pos": "n",
+    "english": "space under house",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sabel",
+    "kalamang_pos": "n",
+    "english": "cleared forest",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sabet",
+    "kalamang_pos": "n",
+    "english": "boil",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sabtu",
+    "kalamang_pos": "n",
+    "english": "Saturday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "sabur",
+    "kalamang_pos": "n",
+    "english": "soap",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sadawak",
+    "kalamang_pos": "n",
+    "english": "machete",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "saier",
+    "kalamang_pos": "n",
+    "english": "taboo; bad luck; offering",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "saimbumbu",
+    "kalamang_pos": "n",
+    "english": "dragonfish; filefish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sair",
+    "kalamang_pos": "n",
+    "english": "corner",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sairarar",
+    "kalamang_pos": "n",
+    "english": "lobster",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sairarar ladok",
+    "kalamang_pos": "n",
+    "english": "harlequin shrimp",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sakarip",
+    "kalamang_pos": "n",
+    "english": "dibble stick",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sal",
+    "kalamang_pos": "n",
+    "english": "roof wood",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "salak",
+    "kalamang_pos": "n",
+    "english": "dent",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "salamat",
+    "kalamang_pos": "n",
+    "english": "good wish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "salawei",
+    "kalamang_pos": "n",
+    "english": "cone shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "salout",
+    "kalamang_pos": "n",
+    "english": "flycatcher",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "samameng",
+    "kalamang_pos": "n",
+    "english": "civet cat",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "samar",
+    "kalamang_pos": "n",
+    "english": "north-west",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "samor",
+    "kalamang_pos": "n",
+    "english": "bead",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Samuret",
+    "kalamang_pos": "n",
+    "english": "Mbaham people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sanam",
+    "kalamang_pos": "n",
+    "english": "scabies; smallpox",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sandal",
+    "kalamang_pos": "n",
+    "english": "slippers",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sanggan",
+    "kalamang_pos": "n",
+    "english": "beetle; grub",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sangganun",
+    "kalamang_pos": "n",
+    "english": "lid",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sanggat",
+    "kalamang_pos": "n",
+    "english": "outrigger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sanggeran",
+    "kalamang_pos": "n",
+    "english": "sago",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sanggien",
+    "kalamang_pos": "n",
+    "english": "bird of paradise",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sanggoup",
+    "kalamang_pos": "n",
+    "english": "branch",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sanong",
+    "kalamang_pos": "n",
+    "english": "sago palm leaves; palm roof",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sansan",
+    "kalamang_pos": "n",
+    "english": "packed food",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sanual",
+    "kalamang_pos": "n",
+    "english": "humpback snapper",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "saor",
+    "kalamang_pos": "n",
+    "english": "anchor",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sap",
+    "kalamang_pos": "n",
+    "english": "stick",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sapi",
+    "kalamang_pos": "n",
+    "english": "cow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sar kararok",
+    "kalamang_pos": "n",
+    "english": "grouper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "saramburung",
+    "kalamang_pos": "n",
+    "english": "nightjar, swift, martin, swallow",
+    "english_pos": "n",
+    "terminal": "nightjar; swift; martin; swallow"
+  },
+  {
+    "kalamang": "saramin",
+    "kalamang_pos": "n",
+    "english": "glasses",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "saranggeit",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "saranggeit kuskapkap",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "saranggeit taraun",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "saraun",
+    "kalamang_pos": "n",
+    "english": "hat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sarbal",
+    "kalamang_pos": "n",
+    "english": "grouper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sarem",
+    "kalamang_pos": "n",
+    "english": "ginger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "saria",
+    "kalamang_pos": "n",
+    "english": "woodswallow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sarieng",
+    "kalamang_pos": "n",
+    "english": "hill; cliff",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sarik",
+    "kalamang_pos": "n",
+    "english": "cockspur coral tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Sarik",
+    "kalamang_pos": "n",
+    "english": "Sarik",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "sarim",
+    "kalamang_pos": "n",
+    "english": "guava",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sarit",
+    "kalamang_pos": "n",
+    "english": "shoal",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "saroum",
+    "kalamang_pos": "n",
+    "english": "shoot",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sarsar",
+    "kalamang_pos": "n",
+    "english": "k.o. sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Saruar",
+    "kalamang_pos": "n",
+    "english": "Saruar",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "sarun",
+    "kalamang_pos": "n",
+    "english": "rice sieve",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sasarem",
+    "kalamang_pos": "n",
+    "english": "wild ginger",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sasep",
+    "kalamang_pos": "n",
+    "english": "squirrelfish, soldierfish, cardinalfish",
+    "english_pos": "n",
+    "terminal": "squirrelfish; soldierfish; cardinalfish"
+  },
+  {
+    "kalamang": "saser",
+    "kalamang_pos": "n",
+    "english": "outrigger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sasirip",
+    "kalamang_pos": "n",
+    "english": "k.o. bamboo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sasul",
+    "kalamang_pos": "n",
+    "english": "spoon",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "saun",
+    "kalamang_pos": "n",
+    "english": "night",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "saur",
+    "kalamang_pos": "n",
+    "english": "morning prayer",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sawalawala",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sawarer",
+    "kalamang_pos": "n",
+    "english": "tortoise",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Sawarersalot",
+    "kalamang_pos": "n",
+    "english": "Sawarersalot",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "sawaun",
+    "kalamang_pos": "n",
+    "english": "old",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sawawien",
+    "kalamang_pos": "n",
+    "english": "k.o. string",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sayang",
+    "kalamang_pos": "n",
+    "english": "nutmeg",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sayang bungaun",
+    "kalamang_pos": "n",
+    "english": "mace",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sayang naun",
+    "kalamang_pos": "n",
+    "english": "nutmeg fruit",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sayang tangun",
+    "kalamang_pos": "n",
+    "english": "nutmeg",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sayang teun",
+    "kalamang_pos": "n",
+    "english": "nutmeg fruit",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sayangar",
+    "kalamang_pos": "n",
+    "english": "nutmeg garden",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sayerun",
+    "kalamang_pos": "n",
+    "english": "ritual",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "se",
+    "kalamang_pos": "n",
+    "english": "cuscus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sebua",
+    "kalamang_pos": "n",
+    "english": "lizard",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sebuaror",
+    "kalamang_pos": "n",
+    "english": "medicinal plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sedawak",
+    "kalamang_pos": "n",
+    "english": "machete",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "seik",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Seiman",
+    "kalamang_pos": "n",
+    "english": "Seiman",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Sek",
+    "kalamang_pos": "n",
+    "english": "Sek",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "sek",
+    "kalamang_pos": "n",
+    "english": "k. o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Sekar",
+    "kalamang_pos": "n",
+    "english": "Sekar people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sekola",
+    "kalamang_pos": "n",
+    "english": "school",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sektabai",
+    "kalamang_pos": "n",
+    "english": "tobacco type",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Selagur Wadan",
+    "kalamang_pos": "n",
+    "english": "Selagur Wadan",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "selasa",
+    "kalamang_pos": "n",
+    "english": "Tuesday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "selet",
+    "kalamang_pos": "n",
+    "english": "piece",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "seletkon",
+    "kalamang_pos": "n",
+    "english": "piece",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sembamsembam",
+    "kalamang_pos": "n",
+    "english": "damselfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "semen",
+    "kalamang_pos": "n",
+    "english": "concrete",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Semena",
+    "kalamang_pos": "n",
+    "english": "Semena",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "semerlak",
+    "kalamang_pos": "n",
+    "english": "tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "semsuk",
+    "kalamang_pos": "n",
+    "english": "caught.with.fear",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "senen",
+    "kalamang_pos": "n",
+    "english": "Monday",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "seng",
+    "kalamang_pos": "n",
+    "english": "roof",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sengseng",
+    "kalamang_pos": "n",
+    "english": "true conch",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sensor",
+    "kalamang_pos": "n",
+    "english": "chainsaw",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sensur caun",
+    "kalamang_pos": "n",
+    "english": "small chainsaw",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sepatu",
+    "kalamang_pos": "n",
+    "english": "shoe",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sepe",
+    "kalamang_pos": "n",
+    "english": "hat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sepeda",
+    "kalamang_pos": "n",
+    "english": "bike",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ser",
+    "kalamang_pos": "n",
+    "english": "hook",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sere",
+    "kalamang_pos": "n",
+    "english": "itchy.fish; itchy.plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sere kokokteng",
+    "kalamang_pos": "n",
+    "english": "sea fern",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sere sorun",
+    "kalamang_pos": "n",
+    "english": "hawkfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sere taraun",
+    "kalamang_pos": "n",
+    "english": "anemone fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Serem",
+    "kalamang_pos": "n",
+    "english": "Serem",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "serun",
+    "kalamang_pos": "n",
+    "english": "rays",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "seser serein",
+    "kalamang_pos": "n",
+    "english": "sea.itch",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "set",
+    "kalamang_pos": "n",
+    "english": "bait",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Sewa",
+    "kalamang_pos": "n",
+    "english": "beach name",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "siabor",
+    "kalamang_pos": "n",
+    "english": "signal goby",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "siada",
+    "kalamang_pos": "n",
+    "english": "k.o. deep-water fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sialar",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sian",
+    "kalamang_pos": "n",
+    "english": "widow(er)",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*siep",
+    "kalamang_pos": "n",
+    "english": "edge",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "siepsieun",
+    "kalamang_pos": "n",
+    "english": "very edge",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sietan",
+    "kalamang_pos": "n",
+    "english": "ghost",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sieun",
+    "kalamang_pos": "n",
+    "english": "edge",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sika polipoli",
+    "kalamang_pos": "n",
+    "english": "wagtail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sikan",
+    "kalamang_pos": "n",
+    "english": "cat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sikasika",
+    "kalamang_pos": "n",
+    "english": "leopard sea cucumber; teripang",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sikekan",
+    "kalamang_pos": "n",
+    "english": "shore birds with long feet",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sikuki",
+    "kalamang_pos": "n",
+    "english": "dove-like birds",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sil",
+    "kalamang_pos": "n",
+    "english": "big shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Silak",
+    "kalamang_pos": "n",
+    "english": "Silak",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "sileng",
+    "kalamang_pos": "n",
+    "english": "sea snake",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*silep",
+    "kalamang_pos": "n",
+    "english": "back",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sililar",
+    "kalamang_pos": "n",
+    "english": "pandanus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sin",
+    "kalamang_pos": "n",
+    "english": "needle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sinara",
+    "kalamang_pos": "n",
+    "english": "offering",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "singasingat",
+    "kalamang_pos": "n",
+    "english": "ant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "singgitkit",
+    "kalamang_pos": "n",
+    "english": "small bird",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "singgoli",
+    "kalamang_pos": "n",
+    "english": "sago pancake",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "siput babi",
+    "kalamang_pos": "n",
+    "english": "snail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sira",
+    "kalamang_pos": "n",
+    "english": "salt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "siram",
+    "kalamang_pos": "n",
+    "english": "sailfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sirarai",
+    "kalamang_pos": "n",
+    "english": "twig broom",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "siriar",
+    "kalamang_pos": "n",
+    "english": "oven",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sirisiri",
+    "kalamang_pos": "n",
+    "english": "curtain",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sisiapong",
+    "kalamang_pos": "n",
+    "english": "lionfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "siwani",
+    "kalamang_pos": "n",
+    "english": "rat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sobas",
+    "kalamang_pos": "n",
+    "english": "dawn",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sol karek",
+    "kalamang_pos": "n",
+    "english": "rattan",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "solim",
+    "kalamang_pos": "n",
+    "english": "k.o. small fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "som",
+    "kalamang_pos": "n",
+    "english": "person",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "somganien",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "somkabas",
+    "kalamang_pos": "n",
+    "english": "stranger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "somsom",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sontum",
+    "kalamang_pos": "n",
+    "english": "person",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sontum warten",
+    "kalamang_pos": "n",
+    "english": "witch, sorcerer",
+    "english_pos": "n",
+    "terminal": "witch; sorcerer"
+  },
+  {
+    "kalamang": "sontumahap",
+    "kalamang_pos": "n",
+    "english": "all people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sontumkabas",
+    "kalamang_pos": "n",
+    "english": "stranger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sontur",
+    "kalamang_pos": "n",
+    "english": "example",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sopsop",
+    "kalamang_pos": "n",
+    "english": "hair pin",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sor",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sor kangun",
+    "kalamang_pos": "n",
+    "english": "fishbone",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sor kinggirkinggir",
+    "kalamang_pos": "n",
+    "english": "batfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sor pespes",
+    "kalamang_pos": "n",
+    "english": "fish leftovers",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sor sira",
+    "kalamang_pos": "n",
+    "english": "salty dried fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sorbir",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Sorung",
+    "kalamang_pos": "n",
+    "english": "Sorong",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "souk",
+    "kalamang_pos": "n",
+    "english": "rat",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sowil",
+    "kalamang_pos": "n",
+    "english": "sideburns",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Sowir",
+    "kalamang_pos": "n",
+    "english": "Sowir",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "suagi",
+    "kalamang_pos": "n",
+    "english": "tuna",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Suagibaba",
+    "kalamang_pos": "n",
+    "english": "Suagibaba",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "suamin",
+    "kalamang_pos": "n",
+    "english": "a snack made of ubi kayu",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "suan",
+    "kalamang_pos": "n",
+    "english": "grater",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "suar",
+    "kalamang_pos": "n",
+    "english": "ironwood",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "suara",
+    "kalamang_pos": "n",
+    "english": "voice",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "suarkang",
+    "kalamang_pos": "n",
+    "english": "hole",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "subuman",
+    "kalamang_pos": "n",
+    "english": "worm",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sudaka",
+    "kalamang_pos": "n",
+    "english": "money in hand",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "suelet",
+    "kalamang_pos": "n",
+    "english": "fish net",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Sui",
+    "kalamang_pos": "n",
+    "english": "Sui",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "suk",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sun",
+    "kalamang_pos": "n",
+    "english": "basket rope",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sunak",
+    "kalamang_pos": "n",
+    "english": "medicinal plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "sungsung",
+    "kalamang_pos": "n",
+    "english": "pants",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Suo",
+    "kalamang_pos": "n",
+    "english": "Suo",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "suoktal",
+    "kalamang_pos": "n",
+    "english": "ikan cikcak",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "suol",
+    "kalamang_pos": "n",
+    "english": "back",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "suolkang",
+    "kalamang_pos": "n",
+    "english": "backbone, spine",
+    "english_pos": "n",
+    "terminal": "backbone; spine"
+  },
+  {
+    "kalamang": "suolkasir",
+    "kalamang_pos": "n",
+    "english": "spine",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "suolkerun",
+    "kalamang_pos": "n",
+    "english": "smooth side leaf",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "suopkaling",
+    "kalamang_pos": "n",
+    "english": "eel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "susumandu",
+    "kalamang_pos": "n",
+    "english": "lizardfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "susurofa",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "taba",
+    "kalamang_pos": "n",
+    "english": "iron; wire",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabai",
+    "kalamang_pos": "n",
+    "english": "tobacco; cigarette",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabak",
+    "kalamang_pos": "n",
+    "english": "cut",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabalaki",
+    "kalamang_pos": "n",
+    "english": "tamarind",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabalaki atan",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabalam",
+    "kalamang_pos": "n",
+    "english": "snapper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabaruop",
+    "kalamang_pos": "n",
+    "english": "lead",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taberak",
+    "kalamang_pos": "n",
+    "english": "jackfruit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabili",
+    "kalamang_pos": "n",
+    "english": "snail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabom",
+    "kalamang_pos": "n",
+    "english": "turtle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabul",
+    "kalamang_pos": "n",
+    "english": "bamboo",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tabuon",
+    "kalamang_pos": "n",
+    "english": "small clam; sea snail",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tabuonsal",
+    "kalamang_pos": "n",
+    "english": "nerite shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "taer",
+    "kalamang_pos": "n",
+    "english": "tree kangaroo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tagir",
+    "kalamang_pos": "n",
+    "english": "mackerel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tagir polas",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tagur",
+    "kalamang_pos": "n",
+    "english": "east; east wind; wet season",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tagurep",
+    "kalamang_pos": "n",
+    "english": "east-side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tagurewun",
+    "kalamang_pos": "n",
+    "english": "Torresian imperial pidgeon",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tagurpak",
+    "kalamang_pos": "n",
+    "english": "east.season",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tai-",
+    "kalamang_pos": "n",
+    "english": "side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taikon",
+    "kalamang_pos": "n",
+    "english": "half; side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taikongkong",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tair",
+    "kalamang_pos": "n",
+    "english": "side",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "takurera",
+    "kalamang_pos": "n",
+    "english": "bilimbi",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tal",
+    "kalamang_pos": "n",
+    "english": "fence",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "talam",
+    "kalamang_pos": "n",
+    "english": "tray",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "talawak",
+    "kalamang_pos": "n",
+    "english": "east",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "*talep",
+    "kalamang_pos": "n",
+    "english": "outside",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "tamatil",
+    "kalamang_pos": "n",
+    "english": "tomato",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Tamisen",
+    "kalamang_pos": "n",
+    "english": "Antalisa",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "tamun",
+    "kalamang_pos": "n",
+    "english": "border",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tan",
+    "kalamang_pos": "n",
+    "english": "arm and hand",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tan kasir",
+    "kalamang_pos": "n",
+    "english": "wrist; finger joints",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tan laus",
+    "kalamang_pos": "n",
+    "english": "handpalm",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Tanamera",
+    "kalamang_pos": "n",
+    "english": "Tanamera",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "tanbes",
+    "kalamang_pos": "n",
+    "english": "right hand; right side",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*tang",
+    "kalamang_pos": "n",
+    "english": "seed",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tanggal",
+    "kalamang_pos": "n",
+    "english": "smaller birds of prey",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tanggalip",
+    "kalamang_pos": "n",
+    "english": "fingernail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tanggarara",
+    "kalamang_pos": "n",
+    "english": "ring",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tanggarek",
+    "kalamang_pos": "n",
+    "english": "little finger, pinky",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tanggon",
+    "kalamang_pos": "n",
+    "english": "year",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tanggor",
+    "kalamang_pos": "n",
+    "english": "mangrove",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Tanggor",
+    "kalamang_pos": "n",
+    "english": "Tanggor",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "tanggul",
+    "kalamang_pos": "n",
+    "english": "elbow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tangun",
+    "kalamang_pos": "n",
+    "english": "seed",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tanisa",
+    "kalamang_pos": "n",
+    "english": "medicinal plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tanparoemun",
+    "kalamang_pos": "n",
+    "english": "thumb",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tanparok",
+    "kalamang_pos": "n",
+    "english": "finger",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tanparok penden",
+    "kalamang_pos": "n",
+    "english": "ring finger",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tanparok raorkadok",
+    "kalamang_pos": "n",
+    "english": "middle finger",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tansahadat",
+    "kalamang_pos": "n",
+    "english": "index finger",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tantayuon",
+    "kalamang_pos": "n",
+    "english": "left hand; left side",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "taokang",
+    "kalamang_pos": "n",
+    "english": "coconut shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "taot",
+    "kalamang_pos": "n",
+    "english": "chisel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tapal",
+    "kalamang_pos": "n",
+    "english": "cloth",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tapar",
+    "kalamang_pos": "n",
+    "english": "kangaroo",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tapong",
+    "kalamang_pos": "n",
+    "english": "wheat flour",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tapukan",
+    "kalamang_pos": "n",
+    "english": "demon",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tar",
+    "kalamang_pos": "n",
+    "english": "part of canoe",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tara",
+    "kalamang_pos": "n",
+    "english": "coconut scraper",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tara",
+    "kalamang_pos": "n",
+    "english": "grandchild; grandparent",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tara emnem",
+    "kalamang_pos": "n",
+    "english": "grandmother",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tara esnem",
+    "kalamang_pos": "n",
+    "english": "grandfather",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tarakok",
+    "kalamang_pos": "n",
+    "english": "heron",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tarakues",
+    "kalamang_pos": "n",
+    "english": "k.o. string",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "taram",
+    "kalamang_pos": "n",
+    "english": "frigatebird",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taraman",
+    "kalamang_pos": "n",
+    "english": "fathom",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tarangin",
+    "kalamang_pos": "n",
+    "english": "south",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tarapa",
+    "kalamang_pos": "n",
+    "english": "water container",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tararapang",
+    "kalamang_pos": "n",
+    "english": "heel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tararar",
+    "kalamang_pos": "n",
+    "english": "surgeonfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taraun",
+    "kalamang_pos": "n",
+    "english": "grandparent/child",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "taraun canam",
+    "kalamang_pos": "n",
+    "english": "grandson",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taraun pas",
+    "kalamang_pos": "n",
+    "english": "granddaughter",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Tarus",
+    "kalamang_pos": "n",
+    "english": "place name",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tas",
+    "kalamang_pos": "n",
+    "english": "bag",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Tat",
+    "kalamang_pos": "n",
+    "english": "Tat",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "tata",
+    "kalamang_pos": "n",
+    "english": "grandfather",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tata kolak",
+    "kalamang_pos": "n",
+    "english": "Bomberai inlander",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tatanina",
+    "kalamang_pos": "n",
+    "english": "grandmother; respected woman",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tataninanus",
+    "kalamang_pos": "n",
+    "english": "greatgrandmother",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tatanus",
+    "kalamang_pos": "n",
+    "english": "greatgrandfather",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tatapang",
+    "kalamang_pos": "n",
+    "english": "wagtails",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taukanggir",
+    "kalamang_pos": "n",
+    "english": "coconut shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "taun",
+    "kalamang_pos": "n",
+    "english": "thin and flat thing",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*taur",
+    "kalamang_pos": "n",
+    "english": "heap",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "taur",
+    "kalamang_pos": "n",
+    "english": "placeholder for names",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Tawotkang",
+    "kalamang_pos": "n",
+    "english": "Tawotkang",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "te",
+    "kalamang_pos": "n",
+    "english": "pus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tebol",
+    "kalamang_pos": "n",
+    "english": "reef edge",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "teiran",
+    "kalamang_pos": "n",
+    "english": "my neighbour",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*teit",
+    "kalamang_pos": "n",
+    "english": "neighbour; clan, relatives",
+    "english_pos": "n",
+    "terminal": "neighbour; clan; relatives"
+  },
+  {
+    "kalamang": "tektek",
+    "kalamang_pos": "n",
+    "english": "knife",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tel",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "telenggues",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "teltel",
+    "kalamang_pos": "n",
+    "english": "root vegetable",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*tem",
+    "kalamang_pos": "n",
+    "english": "tree stem",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "teman",
+    "kalamang_pos": "n",
+    "english": "friend",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "temgerun",
+    "kalamang_pos": "n",
+    "english": "mountain top",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "temtemun",
+    "kalamang_pos": "n",
+    "english": "big one(s)",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tenaun",
+    "kalamang_pos": "n",
+    "english": "keel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "teng",
+    "kalamang_pos": "n",
+    "english": "feather",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tenggeles",
+    "kalamang_pos": "n",
+    "english": "brahmini kite",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tengun",
+    "kalamang_pos": "n",
+    "english": "feather",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "teok",
+    "kalamang_pos": "n",
+    "english": "fog; snow",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tep",
+    "kalamang_pos": "n",
+    "english": "deep sea",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tepeles",
+    "kalamang_pos": "n",
+    "english": "jar",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tepner",
+    "kalamang_pos": "n",
+    "english": "deep seawater",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ter",
+    "kalamang_pos": "n",
+    "english": "tea",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "terar",
+    "kalamang_pos": "n",
+    "english": "coral stones",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "terar kararak",
+    "kalamang_pos": "n",
+    "english": "low tide",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "terarkeit",
+    "kalamang_pos": "n",
+    "english": "on coral",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "termus",
+    "kalamang_pos": "n",
+    "english": "thermos",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "terunggo",
+    "kalamang_pos": "n",
+    "english": "at its place",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "tete",
+    "kalamang_pos": "n",
+    "english": "grandfather",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "teteris",
+    "kalamang_pos": "n",
+    "english": "sieve",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tetetas",
+    "kalamang_pos": "n",
+    "english": "drum",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "teun",
+    "kalamang_pos": "n",
+    "english": "fruit",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "teya",
+    "kalamang_pos": "n",
+    "english": "man",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tibobi",
+    "kalamang_pos": "n",
+    "english": "k.o. tree",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tim",
+    "kalamang_pos": "n",
+    "english": "emperor fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "*tim",
+    "kalamang_pos": "n",
+    "english": "edge",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "timbang",
+    "kalamang_pos": "n",
+    "english": "forehead",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Timinepnep",
+    "kalamang_pos": "n",
+    "english": "beach name",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "timun",
+    "kalamang_pos": "n",
+    "english": "edge; tip",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "timun sobangun",
+    "kalamang_pos": "n",
+    "english": "growing tip",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ting",
+    "kalamang_pos": "n",
+    "english": "jungle",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tiri",
+    "kalamang_pos": "n",
+    "english": "drum",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Titibua Karimun",
+    "kalamang_pos": "n",
+    "english": "name of a cape",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tokatokan",
+    "kalamang_pos": "n",
+    "english": "cornetfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tokitoki",
+    "kalamang_pos": "n",
+    "english": "gecko",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tol",
+    "kalamang_pos": "n",
+    "english": "kingfisher",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tolaspak",
+    "kalamang_pos": "n",
+    "english": "Ramadan month",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Tomage",
+    "kalamang_pos": "n",
+    "english": "Tomage",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "toman",
+    "kalamang_pos": "n",
+    "english": "bag",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tompat",
+    "kalamang_pos": "n",
+    "english": "place",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tong",
+    "kalamang_pos": "n",
+    "english": "barrel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Tonggarai",
+    "kalamang_pos": "n",
+    "english": "place name",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Tonggatonggar",
+    "kalamang_pos": "n",
+    "english": "Tonggatonggar",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "top",
+    "kalamang_pos": "n",
+    "english": "fusilier",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "torak",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "torim",
+    "kalamang_pos": "n",
+    "english": "eggplant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Torkuran",
+    "kalamang_pos": "n",
+    "english": "Tarak",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "torpes",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tot",
+    "kalamang_pos": "n",
+    "english": "sea urchin",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "towari",
+    "kalamang_pos": "n",
+    "english": "bachelor; young",
+    "english_pos": "mixed"
+  },
+  {
+    "kalamang": "tua",
+    "kalamang_pos": "n",
+    "english": "title for elder person",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tuangga",
+    "kalamang_pos": "n",
+    "english": "spine fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tuatkur",
+    "kalamang_pos": "n",
+    "english": "living place",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Tuburasap",
+    "kalamang_pos": "n",
+    "english": "Tuburuasa",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "tumin",
+    "kalamang_pos": "n",
+    "english": "watermelon",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tumteng",
+    "kalamang_pos": "n",
+    "english": "bedbug",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tumun",
+    "kalamang_pos": "n",
+    "english": "small",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tumun canam",
+    "kalamang_pos": "n",
+    "english": "son",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tumun caun",
+    "kalamang_pos": "n",
+    "english": "small child",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tumun miskinden",
+    "kalamang_pos": "n",
+    "english": "orphan",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tumun pas",
+    "kalamang_pos": "n",
+    "english": "daughter",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "tunggarek",
+    "kalamang_pos": "n",
+    "english": "k.o. string",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "tunggin",
+    "kalamang_pos": "n",
+    "english": "ridge pole",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "turing",
+    "kalamang_pos": "n",
+    "english": "hill",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Tuwak",
+    "kalamang_pos": "n",
+    "english": "Tuwak\\endletter",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "u",
+    "kalamang_pos": "n",
+    "english": "fish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "uda",
+    "kalamang_pos": "n",
+    "english": "rice sieve",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ugar",
+    "kalamang_pos": "n",
+    "english": "crab",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ukuran",
+    "kalamang_pos": "n",
+    "english": "size",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ul",
+    "kalamang_pos": "n",
+    "english": "urine",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ulan",
+    "kalamang_pos": "n",
+    "english": "aunt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "uli",
+    "kalamang_pos": "n",
+    "english": "rudder; helmsman",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ulpom",
+    "kalamang_pos": "n",
+    "english": "bladder",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ultom",
+    "kalamang_pos": "n",
+    "english": "goatfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "umat",
+    "kalamang_pos": "n",
+    "english": "people",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "un kawer",
+    "kalamang_pos": "n",
+    "english": "body fat",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "unana",
+    "kalamang_pos": "n",
+    "english": "earthenware vase",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "unapi",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Uninsinei",
+    "kalamang_pos": "n",
+    "english": "Teluk Buruwai",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "unsor",
+    "kalamang_pos": "n",
+    "english": "orange-spotted trevally",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ur",
+    "kalamang_pos": "n",
+    "english": "wind",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "ur kirun",
+    "kalamang_pos": "n",
+    "english": "cloud",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "uran",
+    "kalamang_pos": "n",
+    "english": "debt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "urap",
+    "kalamang_pos": "n",
+    "english": "street",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "uren",
+    "kalamang_pos": "n",
+    "english": "wave",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "usiep",
+    "kalamang_pos": "n",
+    "english": "shoal",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "uspulpul",
+    "kalamang_pos": "n",
+    "english": "picasso triggerfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "ut",
+    "kalamang_pos": "n",
+    "english": "mark",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Utun",
+    "kalamang_pos": "n",
+    "english": "Buton\\endletter",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "wais",
+    "kalamang_pos": "n",
+    "english": "place",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wak",
+    "kalamang_pos": "n",
+    "english": "millipede",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wakpol",
+    "kalamang_pos": "n",
+    "english": "lizard",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "walaka",
+    "kalamang_pos": "n",
+    "english": "Goromese",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Walaka",
+    "kalamang_pos": "n",
+    "english": "Gorom",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Walakamang",
+    "kalamang_pos": "n",
+    "english": "Goromese",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "walalom",
+    "kalamang_pos": "n",
+    "english": "shore current",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "walor",
+    "kalamang_pos": "n",
+    "english": "coconut leaf",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "walorteng",
+    "kalamang_pos": "n",
+    "english": "coconut leaf midrib",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wam",
+    "kalamang_pos": "n",
+    "english": "roll",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Wambar",
+    "kalamang_pos": "n",
+    "english": "Wambar",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "*wan",
+    "kalamang_pos": "n",
+    "english": "time",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wandiwandi",
+    "kalamang_pos": "n",
+    "english": "small plug",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wang",
+    "kalamang_pos": "n",
+    "english": "dugong",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Wanggaruar",
+    "kalamang_pos": "n",
+    "english": "Wanggaruar",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "wangguwanggus",
+    "kalamang_pos": "n",
+    "english": "flute",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Wanim",
+    "kalamang_pos": "n",
+    "english": "Wanim",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Wap",
+    "kalamang_pos": "n",
+    "english": "Sanggalabai",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "war",
+    "kalamang_pos": "n",
+    "english": "shark",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "war pasierkip",
+    "kalamang_pos": "n",
+    "english": "whale shark",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "waranggeit",
+    "kalamang_pos": "n",
+    "english": "k.o. coral",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wariam",
+    "kalamang_pos": "n",
+    "english": "k.o. fish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "waring",
+    "kalamang_pos": "n",
+    "english": "file clam",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "warkangkang",
+    "kalamang_pos": "n",
+    "english": "goosebumps",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "warkasom",
+    "kalamang_pos": "n",
+    "english": "starfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "warkin",
+    "kalamang_pos": "n",
+    "english": "tide",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "warpas",
+    "kalamang_pos": "n",
+    "english": "sorceress",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "warum",
+    "kalamang_pos": "n",
+    "english": "trash",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "warwar",
+    "kalamang_pos": "n",
+    "english": "k.o. plant",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wasorak",
+    "kalamang_pos": "n",
+    "english": "ark clam",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wat",
+    "kalamang_pos": "n",
+    "english": "coconut",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wat kabur",
+    "kalamang_pos": "n",
+    "english": "young coconut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wat karoraun",
+    "kalamang_pos": "n",
+    "english": "coconut",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wat kerkapkap",
+    "kalamang_pos": "n",
+    "english": "coconut",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wat pasor",
+    "kalamang_pos": "n",
+    "english": "fried coconut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wat sarenden",
+    "kalamang_pos": "n",
+    "english": "coconut",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wat sasul",
+    "kalamang_pos": "n",
+    "english": "green coconut",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "watman",
+    "kalamang_pos": "n",
+    "english": "sea cucumber",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "watwat",
+    "kalamang_pos": "n",
+    "english": "tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wel",
+    "kalamang_pos": "n",
+    "english": "top shell",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Welangguni",
+    "kalamang_pos": "n",
+    "english": "Arguni people",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "welawela",
+    "kalamang_pos": "n",
+    "english": "wedding rite",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wele",
+    "kalamang_pos": "n",
+    "english": "vegetables",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wenawena",
+    "kalamang_pos": "n",
+    "english": "bee; honey",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wenawena eun",
+    "kalamang_pos": "n",
+    "english": "beehive",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wenggam",
+    "kalamang_pos": "n",
+    "english": "rust",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Werpati",
+    "kalamang_pos": "n",
+    "english": "Werpati",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "Werwaras",
+    "kalamang_pos": "n",
+    "english": "Werwaras",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "werwer",
+    "kalamang_pos": "n",
+    "english": "ikan julung",
+    "english_pos": "unknown"
+  },
+  {
+    "kalamang": "westal",
+    "kalamang_pos": "n",
+    "english": "hair",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "weswes",
+    "kalamang_pos": "n",
+    "english": "shell",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wewar",
+    "kalamang_pos": "n",
+    "english": "axe",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wie",
+    "kalamang_pos": "n",
+    "english": "mango tree; mango",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wien",
+    "kalamang_pos": "n",
+    "english": "fishing line",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wienar",
+    "kalamang_pos": "n",
+    "english": "parrotfish",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wienar saruam",
+    "kalamang_pos": "n",
+    "english": "longnose parrotfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wienar tebolkin",
+    "kalamang_pos": "n",
+    "english": "roundhead parrotfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "wierun",
+    "kalamang_pos": "n",
+    "english": "stalk",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wiet",
+    "kalamang_pos": "n",
+    "english": "stalk",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wilak",
+    "kalamang_pos": "n",
+    "english": "sea",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wol",
+    "kalamang_pos": "n",
+    "english": "tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wororoi",
+    "kalamang_pos": "n",
+    "english": "parrot",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wowa",
+    "kalamang_pos": "n",
+    "english": "aunt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wowa caun",
+    "kalamang_pos": "n",
+    "english": "aunt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wowa temun",
+    "kalamang_pos": "n",
+    "english": "aunt",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "wuar sisiarun",
+    "kalamang_pos": "n",
+    "english": "grasshopper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yaban",
+    "kalamang_pos": "n",
+    "english": "wind",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yakarek taraun",
+    "kalamang_pos": "n",
+    "english": "grouper",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yakop",
+    "kalamang_pos": "n",
+    "english": "cockatoo",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yakop leirun",
+    "kalamang_pos": "n",
+    "english": "palm cockatoo",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "yakop posun",
+    "kalamang_pos": "n",
+    "english": "placename",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yap seran",
+    "kalamang_pos": "n",
+    "english": "yam",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yar",
+    "kalamang_pos": "n",
+    "english": "stone",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yar kangkang",
+    "kalamang_pos": "n",
+    "english": "sharp rock",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "yar loupkaning",
+    "kalamang_pos": "n",
+    "english": "coral",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yaralus",
+    "kalamang_pos": "n",
+    "english": "gravel",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yarkanyuot",
+    "kalamang_pos": "n",
+    "english": "bivalve",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yarkawaram",
+    "kalamang_pos": "n",
+    "english": "k.o. triggerfish",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "yarmunmun",
+    "kalamang_pos": "n",
+    "english": "boulder",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yarnener",
+    "kalamang_pos": "n",
+    "english": "coral shore",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "yarpan",
+    "kalamang_pos": "n",
+    "english": "rock",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yarpos",
+    "kalamang_pos": "n",
+    "english": "rock hole",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "Yarpos Kon",
+    "kalamang_pos": "n",
+    "english": "Yarpos Kon",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "yartep",
+    "kalamang_pos": "n",
+    "english": "sardine",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yasin",
+    "kalamang_pos": "n",
+    "english": "koran verse",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "yatal",
+    "kalamang_pos": "n",
+    "english": "stone wall",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "yawarnak",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yawir",
+    "kalamang_pos": "n",
+    "english": "lime",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yes",
+    "kalamang_pos": "n",
+    "english": "medicine",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yies",
+    "kalamang_pos": "n",
+    "english": "plant",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yopyop",
+    "kalamang_pos": "n",
+    "english": "hibiscus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "Yorre",
+    "kalamang_pos": "n",
+    "english": "Yorre",
+    "english_pos": "propn"
+  },
+  {
+    "kalamang": "yuol",
+    "kalamang_pos": "n",
+    "english": "day",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yuon",
+    "kalamang_pos": "n",
+    "english": "sun",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yuon daruk",
+    "kalamang_pos": "n",
+    "english": "sunset",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yuon monpak",
+    "kalamang_pos": "n",
+    "english": "dry season",
+    "english_pos": "np"
+  },
+  {
+    "kalamang": "yuon nawariri",
+    "kalamang_pos": "n",
+    "english": "noon",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yuopyuop",
+    "kalamang_pos": "n",
+    "english": "hibiscus",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yuot",
+    "kalamang_pos": "n",
+    "english": "snail",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "yuyui",
+    "kalamang_pos": "n",
+    "english": "sea cucumber\\endletter",
+    "english_pos": "np"
+  }
+]

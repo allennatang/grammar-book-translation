@@ -1,0 +1,1095 @@
+[
+  {
+    "kalamang": "kama",
+    "kalamang_pos": "dv",
+    "english": "send",
+    "english_pos": "dv"
+  },
+  {
+    "kalamang": "kiempanait",
+    "kalamang_pos": "dv",
+    "english": "send",
+    "english_pos": "dv"
+  },
+  {
+    "kalamang": "naunak",
+    "kalamang_pos": "dv",
+    "english": "show",
+    "english_pos": "dv"
+  },
+  {
+    "kalamang": "parein",
+    "kalamang_pos": "dv",
+    "english": "sell",
+    "english_pos": "dv"
+  },
+  {
+    "kalamang": "arekmang",
+    "kalamang_pos": "vi",
+    "english": "scream",
+    "english_pos": "vi"
+  },
+  {
+    "kalamang": "aremun",
+    "kalamang_pos": "vi",
+    "english": "big",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "asaskon",
+    "kalamang_pos": "vi",
+    "english": "loose",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "baranggap",
+    "kalamang_pos": "vi",
+    "english": "yellow",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "belbel",
+    "kalamang_pos": "vi",
+    "english": "sharp",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "bes",
+    "kalamang_pos": "vi",
+    "english": "good",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "boda",
+    "kalamang_pos": "vi",
+    "english": "stupid",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "bungbung",
+    "kalamang_pos": "vi",
+    "english": "big heap",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "cicaun",
+    "kalamang_pos": "vi",
+    "english": "small",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "dong",
+    "kalamang_pos": "vi",
+    "english": "group",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "dorcie",
+    "kalamang_pos": "vi",
+    "english": "pulled out",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "durcie",
+    "kalamang_pos": "vi",
+    "english": "with a hole in it",
+    "english_pos": "prep"
+  },
+  {
+    "kalamang": "emsan",
+    "kalamang_pos": "vi",
+    "english": "half-dry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "garos",
+    "kalamang_pos": "vi",
+    "english": "low",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "giar",
+    "kalamang_pos": "vi",
+    "english": "new",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "giriaun",
+    "kalamang_pos": "vi",
+    "english": "aged",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "gokabara",
+    "kalamang_pos": "vi",
+    "english": "sweep",
+    "english_pos": "vi"
+  },
+  {
+    "kalamang": "imbuang",
+    "kalamang_pos": "vi",
+    "english": "many",
+    "english_pos": "det"
+  },
+  {
+    "kalamang": "iren",
+    "kalamang_pos": "vi",
+    "english": "ripe",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "iriskap",
+    "kalamang_pos": "vi",
+    "english": "white",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "iriskapkap",
+    "kalamang_pos": "vi",
+    "english": "very white",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "jabul",
+    "kalamang_pos": "vi",
+    "english": "be lazy",
+    "english_pos": "vp"
+  },
+  {
+    "kalamang": "kabas",
+    "kalamang_pos": "vi",
+    "english": "other",
+    "english_pos": "det"
+  },
+  {
+    "kalamang": "kaborko",
+    "kalamang_pos": "vi",
+    "english": "pregnant",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kacok",
+    "kalamang_pos": "vi",
+    "english": "angry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kaden lalang",
+    "kalamang_pos": "vi",
+    "english": "sick",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kahahen",
+    "kalamang_pos": "vi",
+    "english": "very far",
+    "english_pos": "adv"
+  },
+  {
+    "kalamang": "kahen",
+    "kalamang_pos": "vi",
+    "english": "far; tall; long",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kalar",
+    "kalamang_pos": "vi",
+    "english": "clear",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kalawen",
+    "kalamang_pos": "vi",
+    "english": "soft",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kalomlomun",
+    "kalamang_pos": "vi",
+    "english": "very young",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kalomun",
+    "kalamang_pos": "vi",
+    "english": "unripe",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kaloum",
+    "kalamang_pos": "vi",
+    "english": "weak as a result of not eating",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kamen",
+    "kalamang_pos": "vi",
+    "english": "wet",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kanggarom",
+    "kalamang_pos": "vi",
+    "english": "slimy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kanggir saun",
+    "kalamang_pos": "vi",
+    "english": "blind",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kangguar",
+    "kalamang_pos": "vi",
+    "english": "unripe",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "-kaning",
+    "kalamang_pos": "vi",
+    "english": "very",
+    "english_pos": "adv"
+  },
+  {
+    "kalamang": "kap",
+    "kalamang_pos": "vi",
+    "english": "rotten",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "karan",
+    "kalamang_pos": "vi",
+    "english": "deep",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "karaok",
+    "kalamang_pos": "vi",
+    "english": "crushed",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "karaonggis",
+    "kalamang_pos": "vi",
+    "english": "blunt",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kararak",
+    "kalamang_pos": "vi",
+    "english": "dry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kararcie",
+    "kalamang_pos": "vi",
+    "english": "broken",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kasawircie",
+    "kalamang_pos": "vi",
+    "english": "opened",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "katem",
+    "kalamang_pos": "vi",
+    "english": "blurry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kawes",
+    "kalamang_pos": "vi",
+    "english": "feel cold",
+    "english_pos": "vp"
+  },
+  {
+    "kalamang": "kelkam toktok",
+    "kalamang_pos": "vi",
+    "english": "deaf",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kememe",
+    "kalamang_pos": "vi",
+    "english": "weak",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kerkap",
+    "kalamang_pos": "vi",
+    "english": "red",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kokir",
+    "kalamang_pos": "vi",
+    "english": "near",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kolkol",
+    "kalamang_pos": "vi",
+    "english": "entangled",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kona",
+    "kalamang_pos": "vi",
+    "english": "think",
+    "english_pos": "vi"
+  },
+  {
+    "kalamang": "korek",
+    "kalamang_pos": "vi",
+    "english": "dead",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kotur",
+    "kalamang_pos": "vi",
+    "english": "dirty",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kouran",
+    "kalamang_pos": "vi",
+    "english": "angry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kowewep",
+    "kalamang_pos": "vi",
+    "english": "brown; grey",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "koyelcie",
+    "kalamang_pos": "vi",
+    "english": "flipped",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "koyet",
+    "kalamang_pos": "vi",
+    "english": "be finished",
+    "english_pos": "vp"
+  },
+  {
+    "kalamang": "kuat",
+    "kalamang_pos": "vi",
+    "english": "strong",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kumkum",
+    "kalamang_pos": "vi",
+    "english": "male tree",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "kuskap",
+    "kalamang_pos": "vi",
+    "english": "black",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "lalang",
+    "kalamang_pos": "vi",
+    "english": "hot",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "langgour",
+    "kalamang_pos": "vi",
+    "english": "too tight",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "laur",
+    "kalamang_pos": "vi",
+    "english": "rising tide",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "laus",
+    "kalamang_pos": "vi",
+    "english": "wide",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "layier",
+    "kalamang_pos": "vi",
+    "english": "itchy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "licing",
+    "kalamang_pos": "vi",
+    "english": "slippery; smooth",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "lu",
+    "kalamang_pos": "vi",
+    "english": "cold",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "mang",
+    "kalamang_pos": "vi",
+    "english": "bitter",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "masok",
+    "kalamang_pos": "vi",
+    "english": "tied too tight",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "maulcie",
+    "kalamang_pos": "vi",
+    "english": "crooked",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "mawal",
+    "kalamang_pos": "vi",
+    "english": "thick",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "mikon",
+    "kalamang_pos": "vi",
+    "english": "full",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "mon",
+    "kalamang_pos": "vi",
+    "english": "quick",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "monkaret",
+    "kalamang_pos": "vi",
+    "english": "lazy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "mor",
+    "kalamang_pos": "vi",
+    "english": "sour",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "mososor",
+    "kalamang_pos": "vi",
+    "english": "diligent",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "muawese",
+    "kalamang_pos": "vi",
+    "english": "hungry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "muisese",
+    "kalamang_pos": "vi",
+    "english": "hungry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "nahimat",
+    "kalamang_pos": "vi",
+    "english": "thrifty",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "naman",
+    "kalamang_pos": "vi",
+    "english": "deep",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "namgon",
+    "kalamang_pos": "vi",
+    "english": "married (woman)",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "nasalen",
+    "kalamang_pos": "vi",
+    "english": "completely opened",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "nasesak",
+    "kalamang_pos": "vi",
+    "english": "high tide",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naukia",
+    "kalamang_pos": "vi",
+    "english": "siblings",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naukiaka",
+    "kalamang_pos": "vi",
+    "english": "siblings",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "naulanggos",
+    "kalamang_pos": "vi",
+    "english": "crossed arms/legs",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "nawarir",
+    "kalamang_pos": "vi",
+    "english": "be high",
+    "english_pos": "vp"
+  },
+  {
+    "kalamang": "nemies",
+    "kalamang_pos": "vi",
+    "english": "exceed",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "newa",
+    "kalamang_pos": "vi",
+    "english": "same",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "pahercie",
+    "kalamang_pos": "vi",
+    "english": "opened",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "palawak",
+    "kalamang_pos": "vi",
+    "english": "slippery",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "panggala",
+    "kalamang_pos": "vi",
+    "english": "swollen",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "paransik",
+    "kalamang_pos": "vi",
+    "english": "near",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "patin",
+    "kalamang_pos": "vi",
+    "english": "wounded",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "pen",
+    "kalamang_pos": "vi",
+    "english": "tasty; sweet",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "purarar",
+    "kalamang_pos": "vi",
+    "english": "messy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "rangrang",
+    "kalamang_pos": "vi",
+    "english": "lukewarm",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "reidaksawe",
+    "kalamang_pos": "vi",
+    "english": "too much",
+    "english_pos": "det"
+  },
+  {
+    "kalamang": "ririn",
+    "kalamang_pos": "vi",
+    "english": "tall",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "ruan",
+    "kalamang_pos": "vi",
+    "english": "swollen",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "ruo",
+    "kalamang_pos": "vi",
+    "english": "cooked",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sa",
+    "kalamang_pos": "vi",
+    "english": "dry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sala",
+    "kalamang_pos": "vi",
+    "english": "wrong",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "samsik",
+    "kalamang_pos": "vi",
+    "english": "thin",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sanamsanam",
+    "kalamang_pos": "vi",
+    "english": "hairy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sanggoyie",
+    "kalamang_pos": "vi",
+    "english": "broken branch",
+    "english_pos": "n"
+  },
+  {
+    "kalamang": "sansa",
+    "kalamang_pos": "vi",
+    "english": "dry",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sarouk",
+    "kalamang_pos": "vi",
+    "english": "not good",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sarusarut",
+    "kalamang_pos": "vi",
+    "english": "torn",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sausaun",
+    "kalamang_pos": "vi",
+    "english": "dark",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "siamar",
+    "kalamang_pos": "vi",
+    "english": "not good at all",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sir",
+    "kalamang_pos": "vi",
+    "english": "clear",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "somin",
+    "kalamang_pos": "vi",
+    "english": "dead",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "soul",
+    "kalamang_pos": "vi",
+    "english": "loose",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "suensik",
+    "kalamang_pos": "vi",
+    "english": "light",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "sumsik",
+    "kalamang_pos": "vi",
+    "english": "light",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "susia",
+    "kalamang_pos": "vi",
+    "english": "difficult",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tabaktabak",
+    "kalamang_pos": "vi",
+    "english": "small",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tabaon",
+    "kalamang_pos": "vi",
+    "english": "half",
+    "english_pos": "det"
+  },
+  {
+    "kalamang": "tabusik",
+    "kalamang_pos": "vi",
+    "english": "short",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tadorcie",
+    "kalamang_pos": "vi",
+    "english": "pulled out",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tagier",
+    "kalamang_pos": "vi",
+    "english": "heavy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tangguorcie",
+    "kalamang_pos": "vi",
+    "english": "opened",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tarakmang",
+    "kalamang_pos": "vi",
+    "english": "startled",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "taraouk",
+    "kalamang_pos": "vi",
+    "english": "break",
+    "english_pos": "vi"
+  },
+  {
+    "kalamang": "tayuon",
+    "kalamang_pos": "vi",
+    "english": "not good",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "temun",
+    "kalamang_pos": "vi",
+    "english": "big",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "ten",
+    "kalamang_pos": "vi",
+    "english": "bad",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tenenun",
+    "kalamang_pos": "vi",
+    "english": "that have gone bad",
+    "english_pos": "clause"
+  },
+  {
+    "kalamang": "terus",
+    "kalamang_pos": "vi",
+    "english": "go on",
+    "english_pos": "vi"
+  },
+  {
+    "kalamang": "toktok",
+    "kalamang_pos": "vi",
+    "english": "alive",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tolcie",
+    "kalamang_pos": "vi",
+    "english": "be cut",
+    "english_pos": "vp"
+  },
+  {
+    "kalamang": "toras",
+    "kalamang_pos": "vi",
+    "english": "cleared",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tororo",
+    "kalamang_pos": "vi",
+    "english": "opened wide",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "toungtoung",
+    "kalamang_pos": "vi",
+    "english": "bulky",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tuaringgiar",
+    "kalamang_pos": "vi",
+    "english": "old",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "tur",
+    "kalamang_pos": "vi",
+    "english": "fall",
+    "english_pos": "vi"
+  },
+  {
+    "kalamang": "ureren",
+    "kalamang_pos": "vi",
+    "english": "wavy",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "usar",
+    "kalamang_pos": "vi",
+    "english": "stand.up",
+    "english_pos": "vi",
+    "terminal": "stand up"
+  },
+  {
+    "kalamang": "welenggap",
+    "kalamang_pos": "vi",
+    "english": "blue; green",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "yuolyuol",
+    "kalamang_pos": "vi",
+    "english": "shimmering",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "yuorsik",
+    "kalamang_pos": "vi",
+    "english": "straight",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "barotma",
+    "kalamang_pos": "vt",
+    "english": "turn",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "borma",
+    "kalamang_pos": "vt",
+    "english": "open limbs",
+    "english_pos": "vt",
+    "terminal": "open"
+  },
+  {
+    "kalamang": "dorma",
+    "kalamang_pos": "vt",
+    "english": "pull out",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "durma",
+    "kalamang_pos": "vt",
+    "english": "make a hole\\endletter",
+    "english_pos": "vt",
+    "terminal": null
+  },
+  {
+    "kalamang": "gobukbuk",
+    "kalamang_pos": "vt",
+    "english": "bark",
+    "english_pos": "vi"
+  },
+  {
+    "kalamang": "golma",
+    "kalamang_pos": "vt",
+    "english": "wring",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kabara",
+    "kalamang_pos": "vt",
+    "english": "sweep",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kahetma",
+    "kalamang_pos": "vt",
+    "english": "open",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kararma",
+    "kalamang_pos": "vt",
+    "english": "hit",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kasawirma",
+    "kalamang_pos": "vt",
+    "english": "pull",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kasorma",
+    "kalamang_pos": "vt",
+    "english": "grab",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kasotma",
+    "kalamang_pos": "vt",
+    "english": "peel",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kawarma",
+    "kalamang_pos": "vt",
+    "english": "break; fold",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "koecuan",
+    "kalamang_pos": "vt",
+    "english": "cry for",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kokiem",
+    "kalamang_pos": "vt",
+    "english": "run away from",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kokies",
+    "kalamang_pos": "vt",
+    "english": "wrap",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "komisternin",
+    "kalamang_pos": "vt",
+    "english": "untroubled",
+    "english_pos": "adj"
+  },
+  {
+    "kalamang": "kosalir",
+    "kalamang_pos": "vt",
+    "english": "change",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kotarakmang",
+    "kalamang_pos": "vt",
+    "english": "startle",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "kout",
+    "kalamang_pos": "vt",
+    "english": "curse",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "letma",
+    "kalamang_pos": "vt",
+    "english": "cut.branch",
+    "english_pos": "vt",
+    "terminal": "cut"
+  },
+  {
+    "kalamang": "malelin",
+    "kalamang_pos": "vt",
+    "english": "keep still",
+    "english_pos": "vp"
+  },
+  {
+    "kalamang": "manggang",
+    "kalamang_pos": "vt",
+    "english": "hang",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "maraok",
+    "kalamang_pos": "vt",
+    "english": "crush",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "matur",
+    "kalamang_pos": "vt",
+    "english": "drop",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "maulma",
+    "kalamang_pos": "vt",
+    "english": "bend",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "mayilma",
+    "kalamang_pos": "vt",
+    "english": "flip",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "nawarar",
+    "kalamang_pos": "vt",
+    "english": "wake someone up",
+    "english_pos": "vt",
+    "terminal": "wake up"
+  },
+  {
+    "kalamang": "pulma",
+    "kalamang_pos": "vt",
+    "english": "pinch",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "sanggotma",
+    "kalamang_pos": "vt",
+    "english": "break off a branch; pick fruits",
+    "english_pos": "vt",
+    "terminal": "pick"
+  },
+  {
+    "kalamang": "tadorma",
+    "kalamang_pos": "vt",
+    "english": "pull with force",
+    "english_pos": "vt",
+    "terminal": "pull"
+  },
+  {
+    "kalamang": "tangguorma",
+    "kalamang_pos": "vt",
+    "english": "open",
+    "english_pos": "vt"
+  },
+  {
+    "kalamang": "tawotma",
+    "kalamang_pos": "vt",
+    "english": "fold",
+    "english_pos": "vt"
+  }
+]
