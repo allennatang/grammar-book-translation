@@ -1,0 +1,177 @@
+[
+  {
+    "original": "这个水果熟得深红深红的。",
+    "ground_truth": "Aen mak neix ngwh dwk hoengzfwgfwg.",
+    "example_id": "rule-10072e3-test-458ec"
+  },
+  {
+    "original": "笔和作业本都准备好了",
+    "ground_truth": "Bitbit buengjbuengj cungj bwh caez lo.",
+    "example_id": "rule-538a08-test-508b4"
+  },
+  {
+    "original": "是谁拿走了我的书？",
+    "ground_truth": "Bouxlawz aeu gij saw gou bae lo?",
+    "example_id": "rule-22cd19-test-5618a"
+  },
+  {
+    "original": "哭什么哭呢。",
+    "ground_truth": "Daejdaej guhmaz daej ne.",
+    "example_id": "rule-628329-test-0e849"
+  },
+  {
+    "original": "如果累了, 就歇一会儿。",
+    "ground_truth": "Danghnaeuz baeg lo, couh yiebaeg yaepndeu.",
+    "example_id": "rule-64053-test-4c581"
+  },
+  {
+    "original": "把那盆水倒了。",
+    "ground_truth": "Dawz bat raemx de bok bae.",
+    "example_id": "rule-108cd35-test-5dcee"
+  },
+  {
+    "original": "他到过北京。",
+    "ground_truth": "De bae daengz Bwzgingh gvaq.",
+    "example_id": "rule-611ec0-test-138da"
+  },
+  {
+    "original": "她会弹钢琴。",
+    "ground_truth": "De danz gimz baenz.",
+    "example_id": "rule-460832-test-2a948"
+  },
+  {
+    "original": "他头疼着呢。",
+    "ground_truth": "De gyaeuj dot dwk.",
+    "example_id": "rule-411f71-test-02d49"
+  },
+  {
+    "original": "他是我的孩子。",
+    "ground_truth": "De lwg gou.",
+    "example_id": "rule-04128-test-5d485"
+  },
+  {
+    "original": "她笑着看我。",
+    "ground_truth": "De riu dwk yawj gou.",
+    "example_id": "rule-603074-test-67f82"
+  },
+  {
+    "original": "他在我家住了好几个月了。",
+    "ground_truth": "De youq laeng gou youq baenz geij ndwen lo.",
+    "example_id": "rule-39553d-test-3c81d"
+  },
+  {
+    "original": "读了两遍生字。",
+    "ground_truth": "Doeg liux song bienq cihmoq.",
+    "example_id": "rule-603074-test-27c2e"
+  },
+  {
+    "original": "这头牛高高大大的。",
+    "ground_truth": "Duz vaiz neix hung dangqmaz bae.",
+    "example_id": "rule-286e4d-test-06fbd"
+  },
+  {
+    "original": "别趴着写字。",
+    "ground_truth": "Gaej boemz dwk sij saw.",
+    "example_id": "rule-135a62-test-228bd"
+  },
+  {
+    "original": "这件衣服很漂亮，我就买了好几件。",
+    "ground_truth": "Geu buh neix gyaeu lai, gou couh cawx baenz geij diuz.",
+    "example_id": "rule-39553d-test-2c46d"
+  },
+  {
+    "original": "第二年的学生比第一年的多。",
+    "ground_truth": "Gij hagseng bi daihngeih lai gvaq bi daih'it.",
+    "example_id": "rule-44de0c-test-38eb4"
+  },
+  {
+    "original": "这棵小树是死于阳光太强。",
+    "ground_truth": "Go faexlwg neix dai ndit.",
+    "example_id": "rule-1070725-test-1d86e"
+  },
+  {
+    "original": "睡觉之前，我喜欢听歌。",
+    "ground_truth": "Gonq ninz laep, gou haengj dingq go.",
+    "example_id": "rule-479b9a-test-2d5d1"
+  },
+  {
+    "original": "我一到家就给你打电话。",
+    "ground_truth": "Gou baez daengz ranz, couh daj denva hawj mwngz.",
+    "example_id": "rule-31cd57-test-03902"
+  },
+  {
+    "original": "我自己做。",
+    "ground_truth": "Gou gag guh.",
+    "example_id": "rule-954e4e-test-45b28"
+  },
+  {
+    "original": "我睡得腰都疼了。",
+    "ground_truth": "Gou ninz dwk hwet in lo.",
+    "example_id": "rule-10072e3-test-0978c"
+  },
+  {
+    "original": "我看一会儿这本书。",
+    "ground_truth": "Gou yawj bonj saw neix yaep ndeu.",
+    "example_id": "rule-64053-test-148e3"
+  },
+  {
+    "original": "昨晚天气很闷热，以至睡不着。",
+    "ground_truth": "Haemhlwenz mbwn oem dwk ninz mbouj laep.",
+    "example_id": "rule-3411dc-test-32751"
+  },
+  {
+    "original": "上到最高的一层。",
+    "ground_truth": "Hwnj caengz gwnzgwnz bae.",
+    "example_id": "rule-538a08-test-167e0"
+  },
+  {
+    "original": "一张（纸）一字。",
+    "ground_truth": "Mbaw cih.",
+    "example_id": "rule-109b97-test-2c1bb"
+  },
+  {
+    "original": "你等我一会儿。",
+    "ground_truth": "Mwngz deq gou yaep ndeu.",
+    "example_id": "rule-64053-test-3f92f"
+  },
+  {
+    "original": "你想坐着还是站着?",
+    "ground_truth": "Mwngz naengh aeu roxnaeuz ndwn aeu?",
+    "example_id": "rule-43735a-test-316a5"
+  },
+  {
+    "original": "你看报纸了吗？",
+    "ground_truth": "Mwngz yawj bauqceij mbouj caengz?",
+    "example_id": "rule-25b460-test-30c7f"
+  },
+  {
+    "original": "站着说几句话。",
+    "ground_truth": "Ndwn dwk gangj geij coenz vah.",
+    "example_id": "rule-603074-test-0a70c"
+  },
+  {
+    "original": "躺着看书不好。",
+    "ground_truth": "Nin dwk yawj saw mbouj ndei.",
+    "example_id": "rule-603074-test-19dfe"
+  },
+  {
+    "original": "我们一起去上班。",
+    "ground_truth": "Raeuz doxdoengz bae hwnj ban.",
+    "example_id": "rule-511e1f-test-620a1"
+  },
+  {
+    "original": "我们坐着说故事。",
+    "ground_truth": "Raeuz naengh dwk gangj goj.",
+    "example_id": "rule-603074-test-583a6"
+  },
+  {
+    "original": "夏天到了，白天越来越长了。",
+    "ground_truth": "Seizhah daengz lo, doengxngoenz yied daeuj yied raez.",
+    "example_id": "rule-423a6c-test-1a007"
+  },
+  {
+    "original": "这碗饭满满的。",
+    "ground_truth": "Vanj haeux neix rim dangqmaz bae.",
+    "example_id": "rule-286e4d-test-1bc89"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "_comment": "Metadata describing the prepared fine-tuning datasets: source files, split counts, and sampling seeds. This is not training data.",
+  "direction": "ek",
+  "seed": 65,
+  "human_mtob_source": "/home/mila/t/tanga/CODE/grammar-book-translation/data/splits/xlr_mtob/train_full_parallel.json",
+  "translated_mtob_source": "/home/mila/t/tanga/CODE/grammar-book-translation/results/Qwen_Qwen3.8-27B/xlr_mtob/train/ek_rules_cached_n_words=2_n_sentences=2_max=128.json",
+  "human_mtob_original_count": 3298,
+  "validation_count": 330,
+  "human_mtob_train_count": 2968,
+  "human_mtob_half_count": 1484,
+  "translated_mtob_original_count": 3100,
+  "translated_mtob_excluded_validation_sources": 411,
+  "translated_mtob_available_count": 2689,
+  "translated_mtob_half_count": 1345,
+  "combined_half_train_count": 2829,
+  "sampling_seeds": {
+    "validation": 65,
+    "human_mtob_half": 65,
+    "translated_mtob_half": 66
+  }
+}

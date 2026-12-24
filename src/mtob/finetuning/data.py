@@ -28,16 +28,18 @@ def _is_canary(row: dict[str, Any]) -> bool:
 
 def load_parallel_file(path: str | Path, direction: str) -> list[tuple[str, str]]:
     """Load MTOB examples or generic {source,target} translation records."""
-    if direction not in {"ek", "ke"}:
-        raise ValueError("direction must be 'ek' or 'ke'")
+    if direction not in {"ek", "ke", "zh2za"}:
+        raise ValueError("direction must be 'ek', 'ke' or 'zh2za'")
     pairs = []
     for index, row in enumerate(read_json_records(path)):
         if not isinstance(row, dict) or _is_canary(row):
             continue
         if "source" in row and "translation" in row:
             source, target = row["source"], row["translation"]
+        elif "source" in row and "target" in row:
+            source, target = row["source"], row["target"]
         elif "original" in row and "translation" in row:
-            source, target = (row["original"], row["translation"]) if direction == "ek" else (row["translation"], row["original"])
+            source, target = (row["original"], row["translation"]) if direction != "ke" else (row["translation"], row["original"])
         else:
             raise ValueError(f"Record {index} in {path} needs source/target or original/translation")
         if isinstance(source, str) and source.strip() and isinstance(target, str) and target.strip():
@@ -77,6 +79,15 @@ def load_training_pairs(config: dict[str, Any]) -> list[tuple[str, str]]:
 
 
 def _prompt_messages(source: str, direction: str) -> list[dict[str, str]]:
+    if direction == "zh2za":
+        return [
+            {"role": "system", "content": (
+                "You are a professional translation engine. You translate between Chinese and Zhuang.\n"
+                "Provide ONLY the translation. Do not provide explanations, do not analyze the clues, "
+                "and do not include any text other than the translation itself."
+            )},
+            {"role": "user", "content": f"Now write the translation.\nChinese: {source}\nZhuang translation:"},
+        ]
     system_prompt, user_prompt = make_pipeline_prompt(
         source=source,
         wordlist_examples=[],
@@ -120,6 +131,8 @@ def tokenize_pairs(tokenizer, pairs: list[tuple[str, str]], direction: str, max_
     """Create prompt-completion examples and mask prompt tokens from the loss."""
     examples = []
     template_kwargs = {"reasoning_effort": reasoning_effort} if reasoning_effort else {}
+    if direction == "zh2za" and "qwen" in tokenizer.name_or_path.lower():
+        template_kwargs["enable_thinking"] = False
     for source, target in pairs:
         prompt = make_prompt(tokenizer, source, direction, **template_kwargs)
         full = tokenizer.apply_chat_template(

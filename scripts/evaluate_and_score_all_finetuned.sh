@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Evaluate every finalized adapter under results/finetune and score its predictions.
+# Evaluate the twelve new adapters and score their predictions.
 set -o pipefail
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -7,20 +7,28 @@ cd "$repo_root"
 
 source /cvmfs/ai.mila.quebec/apps/x86_64/debian/anaconda/3/etc/profile.d/conda.sh
 conda activate grammar
-export HF_HOME=/home/mila/t/tanga/.cache/huggingface
+export HF_HOME="${HF_HOME:-$HOME/scratch/huggingface}"
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 
 output_dirs=(
-  # results/finetune/qwen38-27b-ek-flores-dev-a100
-  # results/finetune/qwen38-27b-ek-mtob-only-a100
-  # results/finetune/qwen38-27b-ek-half-mtob-half-flores-dev-a100
-  # results/finetune/llama31-8b-ek-flores-dev
-  # results/finetune/llama31-8b-ek-half-mtob-half-flores-dev
-  # results/finetune/llama31-8b-ek-mtob-only
-  # results/finetune/llama31-8b-instruct-ek-flores-dev
-  # results/finetune/llama31-8b-instruct-ek-half-mtob-half-flores-dev
-  # results/finetune/llama31-8b-instruct-ek-mtob-only
+  results/finetune/qwen3-8b-ek-mtob_human_cfg
+  results/finetune/llama31-8b-ek-human-mtob-cfg
+  results/finetune/nllb200-1.3b-ek-human-mtob-cfg
+  results/finetune/qwen3-8b-ek-mtob_human_cfg_flores
+  results/finetune/llama31-8b-ek-human-mtob-cfg-flores
+  results/finetune/nllb200-1.3b-ek-human-mtob-cfg-flores
+  results/finetune/gpt-oss-20b-ek-mtob-half-human-half-translated
+  results/finetune/gpt-oss-20b-ek-human-mtob-only
+  results/finetune/gpt-oss-20b-ek-human-mtob-cfg
+  results/finetune/gpt-oss-20b-ek-human-mtob-cfg-flores
+  results/finetune/gpt-oss-20b-ek-human-mtob-flores
+  results/finetune/gpt-oss-20b-ek-translated-mtob-only
 )
+
+# Explicit adapter directories override the default list for a subset run.
+if (( $# )); then
+  output_dirs=("$@")
+fi
 
 failed=0
 for output_dir in "${output_dirs[@]}"; do
@@ -63,5 +71,7 @@ for output_dir in "${output_dirs[@]}"; do
   fi
 done
 
-python scripts/compile_finetune_evaluation_report.py
+if [[ "${output_dirs[0]}" != results/finetune/zhuang_cv/* ]]; then
+  python scripts/compile_finetune_evaluation_report.py
+fi
 exit "$failed"

@@ -67,8 +67,8 @@ def train(config_path: str | Path) -> None:
     missing = required - config.keys()
     if missing:
         raise ValueError(f"Missing config keys: {', '.join(sorted(missing))}")
-    if config["direction"] != "ek":
-        raise ValueError("This NLLB training script currently supports English-to-Kalamang only")
+    if config["direction"] not in {"ek", "zh2za"}:
+        raise ValueError("This NLLB training script supports ek and zh2za")
 
     tokenizer = AutoTokenizer.from_pretrained(
         config["model_name"],
@@ -104,7 +104,9 @@ def train(config_path: str | Path) -> None:
 
     original_pairs = load_parallel_file(config["train_file"], config["direction"])
     validation_file = config.get("validation_file")
-    if validation_file:
+    if config.get("validation_fraction") == 0 and not validation_file:
+        train_pairs, validation_pairs = original_pairs, []
+    elif validation_file:
         train_pairs = original_pairs
         validation_pairs = load_parallel_file(validation_file, config["direction"])
     else:
@@ -122,7 +124,7 @@ def train(config_path: str | Path) -> None:
         validation_pairs,
         config.get("max_length", 512),
         config.get("max_target_length", 512),
-    )
+    ) if validation_pairs else None
 
     output_dir = config["output_dir"]
     training_args = dict(
@@ -135,9 +137,9 @@ def train(config_path: str | Path) -> None:
         weight_decay=config.get("weight_decay", 0.01),
         logging_steps=config.get("logging_steps", 5),
         save_strategy="epoch",
-        evaluation_strategy="epoch",
-        load_best_model_at_end=True,
-        metric_for_best_model="eval_loss",
+        evaluation_strategy="epoch" if validation_pairs else "no",
+        load_best_model_at_end=bool(validation_pairs),
+        metric_for_best_model="eval_loss" if validation_pairs else None,
         greater_is_better=False,
         save_total_limit=2,
         bf16=torch.cuda.is_available() and torch.cuda.is_bf16_supported(),
@@ -156,8 +158,7 @@ def train(config_path: str | Path) -> None:
         total_updates = updates_per_epoch * config.get("num_train_epochs", 5)
         training_args["warmup_steps"] = round(total_updates * config.get("warmup_ratio", 0.03))
     if "evaluation_strategy" not in supported_args and "eval_strategy" in supported_args:
-        training_args["eval_strategy"] = "epoch"
-        training_args.pop("evaluation_strategy")
+        training_args["eval_strategy"] = training_args.pop("evaluation_strategy")
 
     trainer_args = dict(
         model=model,

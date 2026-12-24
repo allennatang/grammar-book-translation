@@ -41,12 +41,16 @@ def read_config(path: str | Path) -> dict:
     return config
 
 
-def train(config_path: str | Path) -> None:
-    config = read_config(config_path)
-    model_name = config["model_name"]
+def load_causal_tokenizer(model_name: str):
     tokenizer = AutoTokenizer.from_pretrained(model_name)
 
-    ### Llama chat template, ignore for now
+    if tokenizer.chat_template is None and model_name == "meta-llama/Llama-2-7b-hf":
+        # Single system/user turn, with an optional training completion.
+        tokenizer.chat_template = (
+            "{{ bos_token + '[INST] <<SYS>>\\n' + messages[0]['content'] "
+            "+ '\\n<</SYS>>\\n\\n' + messages[1]['content'] + ' [/INST]' }}"
+            "{% if messages|length > 2 %}{{ ' ' + messages[2]['content'] + ' ' + eos_token }}{% endif %}"
+        )
     if tokenizer.chat_template is None and model_name == "meta-llama/Llama-3.1-8B":
         # The base Llama checkpoint has no chat template. Use the native Llama 3
         # message markers so its SFT data matches the format used by Instruct.
@@ -62,6 +66,13 @@ def train(config_path: str | Path) -> None:
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = "right"
+    return tokenizer
+
+
+def train(config_path: str | Path) -> None:
+    config = read_config(config_path)
+    model_name = config["model_name"]
+    tokenizer = load_causal_tokenizer(model_name)
 
     model = AutoModelForCausalLM.from_pretrained(
         model_name,
@@ -83,7 +94,9 @@ def train(config_path: str | Path) -> None:
     # portion of the original corpus. Synthetic examples are training-only.
     original_pairs = load_parallel_file(config["train_file"], config["direction"])
     validation_file = config.get("validation_file")
-    if validation_file:
+    if config.get("validation_fraction") == 0 and not validation_file:
+        train_pairs, validation_pairs = original_pairs, []
+    elif validation_file:
         train_pairs = original_pairs
         validation_pairs = load_parallel_file(validation_file, config["direction"])
     else:
@@ -98,7 +111,9 @@ def train(config_path: str | Path) -> None:
     )
     template_args = {"reasoning_effort": config.get("reasoning_effort")}
     train_data = tokenize_pairs(tokenizer, train_pairs, config["direction"], max_length, **template_args)
-    validation_data = tokenize_pairs(tokenizer, validation_pairs, config["direction"], max_length, **template_args)
+    validation_data = tokenize_pairs(tokenizer, validation_pairs, config["direction"], max_length, **template_args) if validation_pairs else None
+    if config["direction"] == "zh2za" and len(train_data) != len(train_pairs):
+        raise ValueError("Prompt truncation removed Zhuang training examples")
 
     training_args = dict(
         output_dir=config["output_dir"],
@@ -110,9 +125,9 @@ def train(config_path: str | Path) -> None:
         weight_decay=config.get("weight_decay", 0.01),
         logging_steps=config.get("logging_steps", 10),
         save_strategy="epoch",
-        evaluation_strategy="epoch",
-        load_best_model_at_end=True,
-        metric_for_best_model="eval_loss",
+        evaluation_strategy="epoch" if validation_pairs else "no",
+        load_best_model_at_end=bool(validation_pairs),
+        metric_for_best_model="eval_loss" if validation_pairs else None,
         greater_is_better=False,
         save_total_limit=2,
         bf16=torch.cuda.is_available() and torch.cuda.is_bf16_supported(),
@@ -121,6 +136,8 @@ def train(config_path: str | Path) -> None:
         seed=config.get("seed", 65),
         data_seed=config.get("seed", 65),
     )
+    if config.get("gradient_checkpointing"):
+        training_args.update(gradient_checkpointing=True, gradient_checkpointing_kwargs={"use_reentrant": False})
     supported_args = inspect.signature(TrainingArguments.__init__).parameters
     if "warmup_ratio" in supported_args:
         training_args["warmup_ratio"] = config.get("warmup_ratio", 0.03)
@@ -131,8 +148,7 @@ def train(config_path: str | Path) -> None:
         total_updates = updates_per_epoch * config.get("num_train_epochs", 3)
         training_args["warmup_steps"] = round(total_updates * config.get("warmup_ratio", 0.03))
     if "evaluation_strategy" not in supported_args and "eval_strategy" in supported_args:
-        training_args["eval_strategy"] = "epoch"
-        training_args.pop("evaluation_strategy")
+        training_args["eval_strategy"] = training_args.pop("evaluation_strategy")
     args = TrainingArguments(**training_args)
     trainer_args = dict(
         model=model,

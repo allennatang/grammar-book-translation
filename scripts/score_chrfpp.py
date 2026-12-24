@@ -3,6 +3,7 @@
 
 import argparse
 import json
+from uuid import uuid4
 from pathlib import Path
 
 import evaluate
@@ -17,7 +18,7 @@ def main() -> None:
     rows = json.loads(args.predictions.read_text(encoding="utf-8"))
     if not rows or not all("translation" in row and "ground_truth" in row for row in rows):
         raise ValueError("Prediction file must contain translation and ground_truth for every row")
-    metric = evaluate.load("chrf")
+    metric = evaluate.load("chrf", experiment_id=uuid4().hex)
     score = metric.compute(
         predictions=[row["translation"] for row in rows],
         references=[[row["ground_truth"]] for row in rows],
