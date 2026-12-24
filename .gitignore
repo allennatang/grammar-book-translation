@@ -146,6 +146,7 @@ explore/.chroma
 _repos
 
 # Fine-tuning artifacts
+results
 /results/finetune/**
 !/results/finetune/*/
 !/results/finetune/*/chrfpp_metrics.json

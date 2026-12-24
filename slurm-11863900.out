@@ -1,0 +1,164 @@
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Mon Nov 23 20:20:15 2026
+Driver Version                                         : 580.159.03
+CUDA Version                                           : 13.0
+
+Attached GPUs                                          : 2
+GPU 00000000:4A:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 2976160
+            GPU Utilization                            : 1 %
+            Memory Utilization                         : 0 %
+            Max memory usage                           : 33124 MiB
+            Time                                       : 102572 ms
+            Is Running                                 : 0
+        Process ID                                     : 2976483
+            GPU Utilization                            : 45 %
+            Memory Utilization                         : 31 %
+            Max memory usage                           : 39810 MiB
+            Time                                       : 245340 ms
+            Is Running                                 : 0
+        Process ID                                     : 2976738
+            GPU Utilization                            : 47 %
+            Memory Utilization                         : 30 %
+            Max memory usage                           : 45640 MiB
+            Time                                       : 479952 ms
+            Is Running                                 : 0
+        Process ID                                     : 2978745
+            GPU Utilization                            : 45 %
+            Memory Utilization                         : 29 %
+            Max memory usage                           : 45658 MiB
+            Time                                       : 130273 ms
+            Is Running                                 : 0
+        Process ID                                     : 2979102
+            GPU Utilization                            : 48 %
+            Memory Utilization                         : 30 %
+            Max memory usage                           : 45468 MiB
+            Time                                       : 660151 ms
+            Is Running                                 : 0
+        Process ID                                     : 2979821
+            GPU Utilization                            : 46 %
+            Memory Utilization                         : 33 %
+            Max memory usage                           : 37558 MiB
+            Time                                       : 284507 ms
+            Is Running                                 : 0
+        Process ID                                     : 2981117
+            GPU Utilization                            : 42 %
+            Memory Utilization                         : 33 %
+            Max memory usage                           : 30610 MiB
+            Time                                       : 109708 ms
+            Is Running                                 : 0
+        Process ID                                     : 2981684
+            GPU Utilization                            : 41 %
+            Memory Utilization                         : 40 %
+            Max memory usage                           : 26548 MiB
+            Time                                       : 114811 ms
+            Is Running                                 : 0
+        Process ID                                     : 2982966
+            GPU Utilization                            : 11 %
+            Memory Utilization                         : 1 %
+            Max memory usage                           : 43670 MiB
+            Time                                       : 13514 ms
+            Is Running                                 : 0
+        Process ID                                     : 2983047
+            GPU Utilization                            : 8 %
+            Memory Utilization                         : 0 %
+            Max memory usage                           : 30420 MiB
+            Time                                       : 13407 ms
+            Is Running                                 : 0
+
+GPU 00000000:61:00.0
+    Accounting Mode                                    : Enabled
+    Accounting Mode Buffer Size                        : 4000
+    Accounted Processes
+        Process ID                                     : 2976160
+            GPU Utilization                            : 1 %
+            Memory Utilization                         : 0 %
+            Max memory usage                           : 26392 MiB
+            Time                                       : 102536 ms
+            Is Running                                 : 0
+        Process ID                                     : 2976483
+            GPU Utilization                            : 46 %
+            Memory Utilization                         : 32 %
+            Max memory usage                           : 39732 MiB
+            Time                                       : 245301 ms
+            Is Running                                 : 0
+        Process ID                                     : 2976738
+            GPU Utilization                            : 46 %
+            Memory Utilization                         : 30 %
+            Max memory usage                           : 44820 MiB
+            Time                                       : 479914 ms
+            Is Running                                 : 0
+        Process ID                                     : 2978745
+            GPU Utilization                            : 35 %
+            Memory Utilization                         : 21 %
+            Max memory usage                           : 45118 MiB
+            Time                                       : 130234 ms
+            Is Running                                 : 0
+        Process ID                                     : 2979102
+            GPU Utilization                            : 48 %
+            Memory Utilization                         : 31 %
+            Max memory usage                           : 45120 MiB
+            Time                                       : 660110 ms
+            Is Running                                 : 0
+        Process ID                                     : 2979821
+            GPU Utilization                            : 47 %
+            Memory Utilization                         : 34 %
+            Max memory usage                           : 37540 MiB
+            Time                                       : 284470 ms
+            Is Running                                 : 0
+        Process ID                                     : 2981117
+            GPU Utilization                            : 44 %
+            Memory Utilization                         : 35 %
+            Max memory usage                           : 30624 MiB
+            Time                                       : 109674 ms
+            Is Running                                 : 0
+        Process ID                                     : 2981684
+            GPU Utilization                            : 44 %
+            Memory Utilization                         : 44 %
+            Max memory usage                           : 26544 MiB
+            Time                                       : 114777 ms
+            Is Running                                 : 0
+        Process ID                                     : 2982966
+            GPU Utilization                            : 8 %
+            Memory Utilization                         : 0 %
+            Max memory usage                           : 28616 MiB
+            Time                                       : 13476 ms
+            Is Running                                 : 0
+        Process ID                                     : 2983047
+            GPU Utilization                            : 8 %
+            Memory Utilization                         : 0 %
+            Max memory usage                           : 26170 MiB
+            Time                                       : 13373 ms
+            Is Running                                 : 0
+
+Mon Nov 23 20:20:15 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.03             Driver Version: 580.159.03     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40S                    On  |   00000000:4A:00.0 Off |                    0 |
+| N/A   28C    P8             35W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA L40S                    On  |   00000000:61:00.0 Off |                    0 |
+| N/A   30C    P8             35W /  325W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

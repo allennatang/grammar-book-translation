@@ -470,13 +470,13 @@ if args.use_reference_book_passages:
 
 # Direction
 if args.direction == 'ke':
-    few_shot_prompt_template_prefix = """Kalamang is a language spoken on the Karas Islands in West Papua. Translate the following sentence from Kalamang to English: {source}"""
+    few_shot_prompt_template_prefix = """Kalamang is a minority language spoken on the Karas Islands in West Papua. Translate the following sentence from Kalamang to English: {source}"""
     few_shot_prompt_template_suffix = dedent("""
         Now write the translation.
         Kalamang: {source}
         English translation:""")
 else:
-    few_shot_prompt_template_prefix = """Kalamang is a language spoken on the Karas Islands in West Papua. Translate the following sentence from English to Kalamang: {source}"""
+    few_shot_prompt_template_prefix = """Kalamang is a minority language spoken on the Karas Islands in West Papua. Translate the following sentence from English to Kalamang: {source}"""
     few_shot_prompt_template_suffix = dedent("""
         Now write the translation.
         English: {source}

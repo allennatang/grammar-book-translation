@@ -14,7 +14,7 @@ TEMPLATES = {
           Kalamang sentence: {translation}
           English translation: {original}"""),
         "prefix": dedent("""
-          You are a professional translation engine. You translate between Kalamang and English.
+          Kalamang is a minority language spoken on the Karas Islands in West Papua. You are a professional translation engine. You translate between Kalamang and English.
           Provide ONLY the translation. Do not provide explanations, do not analyze the clues, and do not include any text other than the translation itself.
 
           Translate the following sentence from Kalamang to English: {source}"""),
@@ -35,21 +35,8 @@ TEMPLATES = {
           English sentence: {original}
           Kalamang translation: {translation}"""),
         "prefix": dedent("""
-          You are a professional translation engine. You translate between English and Kalamang.
+          Kalamang is a minority language spoken on the Karas Islands in West Papua. You are a professional translation engine. You translate between English and Kalamang.
           Provide ONLY the translation. Do not provide explanations, do not analyze the clues, and do not include any text other than the translation itself.
-
-          Examples:
-          English: What are you doing?
-          Kalamang translation: Ka nebara bonasausau reba?
-
-          English: Nabil's mother is talking to me but she's turning her back to me..
-          Kalamang translation: Nabil emun anbon garung ba ma anat kosilep.
-
-          English: We break off the tips.
-          Kalamang translation: Pi timunat kowarman.
-
-          English: This ankle is swollen.
-          Kalamang translation: Korkasir yua me rua.
 
           Translate the following sentence from English to Kalamang: {source}"""),
         "suffix": dedent("""

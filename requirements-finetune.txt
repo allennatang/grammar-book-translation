@@ -1,4 +1,0 @@
-# Install in the mtob environment after installing its PyTorch build.
-pyyaml
-peft
-accelerate
