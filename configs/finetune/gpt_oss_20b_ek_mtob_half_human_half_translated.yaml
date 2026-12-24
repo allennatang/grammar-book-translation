@@ -1,0 +1,23 @@
+model_name: openai/gpt-oss-20b
+direction: ek
+reasoning_effort: low
+train_file: data/finetune/human_mtob_half_translated_mtob_half_seed65.json
+validation_file: data/finetune/human_mtob_validation_seed65.json
+test_file: data/splits/test_examples_ek.json
+output_dir: results/finetune/gpt-oss-20b-ek-mtob-half-human-half-translated
+max_length: 512
+num_train_epochs: 5
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 0.0002
+warmup_ratio: 0.03
+weight_decay: 0.01
+use_lora: true
+target_modules: [q_proj, k_proj, v_proj, o_proj]
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+logging_steps: 5
+seed: 65
+resume_from_checkpoint: true

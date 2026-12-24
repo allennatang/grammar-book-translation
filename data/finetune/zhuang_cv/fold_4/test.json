@@ -1,0 +1,177 @@
+[
+  {
+    "original": "这个是我的。",
+    "ground_truth": "Aen neix aen gou.",
+    "example_id": "rule-7f633-test-0a650"
+  },
+  {
+    "original": "桌子上的书是我的。",
+    "ground_truth": "Bonj saw gwnz daiz bonj gou.",
+    "example_id": "rule-7f633-test-2d213"
+  },
+  {
+    "original": "跑什么跑呢。",
+    "ground_truth": "Buetbuet guhmaz buet ne.",
+    "example_id": "rule-628329-test-2bdca"
+  },
+  {
+    "original": "”等我先拿好碗和筷子。",
+    "ground_truth": "Daengj gou aeu vanj aeu dawh gonq.",
+    "example_id": "rule-19c213-test-0103a"
+  },
+  {
+    "original": "把那个碗洗了。",
+    "ground_truth": "Dawz aen vanj de swiq bae.",
+    "example_id": "rule-108cd35-test-4149d"
+  },
+  {
+    "original": "把这本书撕了。",
+    "ground_truth": "Dawz bonjsaw neix sik bae.",
+    "example_id": "rule-108cd35-test-09e2a"
+  },
+  {
+    "original": "他一进教室，同学们就笑了。",
+    "ground_truth": "De baez haeuj gyausiz, gyoengq doengzhag couh riu lo.",
+    "example_id": "rule-31cd57-test-181b6"
+  },
+  {
+    "original": "他是我的父亲。",
+    "ground_truth": "De daxboh gou.",
+    "example_id": "rule-04128-test-0eb5b"
+  },
+  {
+    "original": "他喜欢躺着看书。",
+    "ground_truth": "De haengj ninz dwk yawj saw.",
+    "example_id": "rule-411f71-test-251a3"
+  },
+  {
+    "original": "他不是我的父亲。",
+    "ground_truth": "De mbouj dwg daxboh gou.",
+    "example_id": "rule-04128-test-12781"
+  },
+  {
+    "original": "他比我高。",
+    "ground_truth": "De sang gvaq gou.",
+    "example_id": "rule-44de0c-test-65e7b"
+  },
+  {
+    "original": "他会游泳。",
+    "ground_truth": "De youzyungj baenz.",
+    "example_id": "rule-460832-test-05243"
+  },
+  {
+    "original": "这双鞋子大了一点儿。",
+    "ground_truth": "Doiq haiz neix hung bae di.",
+    "example_id": "rule-37c954-test-1ac8e"
+  },
+  {
+    "original": "鸡“扑”地挣扎了一下。",
+    "ground_truth": "Duzgaeq cak dwk byux .",
+    "example_id": "rule-106163d-test-357aa"
+  },
+  {
+    "original": "只有他在。",
+    "ground_truth": "Gag de youq.",
+    "example_id": "rule-954e4e-test-1a051"
+  },
+  {
+    "original": "今天的饭菜比昨天的好吃。",
+    "ground_truth": "Gij byaek ngoenzneix feihgwn gvaq gij ngoenzlwenz.",
+    "example_id": "rule-44de0c-test-43bfd"
+  },
+  {
+    "original": "你买的水果多少钱一斤？",
+    "ground_truth": "Gij mak neix mwngz cawx geijlai ngaenz gaen?",
+    "example_id": "rule-32b471-test-3780f"
+  },
+  {
+    "original": "树“哒” 地一声断了。",
+    "ground_truth": "Gofaex raek dwk hat.",
+    "example_id": "rule-106163d-test-1e5c2"
+  },
+  {
+    "original": "演出之前，我们要打扮一下。",
+    "ground_truth": "Gonq yenjcuz raeuz yaek cangndang saekyaep.",
+    "example_id": "rule-479b9a-test-16333"
+  },
+  {
+    "original": "我一件衣服也没有。",
+    "ground_truth": "Gou buhbuh mbouj miz saek diuz.",
+    "example_id": "rule-538a08-test-2ffec"
+  },
+  {
+    "original": "我会说壮语。",
+    "ground_truth": "Gou gangj Vahcuengh baenz.",
+    "example_id": "rule-460832-test-1eea2"
+  },
+  {
+    "original": "我先拿水来洒一洒。",
+    "ground_truth": "Gou sien aeu raemx ma saj gonq.",
+    "example_id": "rule-33b87f-test-21475"
+  },
+  {
+    "original": "一坑一棵。",
+    "ground_truth": "Gumz go.",
+    "example_id": "rule-109b97-test-12bc1"
+  },
+  {
+    "original": "进最里头去。",
+    "ground_truth": "Haeuj ndawndaw bae.",
+    "example_id": "rule-15cee2-test-10fed"
+  },
+  {
+    "original": "到最高一层去。",
+    "ground_truth": "Hwnj gwnzgwnz bae.",
+    "example_id": "rule-15cee2-test-0422c"
+  },
+  {
+    "original": "（笼子里）不是鸡就是鸭。",
+    "ground_truth": "Mbouj bit cix gaeq.",
+    "example_id": "rule-584a2b-test-0a2e7"
+  },
+  {
+    "original": "你自己去。",
+    "ground_truth": "Mwngz gag bae.",
+    "example_id": "rule-954e4e-test-387cb"
+  },
+  {
+    "original": "你坐着。",
+    "ground_truth": "Mwngz naengh dwk.",
+    "example_id": "rule-411f71-test-12b47"
+  },
+  {
+    "original": "他的影子好长好长。",
+    "ground_truth": "Ndaek duzngaeuz de raez raixcaix.",
+    "example_id": "rule-219b0d-test-35573"
+  },
+  {
+    "original": "这是头发。",
+    "ground_truth": "Neix bwn'gyaeu.",
+    "example_id": "rule-04128-test-6305a"
+  },
+  {
+    "original": "我们先去吃饭。",
+    "ground_truth": "Raeuz bae gwn haeux gonq.",
+    "example_id": "rule-19c213-test-1e0f2"
+  },
+  {
+    "original": "我们一起去上学。",
+    "ground_truth": "Raeuz doxgaen bae hwnj hag.",
+    "example_id": "rule-511e1f-test-4ecf2"
+  },
+  {
+    "original": "我们站得腿都发麻了。",
+    "ground_truth": "Raeuz ndwn dwk ga maz lo.",
+    "example_id": "rule-3411dc-test-064a0"
+  },
+  {
+    "original": "小张吹笛子比我吹得更好。",
+    "ground_truth": "Siujcangh boq dig ak gvaq gou.",
+    "example_id": "rule-44de0c-test-066da"
+  },
+  {
+    "original": "要每人给几个？",
+    "ground_truth": "Yaek hawj boux geij aen?",
+    "example_id": "rule-3525b8-test-070d2"
+  }
+]

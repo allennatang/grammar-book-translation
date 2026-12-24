@@ -1,0 +1,562 @@
+[
+  {
+    "source": "那辆车陷于泥潭。",
+    "target": "Aen ci de loemq boengz."
+  },
+  {
+    "source": "去医院走着好还是坐车去好？",
+    "target": "Gij cingz henz cawj aeu bae aeu?"
+  },
+  {
+    "source": "一人吃一碗。",
+    "target": "Boux gwn vanj."
+  },
+  {
+    "source": "走着去就行了。",
+    "target": "Byaij aeu ndaej lo."
+  },
+  {
+    "source": "到睡觉时间了吗？",
+    "target": "Daengz seizgan ninz mbouj caengz?"
+  },
+  {
+    "source": "把帽子脱掉。",
+    "target": "Dawz goux ndeu gaez."
+  },
+  {
+    "source": "我妈是乡下人。",
+    "target": "Gou mwngz dwg vunz cih."
+  },
+  {
+    "source": "他来晚了整整半个小时。",
+    "target": "De daeuj nguh baenz buenq diemjcung."
+  },
+  {
+    "source": "他昨晚自己睡的。",
+    "target": "De gag ninz haemhlwenz."
+  },
+  {
+    "source": "他疼得流了眼泪。",
+    "target": "De gyaeuj dot dwk lwenz."
+  },
+  {
+    "source": "他躺着看书。",
+    "target": "De ninz dwk yawj saw."
+  },
+  {
+    "source": "他是湖南人。",
+    "target": "De vunz Huznamz."
+  },
+  {
+    "source": "这件衣服长了一点儿。",
+    "target": "Diuz buh neix raez bae di."
+  },
+  {
+    "source": "这只狗因癣而掉光了毛。",
+    "target": "Duz ma neix ndoq gyak."
+  },
+  {
+    "source": "这间比那间大。",
+    "target": "Ranz neix daeq gvaq ranz nae."
+  },
+  {
+    "source": "只有你没来。",
+    "target": "Gag ma miz dae."
+  },
+  {
+    "source": "这些小鸡多少钱一只？",
+    "target": "Gij gaeqlwg neix geijlai ngaenz gaen?"
+  },
+  {
+    "source": "这些书多少钱一本？",
+    "target": "Gij saw neix geijlai ngaenz bonj?"
+  },
+  {
+    "source": "你的笔在桌子上不是吗？",
+    "target": "gij bih mwngz youq gwnz daiz mbouj dwg ha?"
+  },
+  {
+    "source": "我先去教室。",
+    "target": "Gou bae gyoengq sien gonq."
+  },
+  {
+    "source": "我对他的帮助少了一点儿。",
+    "target": "Gij bouz gangz ndaej bae di."
+  },
+  {
+    "source": "我回家了啊。",
+    "target": "Gou ma ranz lo nw."
+  },
+  {
+    "source": "我教过他壮文。",
+    "target": "Gou daengq de zaux gvaq."
+  },
+  {
+    "source": "桌子上有些什么书？",
+    "target": "Gij miz mbwnz mbangj?"
+  },
+  {
+    "source": "让她先讲一讲。",
+    "target": "Hawj de sien gangj gonq."
+  },
+  {
+    "source": "下课以后，我们要去打篮球。",
+    "target": "Laeng daengxue raeuz yaek dwk lamzgiuz."
+  },
+  {
+    "source": "不是柜子就是箱子。",
+    "target": "Mbouj gvih cix loengx."
+  },
+  {
+    "source": "你昨晚来我家喝酒了不是吗？",
+    "target": "Mwngz haemhlwenz daeuj laeng gou gwn laeuj mbouj dwg ha?"
+  },
+  {
+    "source": "你先去吃饭。",
+    "target": "Mwngz sien bae gwn haeux gonq."
+  },
+  {
+    "source": "家里什么油盐都没有",
+    "target": "Ndaw ranz mbouj you mbouj lam."
+  },
+  {
+    "source": "今天下雨，以至道路很湿滑。",
+    "target": "Ngoenzneix fwn doek dwk roen myagmyadmyad."
+  },
+  {
+    "source": "我们一说话，他就让我们站起来。",
+    "target": "Raeuz baez gangjvah, de couh hawj raeuz ndwn hwnj daeuj."
+  },
+  {
+    "source": "我们今早有一堂课。",
+    "target": "gyoengq gou haeutneix it banz."
+  },
+  {
+    "source": "没有田地。",
+    "target": "mbouj cih"
+  },
+  {
+    "source": "你们自己去看吧！",
+    "target": "Mwngz gag bae cingz."
+  },
+  {
+    "source": "火车开得越来越快。",
+    "target": "Aen hojceh hai yied daeuj yied vaiq."
+  },
+  {
+    "source": "鸡鸭都没有。",
+    "target": "Bit mbouj gaeq."
+  },
+  {
+    "source": "一人一碗。",
+    "target": "Boux vanj."
+  },
+  {
+    "source": "每种买两支。",
+    "target": "Cawx cungj song gonj."
+  },
+  {
+    "source": "妹妹哭着讲给我听。",
+    "target": "Dahnuengx daej dwk lwnh gou nyi."
+  },
+  {
+    "source": "把蚊帐洗干净了。",
+    "target": "Dawz baez miz de saeg ndaej seuq bae."
+  },
+  {
+    "source": "他比我强。",
+    "target": "De sam gvaq gou."
+  },
+  {
+    "source": "他从小就学习好。",
+    "target": "De ciet ndaej daeuj cing."
+  },
+  {
+    "source": "他吃了一碗饭。",
+    "target": "De gwn vanj haeux ndeu."
+  },
+  {
+    "source": "他摸着了一条大鱼。",
+    "target": "De gvaq yawj ndaej it gyaeuj."
+  },
+  {
+    "source": "他忙得团团转。",
+    "target": "De nyaengq dwk baenqloenxloenx."
+  },
+  {
+    "source": "他在凳子上睡着。",
+    "target": "Gag youq daenq dwk."
+  },
+  {
+    "source": "这条街道长长的。",
+    "target": "Dawz neix dwk laengq laengq bae."
+  },
+  {
+    "source": "一只（有）二两重。",
+    "target": "Duz song liengx naek."
+  },
+  {
+    "source": "这个房间窄了一点儿。",
+    "target": "Fungh ranz neix gaeb bae di."
+  },
+  {
+    "source": "以前这头牛掉下过悬崖。",
+    "target": "Neix duz vaiz ndeu daeuz dox bae gvaq."
+  },
+  {
+    "source": "这大米是煮着好还是蒸着好？",
+    "target": "Gij haeux neix cawj aeu roxnaeuz naengj aeu?"
+  },
+  {
+    "source": "这棵树高高的。",
+    "target": "Go faex neix sang raixcaix bae."
+  },
+  {
+    "source": "上课之前也可以读。",
+    "target": "Gonq roengz dangz, maz cih dwg yaez."
+  },
+  {
+    "source": "我去过他家。",
+    "target": "Gou bae laeng de gvaq."
+  },
+  {
+    "source": "我自己去吃饭。",
+    "target": "Ngouz gag bae gwn haeux."
+  },
+  {
+    "source": "我不是王刚。",
+    "target": "Gou mbouj dwg Vang Gang."
+  },
+  {
+    "source": "我看过这本书。",
+    "target": "Gou yawj gvaq saw neix."
+  },
+  {
+    "source": "人们在那里排着队。",
+    "target": "Gyoengqvunz youq gizhaenx baizdoih dwk."
+  },
+  {
+    "source": "喊什么喊呢。",
+    "target": "Hemqhemq guhmaz hemq ne."
+  },
+  {
+    "source": "老师站着说道。",
+    "target": "Lauxsae ndwn dwk gangj."
+  },
+  {
+    "source": "你一叫，我就知道是你了。",
+    "target": "Mwngz baez heuh, gou couh rox dwg mwngz lo."
+  },
+  {
+    "source": "你闭着眼睛，别动。",
+    "target": "Mwngz laep da dwk, gaej doengh."
+  },
+  {
+    "source": "你要买些什么？",
+    "target": "Mwngz yaek cawx maz mbangj?"
+  },
+  {
+    "source": "地里种些什么作物？",
+    "target": "Ndaw reih ndaem doenghgo maz mbangj?"
+  },
+  {
+    "source": "今天比昨天热。",
+    "target": "Ngoenzneix hwngq gvaq ngoenzlwenz."
+  },
+  {
+    "source": "我们一起吃午饭。",
+    "target": "gyoengq gou doxdoengz haeux siangz"
+  },
+  {
+    "source": "我们坐着等候你。",
+    "target": "gyoengq gou naengh dwk caiz mwngz"
+  },
+  {
+    "source": "无论风雨我都去。",
+    "target": "Gyaez faeng gaez yiz, gou bae."
+  },
+  {
+    "source": "水牛黄牛都没有。",
+    "target": "Vaiz mbouj cwz."
+  },
+  {
+    "source": "这个水果熟得深红深红的。",
+    "target": "Go mwngz neix dwk hoengzfwgfwg."
+  },
+  {
+    "source": "笔和作业本都准备好了",
+    "target": "Bitbit buengjbuengj cungj bwh caez lo."
+  },
+  {
+    "source": "是谁拿走了我的书？",
+    "target": "Bouxlawz aeu gij saw gou bae lo?"
+  },
+  {
+    "source": "哭什么哭呢。",
+    "target": "Hwihwih guhmaz hwi ne."
+  },
+  {
+    "source": "如果累了, 就歇一会儿。",
+    "target": "Danghnaeuz baeg lo, couh yiebaeg yaepndeu."
+  },
+  {
+    "source": "把那盆水倒了。",
+    "target": "Dawz aen miz de daengz."
+  },
+  {
+    "source": "他到过北京。",
+    "target": "De bae daengz Bwzgingh gvaq."
+  },
+  {
+    "source": "她会弹钢琴。",
+    "target": "De danz gimz baenz."
+  },
+  {
+    "source": "他头疼着呢。",
+    "target": "De gyaeuj dot dwk."
+  },
+  {
+    "source": "他是我的孩子。",
+    "target": "De gyoengq lwgnyez gou."
+  },
+  {
+    "source": "她笑着看我。",
+    "target": "De riu dwk yawj gou."
+  },
+  {
+    "source": "他在我家住了好几个月了。",
+    "target": "De dwk gou ranz baenz saek ndwen."
+  },
+  {
+    "source": "读了两遍生字。",
+    "target": "Doeg liux song bienq cihmoq."
+  },
+  {
+    "source": "这头牛高高大大的。",
+    "target": "Ndaek duz vaiz ndeu go faex neix sang raixcaix bae."
+  },
+  {
+    "source": "别趴着写字。",
+    "target": "Mbjouq ndaej dwk cihsaw."
+  },
+  {
+    "source": "这件衣服很漂亮，我就买了好几件。",
+    "target": "Geu buh neix gyaeu lai, gou couh cawx baenz geij diuz."
+  },
+  {
+    "source": "第二年的学生比第一年的多。",
+    "target": "Gyoengq boux samj daih co gvaq gyoengq boux samj daih it."
+  },
+  {
+    "source": "这棵小树是死于阳光太强。",
+    "target": "Go sae neix dai nyungz haeux caeuq."
+  },
+  {
+    "source": "睡觉之前，我喜欢听歌。",
+    "target": "Gonq haeuj liux ranz, gyoengq gou haengj dwg ndaeuj."
+  },
+  {
+    "source": "我一到家就给你打电话。",
+    "target": "Gou bae ranz couh goh dwg gyoq."
+  },
+  {
+    "source": "我自己做。",
+    "target": "Gou gag guh."
+  },
+  {
+    "source": "我睡得腰都疼了。",
+    "target": "Gou ninz dwk hwet in lo."
+  },
+  {
+    "source": "我看一会儿这本书。",
+    "target": "Gou yawj bonj saw neix yaep ndeu."
+  },
+  {
+    "source": "昨晚天气很闷热，以至睡不着。",
+    "target": "Haemhlwenz mbwn oem dwk ninz mbouj laep."
+  },
+  {
+    "source": "上到最高的一层。",
+    "target": "Hwnj gwnzgwnz bae."
+  },
+  {
+    "source": "一张（纸）一字。",
+    "target": "Mbaw cih."
+  },
+  {
+    "source": "你等我一会儿。",
+    "target": "Mwngz deq gou yaep ndeu."
+  },
+  {
+    "source": "你想坐着还是站着?",
+    "target": "Mwngz naengh aeu roxnaeuz ndwn aeu?"
+  },
+  {
+    "source": "你看报纸了吗？",
+    "target": "Mwngz yawj bauqceij mbouj caengz?"
+  },
+  {
+    "source": "站着说几句话。",
+    "target": "Ndwn dwk gangj geij coenz vah."
+  },
+  {
+    "source": "躺着看书不好。",
+    "target": "Ninz dwk yawj saw maz baenz."
+  },
+  {
+    "source": "我们一起去上班。",
+    "target": "Raeuz doxdoengz bae hwnj ban."
+  },
+  {
+    "source": "我们坐着说故事。",
+    "target": "Raeuz naengh dwk caeu."
+  },
+  {
+    "source": "夏天到了，白天越来越长了。",
+    "target": "Seizhah daengz lo, doengxngoenz yied daeuj yied raez."
+  },
+  {
+    "source": "这碗饭满满的。",
+    "target": "haeux neix mbouj mbouj dwk mbouj"
+  },
+  {
+    "source": "在我们班他最会打篮球。",
+    "target": "Gyaoq gou banz, gij daengz lamzgiuz baenz."
+  },
+  {
+    "source": "一人一个。",
+    "target": "boux goux"
+  },
+  {
+    "source": "什么菜或肉都没有。",
+    "target": "Byaek mbouj noh."
+  },
+  {
+    "source": "等我一会儿。",
+    "target": "Daengj gou yaep ndeu."
+  },
+  {
+    "source": "把门关好。",
+    "target": "Dawz aenmenz doek bae."
+  },
+  {
+    "source": "把那件衣服穿了。",
+    "target": "Dawz diuz buh de daenj lo."
+  },
+  {
+    "source": "他先来我家玩。",
+    "target": "De sien daemq gij gou gij daemq gonq"
+  },
+  {
+    "source": "他被打得哇哇哭。",
+    "target": "De deng dub dwk daejngaxngax."
+  },
+  {
+    "source": "他“乓” 地一声关上门。",
+    "target": "Gyaej gaeq dwk baengz."
+  },
+  {
+    "source": "他昨天就来了不是吗？",
+    "target": "De ngoenzlwenz cix daeuj lo mbouj dwg ha?"
+  },
+  {
+    "source": "他现在什么菜都能吃了。",
+    "target": "De seizneix byaekbyaek nohnoh cungj gwn ndaej."
+  },
+  {
+    "source": "听说过这件事。",
+    "target": "Dingq gienh saeh neix gvaq."
+  },
+  {
+    "source": "这只小鸡死于被蚊子叮咬。",
+    "target": "duz gaeqlwg neix dai ndit bi haeq cih."
+  },
+  {
+    "source": "鸟儿“扑”地一声飞了。",
+    "target": "Duzroeg mbin dwk byux."
+  },
+  {
+    "source": "只有我去。",
+    "target": "Gag gou daeuj."
+  },
+  {
+    "source": "放在桌子上的东西。",
+    "target": "Gij doxgaiq cuengq youq gwnz daiz."
+  },
+  {
+    "source": "这些字用打字还是手写?",
+    "target": "Gij cih neix aeu cih ndwn aeu?"
+  },
+  {
+    "source": "那支笔是他的。",
+    "target": "Gonj neiq dwg de."
+  },
+  {
+    "source": "我去嘱咐过他。",
+    "target": "Gou gungq de gvaq."
+  },
+  {
+    "source": "我买了一本书。",
+    "target": "Gou miz bonj saw ndeu."
+  },
+  {
+    "source": "我向他借了本书啊。",
+    "target": "Gou laeng de ciq bonjsaw ndeu nw."
+  },
+  {
+    "source": "我先睡一会儿。",
+    "target": "Gou sien caengz yaep ndeu gonq"
+  },
+  {
+    "source": "吃了一碗稀饭。",
+    "target": "gwn vanj haeux ndeu"
+  },
+  {
+    "source": "先让他坐下啊。",
+    "target": "Hawj de naengh gonq nw."
+  },
+  {
+    "source": "晚饭之后，我们喜欢去散步。",
+    "target": "Laeng ziz, gyoengq gou haengj bae cingq."
+  },
+  {
+    "source": "（家里）不是父亲就是母亲。",
+    "target": "Mbouj boh cix meh."
+  },
+  {
+    "source": "你一餐吃几碗？",
+    "target": "Ngih hawz gwn it vanj mbangj."
+  },
+  {
+    "source": "你知道他来了吗？",
+    "target": "Mwngz daeuj mbouj daeuj mwngz gwnz?"
+  },
+  {
+    "source": "家里来些什么人？",
+    "target": "Gvaemz laenz maz boux mbangj?"
+  },
+  {
+    "source": "这是汗毛。",
+    "target": "Neix bwn'gyaeu."
+  },
+  {
+    "source": "我们全班都去老师家玩了。",
+    "target": "Raeuz baenz aenban cungj bae laeng lauxsae guhcaemz lo."
+  },
+  {
+    "source": "我们自己去吃饭。",
+    "target": "gyoengq gou gag bae gwn haeux"
+  },
+  {
+    "source": "我们越走就越靠近他家了。",
+    "target": "gyoengq gou yied bae yied gvaq de gvaq liux."
+  },
+  {
+    "source": "你们去吃饭了吗？",
+    "target": "Gyaoj mwngz bae gwn haeux mbouj caengz?"
+  },
+  {
+    "source": "看着都让人嘴馋了。",
+    "target": "Yawj dwk ngah bae."
+  }
+]

@@ -1,5 +1,6 @@
 # Raw and prepared research data (see docs/data.md)
-data/
+data/*
+!data/finetune/
 
 # Custom
 .DS_Store
@@ -153,3 +154,4 @@ results
 !/results/finetune/*/run_config.json
 !/results/finetune/all_adapters_evaluation.md
 !/results/finetune/*/predictions.json
+results/Qwen_Qwen3.8-27B/xlr_mtob/train/ek_rules_cached_n_words=2_n_sentences=2_max=128.json

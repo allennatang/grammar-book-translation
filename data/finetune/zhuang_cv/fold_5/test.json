@@ -1,0 +1,177 @@
+[
+  {
+    "original": "在我们班他最会打篮球。",
+    "ground_truth": "Aenban raeuz de dwk lamzgiuz ak.",
+    "example_id": "rule-460832-test-484bb"
+  },
+  {
+    "original": "一人一个。",
+    "ground_truth": "Boux aen.",
+    "example_id": "rule-109b97-test-3597a"
+  },
+  {
+    "original": "什么菜或肉都没有。",
+    "ground_truth": "Byaek mbouj noh.",
+    "example_id": "rule-578be9-test-07f15"
+  },
+  {
+    "original": "等我一会儿。",
+    "ground_truth": "Daengj gou yaep ndeu.",
+    "example_id": "rule-64053-test-07683"
+  },
+  {
+    "original": "把门关好。",
+    "ground_truth": "Dawz aendou gven ndei.",
+    "example_id": "rule-108cd35-test-1e8e9"
+  },
+  {
+    "original": "把那件衣服穿了。",
+    "ground_truth": "Dawz diuz buh de daenj lo.",
+    "example_id": "rule-108cd35-test-62900"
+  },
+  {
+    "original": "他先来我家玩。",
+    "ground_truth": "De daeuj laeng gou guhcaemz gonq.",
+    "example_id": "rule-19c213-test-312f4"
+  },
+  {
+    "original": "他被打得哇哇哭。",
+    "ground_truth": "De deng dub dwk daejngaxngax.",
+    "example_id": "rule-10072e3-test-2800d"
+  },
+  {
+    "original": "他“乓” 地一声关上门。",
+    "ground_truth": "De hup aendou dwk gumx.",
+    "example_id": "rule-106163d-test-204fd"
+  },
+  {
+    "original": "他昨天就来了不是吗？",
+    "ground_truth": "De ngoenzlwenz cix daeuj lo mbouj dwg ha?",
+    "example_id": "rule-2995f4-test-1a75e"
+  },
+  {
+    "original": "他现在什么菜都能吃了。",
+    "ground_truth": "De seizneix byaekbyaek nohnoh cungj gwn ndaej.",
+    "example_id": "rule-538a08-test-4d815"
+  },
+  {
+    "original": "听说过这件事。",
+    "ground_truth": "Dingq gienh saeh neix gvaq.",
+    "example_id": "rule-611ec0-test-57a5b"
+  },
+  {
+    "original": "这只小鸡死于被蚊子叮咬。",
+    "ground_truth": "Duz gaeqlwg neix dai nyungz.",
+    "example_id": "rule-1070725-test-0c7f7"
+  },
+  {
+    "original": "鸟儿“扑”地一声飞了。",
+    "ground_truth": "Duzroeg mbin dwk byux.",
+    "example_id": "rule-106163d-test-0951b"
+  },
+  {
+    "original": "只有我去。",
+    "ground_truth": "Gag gou bae.",
+    "example_id": "rule-954e4e-test-0f8bf"
+  },
+  {
+    "original": "放在桌子上的东西。",
+    "ground_truth": "Gij doxgaiq cuengq youq gwnz daiz.",
+    "example_id": "rule-22cd19-test-4a19e"
+  },
+  {
+    "original": "这些字用打字还是手写?",
+    "ground_truth": "Gij saw neix daj aeu roxnaeuz sij aeu?",
+    "example_id": "rule-43735a-test-47b12"
+  },
+  {
+    "original": "那支笔是他的。",
+    "ground_truth": "Gonjbit haenx gonj de.",
+    "example_id": "rule-7f633-test-12148"
+  },
+  {
+    "original": "我去嘱咐过他。",
+    "ground_truth": "Gou bae daengq de gvaq.",
+    "example_id": "rule-611ec0-test-2c8df"
+  },
+  {
+    "original": "我买了一本书。",
+    "ground_truth": "Gou cawx bonj saw ndeu.",
+    "example_id": "rule-4c5a3-test-0ee2f"
+  },
+  {
+    "original": "我向他借了本书啊。",
+    "ground_truth": "Gou laeng de ciq bonjsaw ndeu nw.",
+    "example_id": "rule-85c31-test-114e7"
+  },
+  {
+    "original": "我先睡一会儿。",
+    "ground_truth": "Gou sien ninz yaepndeu gonq.",
+    "example_id": "rule-33b87f-test-3dede"
+  },
+  {
+    "original": "吃了一碗稀饭。",
+    "ground_truth": "Gwn liux vanj haeuxcuk ndeu.",
+    "example_id": "rule-603074-test-3f6bd"
+  },
+  {
+    "original": "先让他坐下啊。",
+    "ground_truth": "Hawj de naengh gonq nw.",
+    "example_id": "rule-85c31-test-2f8e0"
+  },
+  {
+    "original": "晚饭之后，我们喜欢去散步。",
+    "ground_truth": "Laeng gwn haeuxcaeuz, raeuz haengj bae byaijbyaij.",
+    "example_id": "rule-479b9a-test-36022"
+  },
+  {
+    "original": "（家里）不是父亲就是母亲。",
+    "ground_truth": "Mbouj boh cix meh.",
+    "example_id": "rule-584a2b-test-1bd1d"
+  },
+  {
+    "original": "你一餐吃几碗？",
+    "ground_truth": "Mwngz gwn geijlai vanj donq?",
+    "example_id": "rule-32b471-test-28aa0"
+  },
+  {
+    "original": "你知道他来了吗？",
+    "ground_truth": "Mwngz rox de daeuj mbouj caengz?",
+    "example_id": "rule-25b460-test-0bd6c"
+  },
+  {
+    "original": "家里来些什么人？",
+    "ground_truth": "Ndaw ranz daeuj bouxlawz mbangj?",
+    "example_id": "rule-26442b-test-269b5"
+  },
+  {
+    "original": "这是汗毛。",
+    "ground_truth": "Neix bwnhanh.",
+    "example_id": "rule-04128-test-77724"
+  },
+  {
+    "original": "我们全班都去老师家玩了。",
+    "ground_truth": "Raeuz baenz aenban cungj bae laeng lauxsae guhcaemz lo.",
+    "example_id": "rule-39553d-test-02ae1"
+  },
+  {
+    "original": "我们自己去吃饭。",
+    "ground_truth": "Raeuz gag bae gwn haeux.",
+    "example_id": "rule-182c91-test-145dd"
+  },
+  {
+    "original": "我们越走就越靠近他家了。",
+    "ground_truth": "Raeuz yied byaij yied dep laeng de lo.",
+    "example_id": "rule-423a6c-test-01d54"
+  },
+  {
+    "original": "你们去吃饭了吗？",
+    "ground_truth": "Sou bae gwn haeux mbouj caengz?",
+    "example_id": "rule-25b460-test-1d3f3"
+  },
+  {
+    "original": "看着都让人嘴馋了。",
+    "ground_truth": "Yawj dwk ngah bae.",
+    "example_id": "rule-3411dc-test-1151a"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "original": "那辆车陷于泥潭。",
+    "ground_truth": "Aen ci de loemq boengz.",
+    "example_id": "rule-1070725-test-23893"
+  },
+  {
+    "original": "去医院走着好还是坐车去好？",
+    "ground_truth": "Bae yihyen byaij aeu roxnaeuz naengh ci aeu?",
+    "example_id": "rule-43735a-test-05049"
+  },
+  {
+    "original": "一人吃一碗。",
+    "ground_truth": "Boux gwn vanj.",
+    "example_id": "rule-3525b8-test-8ecb1"
+  },
+  {
+    "original": "走着去就行了。",
+    "ground_truth": "Byaij aeu ndaej lo.",
+    "example_id": "rule-43735a-test-1a51a"
+  },
+  {
+    "original": "到睡觉时间了吗？",
+    "ground_truth": "Daengz seizgan ninz mbouj caengz?",
+    "example_id": "rule-25b460-test-2d0ba"
+  },
+  {
+    "original": "把帽子脱掉。",
+    "ground_truth": "Dawz aenmauh duet bae.",
+    "example_id": "rule-108cd35-test-2440a"
+  },
+  {
+    "original": "我妈是乡下人。",
+    "ground_truth": "Daxmeh gou vunz laj mbanj.",
+    "example_id": "rule-04128-test-29e8d"
+  },
+  {
+    "original": "他来晚了整整半个小时。",
+    "ground_truth": "De daeuj nguh baenz buenq diemjcung.",
+    "example_id": "rule-39553d-test-12872"
+  },
+  {
+    "original": "他昨晚自己睡的。",
+    "ground_truth": "De gag ninz haemhlwenz.",
+    "example_id": "rule-954e4e-test-5e5ba"
+  },
+  {
+    "original": "他疼得流了眼泪。",
+    "ground_truth": "De in dwk raemxda rih.",
+    "example_id": "rule-10072e3-test-1b548"
+  },
+  {
+    "original": "他躺着看书。",
+    "ground_truth": "De ninz dwk yawj saw.",
+    "example_id": "rule-603074-test-4a376"
+  },
+  {
+    "original": "他是湖南人。",
+    "ground_truth": "De vunz Huznamz.",
+    "example_id": "rule-04128-test-469dc"
+  },
+  {
+    "original": "这件衣服长了一点儿。",
+    "ground_truth": "Diuz buh neix raez bae di.",
+    "example_id": "rule-37c954-test-09215"
+  },
+  {
+    "original": "这只狗因癣而掉光了毛。",
+    "ground_truth": "Duz ma neix ndoq gyak.",
+    "example_id": "rule-1070725-test-382d1"
+  },
+  {
+    "original": "这间比那间大。",
+    "ground_truth": "Fungh neix hung gvaq fungh haenx.",
+    "example_id": "rule-44de0c-test-2fe11"
+  },
+  {
+    "original": "只有你没来。",
+    "ground_truth": "Gag mwngz mbouj daeuj.",
+    "example_id": "rule-954e4e-test-2eba3"
+  },
+  {
+    "original": "这些小鸡多少钱一只？",
+    "ground_truth": "Gij gaeqlwg neix geijlai ngaenz duz?",
+    "example_id": "rule-32b471-test-12620"
+  },
+  {
+    "original": "这些书多少钱一本？",
+    "ground_truth": "Gij saw neix geijlai ngaenz bonj?",
+    "example_id": "rule-32b471-test-087d5"
+  },
+  {
+    "original": "你的笔在桌子上不是吗？",
+    "ground_truth": "Gonjbit mwngz youq gwnz daiz mbouj dwg ha?",
+    "example_id": "rule-2995f4-test-0bcf2"
+  },
+  {
+    "original": "我先去教室。",
+    "ground_truth": "Gou bae gyausiz gonq.",
+    "example_id": "rule-19c213-test-2e6d4"
+  },
+  {
+    "original": "我对他的帮助少了一点儿。",
+    "ground_truth": "Gou coengh de noix bae di.",
+    "example_id": "rule-37c954-test-39002"
+  },
+  {
+    "original": "我回家了啊。",
+    "ground_truth": "Gou ma ranz lo nw.",
+    "example_id": "rule-85c31-test-016fc"
+  },
+  {
+    "original": "我教过他壮文。",
+    "ground_truth": "Gou son sawcuengh de gvaq.",
+    "example_id": "rule-611ec0-test-6f3e4"
+  },
+  {
+    "original": "桌子上有些什么书？",
+    "ground_truth": "Gwnz daiz miz saw maz mbangj?",
+    "example_id": "rule-26442b-test-1e5f1"
+  },
+  {
+    "original": "让她先讲一讲。",
+    "ground_truth": "Hawj de sien gangj gonq.",
+    "example_id": "rule-33b87f-test-4c606"
+  },
+  {
+    "original": "下课以后，我们要去打篮球。",
+    "ground_truth": "Laeng roengz dangz, raeuz yaek bae dwk lamzgiuz.",
+    "example_id": "rule-479b9a-test-4ecbf"
+  },
+  {
+    "original": "不是柜子就是箱子。",
+    "ground_truth": "Mbouj gvih cix loengx.",
+    "example_id": "rule-584a2b-test-20a9d"
+  },
+  {
+    "original": "你昨晚来我家喝酒了不是吗？",
+    "ground_truth": "Mwngz haemhlwenz daeuj laeng gou gwn laeuj mbouj dwg ha?",
+    "example_id": "rule-2995f4-test-27a1f"
+  },
+  {
+    "original": "你先去吃饭。",
+    "ground_truth": "Mwngz sien bae gwn haeux gonq.",
+    "example_id": "rule-33b87f-test-14e27"
+  },
+  {
+    "original": "家里什么油盐都没有",
+    "ground_truth": "Ndaw ranz youzyouz mbouj miz, gyugyu mbouj miz.",
+    "example_id": "rule-538a08-test-0b6de"
+  },
+  {
+    "original": "今天下雨，以至道路很湿滑。",
+    "ground_truth": "Ngoenzneix fwn doek dwk roen myagmyadmyad.",
+    "example_id": "rule-3411dc-test-2b2d9"
+  },
+  {
+    "original": "我们一说话，他就让我们站起来。",
+    "ground_truth": "Raeuz baez gangjvah, de couh hawj raeuz ndwn hwnj daeuj.",
+    "example_id": "rule-31cd57-test-286fc"
+  },
+  {
+    "original": "我们今早有一堂课。",
+    "ground_truth": "Raeuz haetneix miz dangz go ndeu.",
+    "example_id": "rule-4c5a3-test-1ed37"
+  },
+  {
+    "original": "没有田地。",
+    "ground_truth": "Reih mbouj naz.",
+    "example_id": "rule-578be9-test-30ffc"
+  },
+  {
+    "original": "你们自己去看吧！",
+    "ground_truth": "Sou gag bae yawj ba!",
+    "example_id": "rule-182c91-test-28c6f"
+  }
+]

@@ -1,0 +1,24 @@
+model_name: meta-llama/Llama-3.1-8B
+direction: ek
+train_file: data/finetune/human_mtob_train_seed65.json
+synthetic_train_file:
+  - data/finetune/cfg_train_seed65.json
+  - /home/mila/t/tanga/scratch/results-grammar-book-translation/results/Qwen_Qwen3.8-27B/flores_plus/dev/ek_rules_cached_n_words=2_n_sentences=2_max=128.json
+validation_file: data/finetune/human_mtob_validation_seed65.json
+test_file: data/splits/test_examples_ek.json
+output_dir: results/finetune/llama31-8b-ek-human-mtob-cfg-flores
+max_length: 512
+num_train_epochs: 5
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 0.0002
+warmup_ratio: 0.03
+weight_decay: 0.01
+use_lora: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+logging_steps: 5
+seed: 65
+resume_from_checkpoint: true

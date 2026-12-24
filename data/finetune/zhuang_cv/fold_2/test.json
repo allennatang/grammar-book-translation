@@ -1,0 +1,177 @@
+[
+  {
+    "original": "火车开得越来越快。",
+    "ground_truth": "Aen hojceh hai yied daeuj yied vaiq.",
+    "example_id": "rule-423a6c-test-5fe53"
+  },
+  {
+    "original": "鸡鸭都没有。",
+    "ground_truth": "Bit mbouj gaeq.",
+    "example_id": "rule-578be9-test-1e8e1"
+  },
+  {
+    "original": "一人一碗。",
+    "ground_truth": "Boux vanj.",
+    "example_id": "rule-109b97-test-4e69c"
+  },
+  {
+    "original": "每种买两支。",
+    "ground_truth": "Cawx cungj song gonj.",
+    "example_id": "rule-3525b8-test-4b731"
+  },
+  {
+    "original": "妹妹哭着讲给我听。",
+    "ground_truth": "Dahnuengx daej dwk lwnh gou nyi.",
+    "example_id": "rule-135a62-test-10be5"
+  },
+  {
+    "original": "把蚊帐洗干净了。",
+    "ground_truth": "Dawz aenriep saeg seuq bae.",
+    "example_id": "rule-108cd35-test-36737"
+  },
+  {
+    "original": "他比我强。",
+    "ground_truth": "De ak gvaq gou.",
+    "example_id": "rule-44de0c-test-598f9"
+  },
+  {
+    "original": "他从小就学习好。",
+    "ground_truth": "De daj iq couh doeg saw ak.",
+    "example_id": "rule-460832-test-34974"
+  },
+  {
+    "original": "他吃了一碗饭。",
+    "ground_truth": "De gwn vanj haeux ndeu.",
+    "example_id": "rule-4c5a3-test-2f588"
+  },
+  {
+    "original": "他摸着了一条大鱼。",
+    "ground_truth": "De laemh ndaej ndaek duz bya ndeu.",
+    "example_id": "rule-219b0d-test-25e84"
+  },
+  {
+    "original": "他忙得团团转。",
+    "ground_truth": "De nyaengq dwk baenqloenxloenx.",
+    "example_id": "rule-10072e3-test-389f7"
+  },
+  {
+    "original": "他在凳子上睡着。",
+    "ground_truth": "De youq gwnz daengq ninz dwk.",
+    "example_id": "rule-135a62-test-3f6a4"
+  },
+  {
+    "original": "这条街道长长的。",
+    "ground_truth": "Diuz gai neix raez raixcaix bae.",
+    "example_id": "rule-286e4d-test-2b4d4"
+  },
+  {
+    "original": "一只（有）二两重。",
+    "ground_truth": "Duz song liengx naek.",
+    "example_id": "rule-109b97-test-08fd5"
+  },
+  {
+    "original": "这个房间窄了一点儿。",
+    "ground_truth": "Fungh ranz neix gaeb bae di.",
+    "example_id": "rule-37c954-test-215f4"
+  },
+  {
+    "original": "以前这头牛掉下过悬崖。",
+    "ground_truth": "Gaxgonq duz vaiz neix doek roengz dat gvaq .",
+    "example_id": "rule-611ec0-test-394f5"
+  },
+  {
+    "original": "这大米是煮着好还是蒸着好？",
+    "ground_truth": "Gij haeux neix cawj aeu roxnaeuz naengj aeu?",
+    "example_id": "rule-43735a-test-24452"
+  },
+  {
+    "original": "这棵树高高的。",
+    "ground_truth": "Go faex neix sang raixcaix bae.",
+    "example_id": "rule-286e4d-test-30820"
+  },
+  {
+    "original": "上课之前也可以读。",
+    "ground_truth": "Gonq hwnj dangz doeg caemh ndaej.",
+    "example_id": "rule-479b9a-test-03c3a"
+  },
+  {
+    "original": "我去过他家。",
+    "ground_truth": "Gou bae laeng de gvaq.",
+    "example_id": "rule-611ec0-test-44531"
+  },
+  {
+    "original": "我自己去吃饭。",
+    "ground_truth": "Gou gag bae gwn haeux.",
+    "example_id": "rule-182c91-test-07290"
+  },
+  {
+    "original": "我不是王刚。",
+    "ground_truth": "Gou mbouj dwg Vangz Gangh.",
+    "example_id": "rule-04128-test-3cada"
+  },
+  {
+    "original": "我看过这本书。",
+    "ground_truth": "Gou yawj bonj saw neix gvaq.",
+    "example_id": "rule-611ec0-test-02e08"
+  },
+  {
+    "original": "人们在那里排着队。",
+    "ground_truth": "Gyoengqvunz youq gizhaenx baizdoih dwk.",
+    "example_id": "rule-135a62-test-574d1"
+  },
+  {
+    "original": "喊什么喊呢。",
+    "ground_truth": "Hemqhemq guhmaz hemq ne.",
+    "example_id": "rule-628329-test-18baa"
+  },
+  {
+    "original": "老师站着说道。",
+    "ground_truth": "Lauxsae ndwn dwk gangj naeuz.",
+    "example_id": "rule-411f71-test-342b5"
+  },
+  {
+    "original": "你一叫，我就知道是你了。",
+    "ground_truth": "Mwngz baez heuh, gou couh rox dwg mwngz lo.",
+    "example_id": "rule-31cd57-test-3fc71"
+  },
+  {
+    "original": "你闭着眼睛，别动。",
+    "ground_truth": "Mwngz laep da dwk, gaej doengh.",
+    "example_id": "rule-135a62-test-41f7e"
+  },
+  {
+    "original": "你要买些什么？",
+    "ground_truth": "Mwngz yaek cawx maz mbangj?",
+    "example_id": "rule-26442b-test-00866"
+  },
+  {
+    "original": "地里种些什么作物？",
+    "ground_truth": "Ndaw reih ndaem doenghgo maz mbangj?",
+    "example_id": "rule-26442b-test-3c898"
+  },
+  {
+    "original": "今天比昨天热。",
+    "ground_truth": "Ngoenzneix hwngq gvaq ngoenzlwenz.",
+    "example_id": "rule-44de0c-test-19b58"
+  },
+  {
+    "original": "我们一起吃午饭。",
+    "ground_truth": "Raeuz doxcaeuq gwn haeuxngaiz.",
+    "example_id": "rule-511e1f-test-5d3aa"
+  },
+  {
+    "original": "我们坐着等候你。",
+    "ground_truth": "Raeuz naengh dwk caj mwngz.",
+    "example_id": "rule-135a62-test-0b02c"
+  },
+  {
+    "original": "无论风雨我都去。",
+    "ground_truth": "Rumzrumz fwnfwn gou cungj bae.",
+    "example_id": "rule-538a08-test-33c81"
+  },
+  {
+    "original": "水牛黄牛都没有。",
+    "ground_truth": "Vaiz mbouj cwz.",
+    "example_id": "rule-578be9-test-2fc81"
+  }
+]
